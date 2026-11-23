@@ -506,5 +506,20 @@
     ],
     "sourcesChecked": 4,
     "costUsd": 0
+  },
+  {
+    "at": "2026-11-23T12:06:32.808Z",
+    "action": "publish",
+    "slug": "outsource-claude-connector-without-integration-platform",
+    "path": "/blog/outsource-claude-connector-without-integration-platform",
+    "title": "Can You Outsource a Claude Connector Without a Platform?",
+    "opportunityId": "research-connectors-1b570ec51d",
+    "reasons": [
+      "Introduces a commissioned-and-maintained connector as a purchasing option, focusing on scope, operating responsibilities, acceptance tests, and exit terms.",
+      "fact-check: 13 claims, 0 fixed/removed",
+      "files: content/blog/outsource-claude-connector-without-integration-platform.mdx, src/lib/institutional/research.ts"
+    ],
+    "sourcesChecked": 4,
+    "costUsd": 0
   }
 ]

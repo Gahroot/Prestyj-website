@@ -168,6 +168,17 @@ export const researchArticles: readonly ResearchArticle[] = [
     description:
       "A GP-side framework for turning property forecasts, capex commitments, debt events and borrowing availability into a reviewed capital-call recommendation.",
   },
+  {
+    slug: "outsource-claude-connector-without-integration-platform",
+    lane: "connectors",
+    service: "done-for-you-claude-connectors",
+    capabilities: [],
+    topics: ["workflow-selection", "integration", "review-controls"],
+    category: "AI connectors",
+    title: "Commission the connector, not a platform",
+    description:
+      "A buyer’s checklist for commissioning a narrowly scoped Claude connector with explicit hosting, maintenance, security, and handover responsibilities.",
+  },
 ] as const;
 
 export function articleLane(article: Pick<ResearchArticle, "lane">): ArticleLane {

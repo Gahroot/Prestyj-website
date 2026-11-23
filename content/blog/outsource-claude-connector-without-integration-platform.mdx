@@ -1,0 +1,210 @@
+---
+title: "Can You Outsource a Claude Connector Without a Platform?"
+description: "Commission a custom Claude connector without adopting an integration platform. Learn what to require for hosting, permissions, maintenance, and handover."
+date: "2026-11-23"
+author: "Nolan Grout"
+keywords:
+  - "done-for-you Claude connector"
+  - "managed Claude connector"
+  - "custom Claude connector maintenance"
+  - "Claude connector without integration platform"
+  - "outsourced MCP server"
+---
+
+Yes, you can commission a custom Claude connector with hosting and maintenance without buying an entire integration platform. Anthropic supports independently built remote MCP servers, and Prestyj offers to build, host, and maintain them. Specify the permitted work and ongoing responsibilities before approving the engagement.
+
+## What exactly should you commission?
+
+Treat the purchase as a defined software service, not an open-ended mandate to “connect AI to everything.”
+
+Ask for a connector that exposes approved capabilities from your internal system, accompanied by a written operating agreement. Separate what gets delivered from what gets maintained.
+
+Require the proposal to identify:
+
+- **Business scope:** the questions or actions the connector should support.
+- **System boundary:** the approved application interface, database views, or document collections.
+- **Access boundary:** who may retrieve which records and perform which actions.
+- **Deployment:** where the connector runs and who controls that environment.
+- **Operation:** who monitors failures, maintains dependencies, and handles incidents.
+- **Handover:** what you receive if another team takes over.
+
+MCP provides mechanisms for clients to discover tools and invoke them on a server. Do not make that technical connection your acceptance criterion; require proof that the approved business task works within its boundaries.
+
+Prestyj builds, hosts, and maintains custom MCP servers for business systems with user-specific permissions. Its [done-for-you Claude connector service](/done-for-you-claude-connectors) is the relevant service to discuss for this purchasing approach.
+
+## How should you choose between a commissioned connector, an internal build, and a platform?
+
+Use the scope of the requirement and the ownership you want as your decision rules. Avoid deciding from a demonstration alone.
+
+| Your requirement | Purchasing direction to evaluate |
+|---|---|
+| A bounded workflow, a defined source interface, and an external operating owner | Commission a connector with hosting and maintenance |
+| Direct engineering control and an internal team assigned to operate the service | Evaluate an internal build |
+| A broader integration program with requirements beyond the proposed connector | Evaluate a platform against that broader scope |
+| An unclear workflow or unresolved data permissions | Resolve the scope before choosing any approach |
+
+For the commissioned option, ask: **Can we describe the finished service without describing an entire integration estate?**
+
+Write down the required business questions, permitted data, approved users, and exclusions. If that scope remains coherent, request a proposal for it.
+
+If the proposal instead requires replacing unrelated workflows or moving ownership of unrelated integrations, ask the supplier to explain why. Do not accept those changes as implicit prerequisites.
+
+Also avoid assuming that commissioning is cheaper. Request a complete account of build responsibilities, infrastructure obligations, maintenance coverage, change requests, and exit requirements. Compare the proposed commitments, not just the initial deliverable.
+
+## What should the initial scope include—and explicitly exclude?
+
+Recommend starting with a read-only scope unless changing records is essential to the business task.
+
+Build the scope around a capability inventory:
+
+- Which questions must Claude be able to answer?
+- Which source supplies each answer?
+- Which fields may leave that source?
+- Which identity determines access?
+- What evidence must accompany a result?
+- What should happen when data is unavailable, restricted, stale, or contradictory?
+- Which requests must the connector refuse?
+
+Require a defined result contract for each tool: permitted inputs, returned fields, source identifiers, failure states, and output limits.
+
+The MCP tools documentation recommends focused operations, parameter schemas, validation, timeouts, and documented return structures. Use those recommendations as requirements to inspect, rather than accepting “MCP-compatible” as sufficient detail.
+
+Keep exclusions equally explicit. Consider excluding unrestricted database queries, administrative credentials, bulk exports, write actions, and additional source systems unless you have reviewed them separately.
+
+Set a change rule: any expansion of data access, actions, or connected systems requires approval. Ask the supplier to distinguish a defect in the agreed capability from a request for a new capability.
+
+## How should access and hosting be reviewed?
+
+Ask for a data-flow diagram before granting production credentials. Have it identify the Claude connection, connector runtime, identity provider, internal-system connection, and logging destinations.
+
+Anthropic states that remote custom connector traffic originates from its cloud infrastructure, not the user’s device. The remote MCP endpoint must be publicly reachable from Anthropic’s infrastructure over standard HTTPS.
+
+Do not interpret that requirement as permission to expose the underlying internal system. Require your network owner to approve the connector’s inbound access and its separate path to the source system. For that architectural question, see [Public MCP endpoint, private ERP](/blog/managed-mcp-claude-on-prem-erp-private-access).
+
+Then review authentication separately from record-level authorization.
+
+Anthropic documents that a shared credential gives connector users the access associated with that credential. Require explicit approval before accepting shared access instead of individual authorization.
+
+Ask the security reviewer to check that:
+
+- The server derives identity from verified authentication, not a user-entered argument.
+- Access checks apply to every requested record and action.
+- Disabled users and revoked credentials fail the agreed access tests.
+- Logs exclude secrets and unnecessary record contents.
+- The source-system credential has only the permissions required for the approved work.
+
+The MCP authorization security requirements include validating that incoming tokens were issued for the MCP server and protecting stored tokens. Ask for evidence of both controls.
+
+## What should “maintenance included” mean in writing?
+
+Do not accept the phrase without an attached responsibility schedule. Ask the supplier to turn it into commitments you can review.
+
+| Area | Require the agreement to specify |
+|---|---|
+| Availability | What is monitored, who receives alerts, and who responds |
+| Authentication | Who handles credential rotation, expiry, and sign-in failures |
+| Compatibility | Who assesses changes to Claude, MCP, libraries, and hosting dependencies |
+| Source interface | How source API, schema, and permission changes are handled |
+| Tool behavior | How incorrect results, tool-selection problems, and regressions are investigated |
+| Security | Who assesses vulnerabilities and approves corrective releases |
+| Recovery | How to disable access, roll back a release, and restore service |
+| Change control | What counts as maintenance versus an expansion of scope |
+
+Require a named incident contact and an escalation route. Ask the agreement to state support coverage and response commitments explicitly rather than implying continuous coverage.
+
+Separate service health from answer quality. Require monitoring for authentication failures and tool errors, alongside a review process for incorrect or unsupported answers.
+
+For each reported problem, ask the maintainer to record:
+
+- The affected capability.
+- Whether access or data exposure is involved.
+- The evidence used to reproduce the problem.
+- The corrective change and its test.
+- The approval needed before release.
+
+Retain an internal owner even when the supplier operates the connector. Assign that person authority to approve scope changes, coordinate source-system changes, and suspend access.
+
+## How should you accept the build and preserve your ability to leave?
+
+Make acceptance a written test process, not a successful conversation with an administrator account.
+
+Ask the supplier to demonstrate:
+
+- Correct results for the approved business questions.
+- Appropriate refusals for unauthorized requests.
+- Bounded outputs and clear handling of incomplete results.
+- Safe behavior when the source is unavailable.
+- Correct handling of malformed inputs.
+- Traceability from a returned answer to its source record.
+- Recovery from a failed release.
+
+MCP’s tools documentation recommends functional, integration, security, performance, and error-handling tests. Require the supplier’s test inventory to show how the agreed connector will be evaluated across those areas.
+
+Agree ownership and exit terms before deployment. Ask whether you will receive the source code, deployment configuration, tool schemas, test suite, operating instructions, and dependency inventory.
+
+Also establish control of the endpoint domain, cloud accounts, identity registrations, secrets, and logs. Where the supplier controls an account, require a documented transfer or replacement procedure.
+
+Do not assume custom software automatically provides portability. Put the rights and practical handover requirements in the agreement.
+
+## What would a scoped engagement look like?
+
+**Illustrative example (synthetic)**
+
+**Stage: Illustrative (fixture).** This is a proposed buying specification, not a Prestyj customer engagement or reported result. All capabilities and test conditions below are synthetic.
+
+An operations team wants Claude to answer order-status questions from an internal order-management system. It does not want to replace its integration arrangements.
+
+The illustrative scope would permit searching authorized orders and retrieving their recorded status. It would exclude cancellations, customer-data changes, unrestricted queries, and exports.
+
+The synthetic acceptance checklist would require:
+
+- An authorized user receives the approved status fields and a source-record reference.
+- A user without access receives no order details.
+- A missing status remains missing rather than becoming an inferred delivery promise.
+- A source outage produces an explicit unavailable result.
+- A request to cancel an order is refused.
+
+For this illustrative specification, ask the supplier to own hosting, connector monitoring, dependency maintenance, and releases. Keep source-system permissions and business acceptance with the buyer.
+
+Before approval, require the maintenance schedule to explain how an order-status field change would be assessed, tested, and deployed. Do not leave that responsibility inside an undefined promise of “ongoing support.”
+
+## Frequently asked questions
+
+### Do we need an integration platform to add a custom Claude connector?
+
+No platform purchase is specified in Anthropic’s custom connector process: its documentation allows independently built and hosted remote MCP servers. Evaluate the proposed connector against your requirements rather than assuming a broader platform is necessary.
+
+### Can the supplier maintain it while we control access?
+
+Specify that division of responsibility. Assign the supplier operational duties, while reserving credential approval, permission changes, and scope decisions to named people in your organization. Require the arrangement to work without granting the supplier standing access beyond its approved duties.
+
+### Should write actions be included from the beginning?
+
+Include them only when the approved task requires them. Otherwise, request read-only acceptance first. Before approving writes, require separate authorization checks, explicit confirmation rules, duplicate-request handling, an audit record, and a recovery procedure.
+
+### What if our internal system has no suitable API?
+
+Request a feasibility assessment before committing to the build. Ask your system owner to approve a supported access method and its limitations. Do not authorize unrestricted database access or interface automation merely to preserve the original proposal.
+
+### Who should investigate an incorrect answer?
+
+Assign the connector maintainer to reproduce the retrieval and tool behavior, the source owner to verify the underlying record, and the business owner to judge the answer. Require the incident record to distinguish source-data problems from connector defects and answer-generation problems.
+
+## Review and limitations
+
+Use this article as a procurement checklist, not a security approval.
+
+Assign the business owner to review workflow scope and acceptance criteria. Assign IT to review deployment, recovery, and handover. Ask security to approve authentication, authorization, secrets, and logging; ask the source-system owner to approve the access method.
+
+Have procurement or counsel review ownership, support commitments, data-processing terms, and termination obligations.
+
+This article does not assess your system’s feasibility, establish regulatory compliance, guarantee answer accuracy, or compare individual platforms. Confirm current Claude requirements against the official documentation before approving deployment.
+
+## Sources
+
+- [Anthropic: Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp?rd=1) — Supports independently built and hosted connectors, cloud-originated connections, public HTTPS reachability, and shared-credential access behavior.
+- [Model Context Protocol: Tools documentation](https://github.com/modelcontextprotocol/docs/blob/main/docs/concepts/tools.mdx) — Supports tool discovery and invocation, focused tool design, schemas, validation, timeouts, return structures, and testing categories. Public HTML repository page.
+- [Model Context Protocol: Authorization Security Considerations](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/authorization/security-considerations.mdx) — Supports token audience validation and secure token storage requirements. Public HTML repository page.
+- [Prestyj: Connectors and MCP servers](https://prestyj.com/) — First-party support for building, hosting, and maintaining custom MCP servers for business systems with individual permissions.
+
+To scope this purchasing option, bring your required business questions, source-system access constraints, and maintenance expectations. Review [done-for-you Claude connectors](/done-for-you-claude-connectors), then [book a scoping call](/book-demo?service=done-for-you-claude-connectors).
