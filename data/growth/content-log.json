@@ -521,5 +521,21 @@
     ],
     "sourcesChecked": 4,
     "costUsd": 0
+  },
+  {
+    "at": "2026-11-26T12:05:16.324Z",
+    "action": "reject",
+    "slug": "ai-replacement-reserve-capex-draws-duplicate-invoices",
+    "path": null,
+    "title": "AI Reserve and CapEx Draws Without Duplicate Invoice Claims",
+    "opportunityId": "research-03e758aa27",
+    "reasons": [
+      "9 claims, 2 unsupported, 3 sources fetched",
+      "core claim unsupported: AI can assemble replacement-reserve and CapEx draw requests without duplicate invoice claims if cumulative invoice-line accounting and a pre-submission review gate are required.",
+      "claim unsupported: Prestyj offers a demo specifically matching replacement-reserve and CapEx draw work.",
+      "2/9 claims unsupported (>20%)"
+    ],
+    "sourcesChecked": 3,
+    "costUsd": 0
   }
 ]
