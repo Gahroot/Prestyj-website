@@ -537,5 +537,19 @@
     ],
     "sourcesChecked": 3,
     "costUsd": 0
+  },
+  {
+    "at": "2026-11-27T12:05:21.897Z",
+    "action": "reject",
+    "slug": "ai-side-letter-reporting-investor-deliverables",
+    "path": null,
+    "title": "AI Side-Letter Reporting: From Obligations to LP Deliverables",
+    "opportunityId": "research-7c3e5c092f",
+    "reasons": [
+      "8 claims, 1 unsupported, 3 sources fetched",
+      "core claim unsupported: AI can turn side-letter reporting obligations into approved investor packages with delivery evidence, rather than merely extracted obligations or assigned tasks."
+    ],
+    "sourcesChecked": 3,
+    "costUsd": 0
   }
 ]

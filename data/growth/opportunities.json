@@ -1102,8 +1102,8 @@
       "custom chatgpt plugins",
       "custom gpt for yardi data"
     ],
-    "evidence": "avg position 9.2 on 116 impressions, 1 clicks (28d)",
-    "score": 15.904,
+    "evidence": "avg position 9.1 on 118 impressions, 1 clicks (28d)",
+    "score": 16.196,
     "createdAt": "2026-11-05T12:00:47.615Z",
     "status": "open"
   },
@@ -1114,11 +1114,10 @@
     "queries": [
       "prestyj",
       "prestyj alternatives",
-      "site:prestyj.com",
-      "ai sales agents compared — which one actually books meetings?"
+      "site:prestyj.com"
     ],
-    "evidence": "110 impressions, CTR 1.8% vs ~28.0% expected at position 1.5 (28d)",
-    "score": 143.99,
+    "evidence": "102 impressions, CTR 2.0% vs ~28.0% expected at position 1.5 (28d)",
+    "score": 132.804,
     "createdAt": "2026-11-07T12:02:36.185Z",
     "status": "open"
   },
@@ -1501,8 +1500,8 @@
     "queries": [
       "quickbooks mcp"
     ],
-    "evidence": "~76 weighted impressions/citations (gsc); best live page position 68.3",
-    "score": 9.5,
+    "evidence": "~83 weighted impressions/citations (gsc); best live page position 63.9",
+    "score": 10.375,
     "createdAt": "2026-11-09T12:03:29.301Z",
     "status": "open"
   },
@@ -1901,8 +1900,8 @@
       "custom chatgpt plugins",
       "custom gpt for yardi data"
     ],
-    "evidence": "116 impressions, CTR 0.9% vs ~2.0% expected at position 9.2 (28d)",
-    "score": 6.612,
+    "evidence": "118 impressions, CTR 0.9% vs ~2.0% expected at position 9.1 (28d)",
+    "score": 6.785,
     "createdAt": "2026-11-16T12:06:50.710Z",
     "status": "open"
   },
@@ -1912,12 +1911,12 @@
     "path": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
     "queries": [
       "composio vs zapier mcp for company use",
+      "composio vs zapier",
       "zapier vs composio",
-      "composio custom mcp",
-      "composio vs zapier"
+      "composio custom mcp"
     ],
-    "evidence": "avg position 8.3 on 122 impressions, 0 clicks (28d)",
-    "score": 18.3,
+    "evidence": "avg position 8.4 on 125 impressions, 0 clicks (28d)",
+    "score": 18.75,
     "createdAt": "2026-11-16T12:06:50.710Z",
     "status": "open"
   },
@@ -2381,7 +2380,7 @@
     "evidence": "LLM web research (fund): Search surfaced Ontra's substantive coverage of obligation extraction, task assignment, compliance tracking and sourced AI search: https://www.ontra.ai/blog/smarter-obligation-management-with-ai-search/ and https://www.ontra.ai/resource/event/virtual-event-take-control-of-your-fund-obligations/ . This is not an empty category. The narrower content gap is an operating walkthrough showing how property-level reporting requirements become assembled, reviewed and delivered work product across IR, asset management and the administrator, with completion evidence. Gap assessment is an inference from the pages found, not a claim that Ontra lacks these capabilities.",
     "score": 57,
     "createdAt": "2026-11-19T12:04:44.293Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-22065dfc9e",
@@ -2725,12 +2724,12 @@
     "path": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
     "queries": [
       "composio vs zapier mcp for company use",
+      "composio vs zapier",
       "zapier vs composio",
-      "composio custom mcp",
-      "composio vs zapier"
+      "composio custom mcp"
     ],
-    "evidence": "122 impressions, CTR 0.0% vs ~2.5% expected at position 8.3 (28d)",
-    "score": 15.25,
+    "evidence": "125 impressions, CTR 0.0% vs ~2.5% expected at position 8.4 (28d)",
+    "score": 15.625,
     "createdAt": "2026-11-20T12:01:20.365Z",
     "status": "open"
   },
@@ -2741,8 +2740,8 @@
     "queries": [
       "quickbooks mcp server"
     ],
-    "evidence": "~27 weighted impressions/citations (gsc); best live page position 32.8",
-    "score": 3.375,
+    "evidence": "~30 weighted impressions/citations (gsc); best live page position 31.3",
+    "score": 3.75,
     "createdAt": "2026-11-20T12:01:20.365Z",
     "status": "open"
   },
@@ -3488,6 +3487,18 @@
     "evidence": "LLM web research (custom-builds, cto, service=custom-software-development): Search surfaced a2a cloud's source-code ownership positioning: https://a2acloud.io/no-code-ai-agent-builder . Pyrana's portability FAQ describes declarative applications and exportable client context but explicitly says there is no application export button: https://pyrana.ai/ . Content-gap inference: ownership and readable configuration do not by themselves demonstrate operational portability. Opportunity: explain a handover package covering runnable code, infrastructure, workflow state, approval policies, audit history, credentials migration and a documented independent deployment procedure.",
     "score": 52,
     "createdAt": "2026-11-26T12:05:16.324Z",
+    "status": "open"
+  },
+  {
+    "id": "new-topic:quickbooks-claude-connector",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "quickbooks claude connector"
+    ],
+    "evidence": "~20 weighted impressions/citations (gsc); best live page position 33.1",
+    "score": 2.5,
+    "createdAt": "2026-11-27T12:05:12.231Z",
     "status": "open"
   }
 ]
