@@ -551,5 +551,20 @@
     ],
     "sourcesChecked": 3,
     "costUsd": 0
+  },
+  {
+    "at": "2026-11-30T12:05:41.034Z",
+    "action": "publish",
+    "slug": "ai-lender-reporting-packages-commercial-property-portfolio",
+    "path": "/blog/ai-lender-reporting-packages-commercial-property-portfolio",
+    "title": "AI Lender Reporting Packages for Commercial Property Portfolios",
+    "opportunityId": "research-346a333134",
+    "reasons": [
+      "Introduced a package-production framework focused on lender templates, attachment completeness, controlled release, and delivery records rather than covenant extraction.",
+      "fact-check: 7 claims, 0 fixed/removed",
+      "files: content/blog/ai-lender-reporting-packages-commercial-property-portfolio.mdx, src/lib/institutional/research.ts"
+    ],
+    "sourcesChecked": 4,
+    "costUsd": 0
   }
 ]

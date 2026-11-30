@@ -179,6 +179,15 @@ export const researchArticles: readonly ResearchArticle[] = [
     description:
       "A buyer’s checklist for commissioning a narrowly scoped Claude connector with explicit hosting, maintenance, security, and handover responsibilities.",
   },
+  {
+    slug: "ai-lender-reporting-packages-commercial-property-portfolio",
+    capabilities: ["fund-operations", "portfolio-intelligence"],
+    topics: ["review-controls", "exceptions", "source-lineage"],
+    category: "Fund operations",
+    title: "Build the lender package, not another covenant summary",
+    description:
+      "A borrower-side framework for assembling lender-specific submissions, resolving missing attachments, approving release, and retaining delivery evidence.",
+  },
 ] as const;
 
 export function articleLane(article: Pick<ResearchArticle, "lane">): ArticleLane {

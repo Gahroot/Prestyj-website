@@ -1,0 +1,224 @@
+---
+title: "AI Lender Reporting Packages for Commercial Property Portfolios"
+description: "Prepare lender-specific reporting packages from property financials and rent rolls, with attachment checks, review gates, and delivery evidence."
+date: "2026-11-30"
+author: "Nolan Grout"
+keywords:
+  - "AI lender reporting"
+  - "commercial property lender reporting packages"
+  - "borrower reporting workflow"
+  - "portfolio loan reporting"
+  - "lender submission evidence"
+---
+
+Use AI to assemble a separate lender reporting package for each loan and period from approved financials, rent rolls, and lender-specific templates. Require a review gate for missing attachments, certifications, and release, then retain the exact submission and its delivery evidence.
+
+## What should count as a finished lender reporting package?
+
+Define the finished work product as an approved submission set—not a summary of reporting obligations.
+
+For each loan and reporting period, require:
+
+- The completed lender template in the approved format.
+- Supporting property financials and rent rolls.
+- Every required attachment, certification, and explanatory schedule.
+- An internal manifest identifying the files approved for release.
+- A record of who approved the package and what they approved.
+- Delivery evidence tied to that exact submission version.
+
+Start with the governing documents and current reporting instructions. Fannie Mae’s multifamily servicing guide directs servicers to review required borrower or guarantor information and check quarterly and annual reporting compliance against the loan documents. That is a servicer obligation, not a universal borrower checklist.
+
+For your borrower-side workflow, require a reviewed package specification before assembly begins. Keep the obligation record and the submission record separate: use the former to define what is due and the latter to show what was prepared, approved, and delivered.
+
+## How should you define each lender’s package before assembly?
+
+Create a package specification at the **loan × borrower × reporting period** level. Add the collateral scope explicitly rather than relying on a property name.
+
+Use these fields as your operating checklist:
+
+| Specification field | What to approve |
+|---|---|
+| Reporting boundary | Borrower entity, loan identifier, and included properties |
+| Reporting period | Statement start and end dates, rent-roll date, and accounting basis |
+| Requirement source | Governing clause, amendment, or confirmed reporting instruction |
+| Submission format | Approved workbook, document format, file names, and attachment order |
+| Required components | Financial statements, schedules, certifications, and supporting files |
+| Delivery instruction | Authorized recipient or portal destination |
+| Review ownership | Financial reviewer, requirement reviewer, signatory, and release owner |
+| Completion evidence | Records required to close the reporting task |
+
+Require treasury or the designated debt-reporting owner to approve this specification. Route unresolved document conflicts to counsel or another authorized reviewer.
+
+Do not let a prior submission become the authority by default. Treat it as a reference, then check it against the approved current specification.
+
+Set an explicit rule for amendments and revised lender instructions: hold the affected package until someone approves the changed requirement and its effective reporting period.
+
+## How should AI assemble financials, rent rolls, and lender templates?
+
+Commission the assembly workflow around approved inputs and explicit transformations. Keep the property accounting system authoritative; use the reporting layer to prepare the lender’s requested presentation.
+
+### Freeze the input set
+
+Before preparation, require the controller to approve the source versions. Record the property, entity, reporting period, export time, and close status for each input.
+
+Keep reporting dates separate from export dates. Block a package if its required period or rent-roll date does not match the approved specification.
+
+For the close boundary, use the approach in [an AI-assisted quarter-end close without a black box](/blog/ai-assisted-quarter-end-close).
+
+### Approve the mapping into each template
+
+Require an explicit mapping from source accounts and schedules to lender-template lines. Document exclusions, sign conventions, consolidation rules, and approved adjustments.
+
+Fannie Mae’s annual financial analysis procedures instruct servicers to identify which borrower income and expense items are included on each statement line.
+
+Use that principle when designing your internal review: ask the reviewer to trace a populated template line back to its contributing source items.
+
+Require reproducible calculations for arithmetic. Reserve narrative drafting for explanations grounded in approved support; do not permit unsupported explanations of variances.
+
+### Reconcile before formatting for release
+
+Require checks that:
+
+- Template totals reconcile to approved statements.
+- Property schedules reconcile to the package’s collateral boundary.
+- Rent-roll dates match the specification.
+- Occupancy figures reconcile under the approved definition.
+- Workbook formulas remain intact.
+- No other borrower’s data appears in the outbound files.
+
+Fannie Mae’s reporting procedures specifically call for checking the operating statement’s physical occupancy against the latest quarter-end rent roll.
+
+Keep source references and working calculations in the internal review set. Include them in the lender-facing set only where required or approved.
+
+## What should happen when an attachment is missing or inconsistent?
+
+Make completeness a release condition, not a narrative assessment.
+
+Give every required component a controlled status: requested, received, validated, approved, or not applicable with authorization. Do not treat file presence alone as validation.
+
+Route unresolved items into an exception queue with:
+
+- The affected loan, borrower, and period.
+- The missing or conflicting component.
+- Its requirement source.
+- The person responsible for resolution.
+- The action needed and internal escalation date.
+- Whether the exception blocks release.
+- The evidence required to clear it.
+
+Distinguish missing data from conflicting data. Request an absent attachment; send inconsistent source values for reconciliation. Do not instruct the workflow to choose whichever value makes the package appear complete.
+
+If the reporting deadline approaches with an open blocker, require a human decision on escalation or lender communication. Do not let package preparation silently become permission to submit incomplete material.
+
+For disputed inputs, apply the review discipline in [when the model and property system disagree](/blog/reconciling-property-data-conflicts).
+
+## How should the review gate control certification and release?
+
+Separate financial review, requirement review, certification, and transmission authority.
+
+NIST’s AI Risk Management Framework calls for documented responsibilities and communication lines for AI risk management, along with clearly defined responsibility for ongoing monitoring and periodic review.
+
+Translate that guidance into named owners for this workflow:
+
+- **Controller:** Approve source financials, mappings, reconciliations, and adjustments.
+- **Asset manager:** Approve operating commentary and property-level explanations.
+- **Treasury or debt-reporting owner:** Confirm the package specification, deadline, recipient, and attachment completeness.
+- **Authorized signatory:** Review and execute required certifications.
+- **Release owner:** Verify that the outbound files match the approved manifest.
+
+Do not permit AI-generated signatures or inferred authorization. Require the named signatory to approve the actual certification text.
+
+Make approval specific to a package version. If a source statement, populated workbook, certification, or attachment changes afterward, reopen the affected review gate.
+
+Use [exception queues](/blog/ai-for-real-estate-investment-funds-exception-queues) to direct reviewer attention, but require an affirmative release decision for the complete submission set.
+
+## How should you retain evidence of delivery?
+
+Track preparation, approval, transmission, acknowledgment, and outstanding lender questions separately. Choose status labels that prevent “ready” from being confused with “sent.”
+
+Freddie Mac describes its Property Reporting System as a servicer application for collecting and validating property assessments and creating and resolving loan-compliance items. Do not assume that servicer workflow defines your borrower’s delivery route.
+
+Instead, confirm the route for each loan and require the release owner to retain:
+
+- The approved submission manifest and exact files.
+- Recipient or destination details.
+- Submission timestamp and available receipt identifier.
+- The sent message, portal confirmation, or other available delivery record.
+- Rejections, acknowledgment, and requests for additional information.
+- Any corrected package, its approval, and its delivery evidence.
+
+Require the record to answer: **Which version was sent, by whom, to which destination, and what evidence supports that status?**
+
+If no confirmation is available, keep that uncertainty visible and assign follow-up. Do not infer acceptance from a transmission attempt.
+
+For corrections, preserve the original submission and clearly identify its replacement. Ask the release owner to reconcile any lender request against the version actually delivered.
+
+## What would this look like? Illustrative example (synthetic)
+
+**Illustrative (fixture):** The following owner-operator, loans, requirements, and workflow events are synthetic. They do not describe a Prestyj customer or result.
+
+In this synthetic fixture, an owner-operator prepares reporting for a property-specific loan and a separate cross-collateralized loan.
+
+| Synthetic package | Synthetic specification | Synthetic issue and disposition |
+|---|---|---|
+| Property-specific loan | Lender workbook, approved operating statement, current rent roll, and signed certificate | Hold release because the certificate is unsigned |
+| Cross-collateralized loan | Consolidated workbook, property schedules, rent rolls, and approved commentary | Hold release because a property schedule uses an unapproved source version |
+
+For the synthetic property-specific package, require signatory approval before release. For the synthetic cross-collateralized package, replace the unapproved schedule and rerun the reconciliation before reopening review.
+
+After approval in this fixture, have the release owner compare the outbound files with the manifest, transmit through the approved route, and attach the delivery record.
+
+Use this fixture to test whether the proposed workflow handles incomplete packages without inventing missing material. Evaluate the package, exception record, approvals, and delivery evidence together—not just the populated workbook.
+
+## How should you evaluate the workflow before expanding it?
+
+Begin with a bounded reporting scope and an approved test specification. Use synthetic fixtures for failure testing, then require approval before introducing live borrower information.
+
+Ask the proposed workflow to demonstrate these acceptance conditions:
+
+- Populate the approved template without altering protected formulas.
+- Explain each financial mapping with the source attached.
+- Reject incorrect periods and collateral boundaries.
+- Hold missing attachments and unsigned certifications.
+- Reopen review after a material package change.
+- Keep internal notes and unrelated borrower data out of the submission.
+- Preserve the approved version alongside delivery evidence.
+
+Set operational measures before evaluation: reviewer corrections, unresolved blockers, reconciliation breaks, and submissions lacking delivery evidence. Establish your own acceptance thresholds rather than assuming a performance target.
+
+Keep the [system of record authoritative](/blog/keep-the-system-of-record). Treat any proposed accounting correction as a separate approval process, not a side effect of lender-package preparation.
+
+## Frequently asked questions
+
+### Can we reuse the same financial statements across lender packages?
+
+Approve reuse only where the entity boundary, property scope, period, accounting basis, and source version match. Recheck each lender’s presentation and attachment requirements. Avoid copying a finished package and changing only its cover sheet.
+
+### Should AI submit directly to the lender?
+
+Start with preparation and human-authorized release. Consider delegated transmission only after approving destination controls, access boundaries, version checks, and evidence requirements. Keep certification authority separate from transmission permission.
+
+### What if the lender changes its workbook?
+
+Treat the revised workbook as a specification change. Review its fields, formulas, instructions, and effective period. Reapprove mappings before use, and retain the prior version with the packages prepared from it.
+
+### Does a complete package establish covenant compliance?
+
+Do not use package completeness as a covenant conclusion. Require a separate review of applicable definitions, calculations, thresholds, and certifications. Keep package assembly focused on delivering the approved reporting set.
+
+## Review and limitations
+
+Assign financial accuracy to the controller, operating explanations to asset management, reporting requirements to treasury, and legal interpretation to counsel or another authorized reviewer. Require the designated signatory to review certifications and the release owner to verify transmission evidence.
+
+This article recommends a borrower-side production framework. It does not interpret a specific loan agreement, provide accounting or legal advice, establish covenant compliance, or prescribe retention periods. The agency sources below describe their respective servicing requirements; do not apply them as universal borrower obligations.
+
+Prestyj builds and operates AI agents for institutional real estate that deliver reviewed work product with the source attached, controlled by your review rules and review gates, while the system of record stays authoritative.
+
+## Sources
+
+- [Fannie Mae Multifamily Guide — Loan Agreement Compliance](https://mfguide.fanniemae.com/node/18181): Supports the statement that servicers must review required borrower or guarantor information and confirm quarterly and annual reporting compliance against loan documents.
+- [Fannie Mae Multifamily Guide — Financial Analysis of Operations](https://mfguide.fanniemae.com/node/18131): Supports identifying borrower income and expense items included on statement lines and checking physical occupancy against the latest quarter-end rent roll.
+- [Freddie Mac Multifamily — Asset Management](https://mf.freddiemac.com/lenders/asset): Supports the description of PRS as a servicer application for collecting and validating property assessments and managing loan-compliance items.
+- [NIST — AI Risk Management Framework Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/): Supports documented AI-risk responsibilities and communication lines, plus defined ownership for ongoing monitoring and periodic review.
+
+For a workflow discussion centered on the lender’s actual submission package, bring a redacted reporting specification and template to the [lender-reporting workflow demo](/book-demo). Use the discussion to define the finished work product, review gates, exception ownership, and delivery evidence.

@@ -1098,12 +1098,12 @@
     "queries": [
       "how do i connect my brokerage account to a chatgpt plugin",
       "chatgpt custom plugins",
+      "custom gpt for yardi data",
       "custom plugin chatgpt",
-      "custom chatgpt plugins",
-      "custom gpt for yardi data"
+      "does credcore have a chatgpt plugin and a claude connector?"
     ],
-    "evidence": "avg position 9.1 on 118 impressions, 1 clicks (28d)",
-    "score": 16.196,
+    "evidence": "avg position 9.3 on 105 impressions, 1 clicks (28d)",
+    "score": 14.254,
     "createdAt": "2026-11-05T12:00:47.615Z",
     "status": "open"
   },
@@ -1500,8 +1500,8 @@
     "queries": [
       "quickbooks mcp"
     ],
-    "evidence": "~83 weighted impressions/citations (gsc); best live page position 63.9",
-    "score": 10.375,
+    "evidence": "~86 weighted impressions/citations (gsc); best live page position 62.4",
+    "score": 10.75,
     "createdAt": "2026-11-09T12:03:29.301Z",
     "status": "open"
   },
@@ -1896,12 +1896,12 @@
     "queries": [
       "how do i connect my brokerage account to a chatgpt plugin",
       "chatgpt custom plugins",
+      "custom gpt for yardi data",
       "custom plugin chatgpt",
-      "custom chatgpt plugins",
-      "custom gpt for yardi data"
+      "does credcore have a chatgpt plugin and a claude connector?"
     ],
-    "evidence": "118 impressions, CTR 0.9% vs ~2.0% expected at position 9.1 (28d)",
-    "score": 6.785,
+    "evidence": "105 impressions, CTR 0.9% vs ~2.0% expected at position 9.3 (28d)",
+    "score": 5.513,
     "createdAt": "2026-11-16T12:06:50.710Z",
     "status": "open"
   },
@@ -1915,8 +1915,8 @@
       "zapier vs composio",
       "composio custom mcp"
     ],
-    "evidence": "avg position 8.4 on 125 impressions, 0 clicks (28d)",
-    "score": 18.75,
+    "evidence": "avg position 8.5 on 128 impressions, 0 clicks (28d)",
+    "score": 19.2,
     "createdAt": "2026-11-16T12:06:50.710Z",
     "status": "open"
   },
@@ -2728,8 +2728,8 @@
       "zapier vs composio",
       "composio custom mcp"
     ],
-    "evidence": "125 impressions, CTR 0.0% vs ~2.5% expected at position 8.4 (28d)",
-    "score": 15.625,
+    "evidence": "128 impressions, CTR 0.0% vs ~2.5% expected at position 8.5 (28d)",
+    "score": 16,
     "createdAt": "2026-11-20T12:01:20.365Z",
     "status": "open"
   },
@@ -2740,8 +2740,8 @@
     "queries": [
       "quickbooks mcp server"
     ],
-    "evidence": "~30 weighted impressions/citations (gsc); best live page position 31.3",
-    "score": 3.75,
+    "evidence": "~33 weighted impressions/citations (gsc); best live page position 30.2",
+    "score": 4.125,
     "createdAt": "2026-11-20T12:01:20.365Z",
     "status": "open"
   },
@@ -3496,9 +3496,369 @@
     "queries": [
       "quickbooks claude connector"
     ],
-    "evidence": "~20 weighted impressions/citations (gsc); best live page position 33.1",
-    "score": 2.5,
+    "evidence": "~24 weighted impressions/citations (gsc); best live page position 32.0",
+    "score": 3,
     "createdAt": "2026-11-27T12:05:12.231Z",
+    "status": "open"
+  },
+  {
+    "id": "new-topic:portfolio-intelligence",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "portfolio intelligence"
+    ],
+    "evidence": "~25 weighted impressions/citations (gsc); best live page position 56.3",
+    "score": 3.125,
+    "createdAt": "2026-11-30T12:05:30.281Z",
+    "status": "open"
+  },
+  {
+    "id": "new-topic:snowflake-mcp-server",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "snowflake mcp server"
+    ],
+    "evidence": "~20 weighted impressions/citations (gsc); best live page position 32.3",
+    "score": 2.5,
+    "createdAt": "2026-11-30T12:05:30.281Z",
+    "status": "open"
+  },
+  {
+    "id": "research-ef4feea008",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can AI keep our real estate fund's fundraising track record updated from administrator reports and property cash flows?"
+    ],
+    "evidence": "LLM web research (fund): Search surfaced Relli's track-record presentation template and Asset Class's real estate fund platform. Relli explains presentation fields; Asset Class emphasizes fundraising, portfolio records and investor operations. Gap inferred from these pages: an operational walkthrough for refreshing an institutional manager's track record, preserving deal attribution, separating realized and unrealized investments, and producing dated fundraising tables for IR approval. These are proposed buyer questions, not verified search-volume data. URLs: https://www.relli.co/learn/how-to-present-a-real-estate-track-record ; https://www.assetclass.ai/real-estate",
+    "score": 57,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-346a333134",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "How can AI prepare each lender's reporting package across our commercial property portfolio?"
+    ],
+    "evidence": "LLM web research (owner-operator): Prophia appears for owner-side loan intelligence, explicitly covering source-linked covenants, deadlines and reporting requirements. LoanBoss's Connor Group case study also describes automated lender reporting. The narrower content opportunity is not covenant extraction: it is assembling each lender's actual submission package from property financials, rent rolls and loan-specific templates, tracking missing attachments, and retaining evidence of delivery. The pages found provide less detail on that complete borrower-side production process. URLs: https://www.prophia.com/loan-intelligence ; https://6217299.fs1.hubspotusercontent-na1.net/hubfs/6217299/LoanBoss%20Case%20Study%20-%20The%20Connor%20Group.pdf",
+    "score": 57,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "done"
+  },
+  {
+    "id": "research-b85ad22ff0",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can AI turn our fund's side-letter reporting obligations into scheduled deliverables for investor relations?"
+    ],
+    "evidence": "LLM web research (fund): Ontra ranks with a substantive side-letter commitments product covering abstraction, assignment and compliance monitoring; IQ-EQ provides practical guidance on integrating obligations into task workflows. Broad side-letter tracking is therefore not an empty category. The inferred gap is narrower: showing how a real estate fund produces bespoke property-level attachments, notices and reporting schedules for individual LPs after counsel approves the obligations, rather than merely recording and monitoring them. URLs: https://www.ontra.ai/solutions/side-letters/ ; https://iqeq.com/wp-content/uploads/2026/01/IQ-EQ-KE-Side-Letters-Guide-Jan-2026.pdf",
+    "score": 55,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-913218d3c0",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can AI identify which commercial leasing commissions are billable now from executed agreements and tenant commencement dates?"
+    ],
+    "evidence": "LLM web research (brokerage): Dealius's QuickBooks integration page and the RealNex–Dealius product sheet cover commission accounting, receivables, payment synchronization and forecasting. The underexplained step is upstream of accounting: reading the commission agreement, identifying the contractual billing trigger, finding evidence that the trigger occurred, and assembling a supported invoice recommendation for brokerage finance. This is a commission-revenue operations angle, not another integration-boundary article. URLs: https://dealius.com/dealius-x-quickbooks/ ; https://www.realnex.com/images/realnex/brochure/realnex-sellsheet-dealius.pdf",
+    "score": 55,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-96b4f29106",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can AI produce weekly seller reports from our CRE CRM, tour notes, buyer emails and marketing analytics?"
+    ],
+    "evidence": "LLM web research (brokerage): Buildout has direct competing content: automated owner's reports covering marketing collateral and email performance, plus workflow automation with AI-drafted follow-ups and owner updates. Generic seller-report generation is already covered. The narrower gap is a cross-system report that consolidates substantive buyer objections, tour outcomes, unanswered questions and next actions alongside marketing metrics, with confidential buyer details handled appropriately. URLs: https://www.buildout.com/blog-posts/buildouts-owners-reports-provide-transparency-and-clarity ; https://www.buildout.com/platform/workflow-automation",
+    "score": 54,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-9fa1c39b5c",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "How can AI assemble lender reimbursement packages for tenant improvements and property capex?"
+    ],
+    "evidence": "LLM web research (owner-operator): Datagrid provides detailed draw-review content covering budgets, invoices, lien waivers and Procore; Pacific Software Ventures also describes AI construction draw assembly. Broad construction-draw automation is not a content vacuum. The inferred opening is an owner-operator-specific guide to TI and capex reserve reimbursements across existing assets: paid-invoice evidence, qualifying cost categories, prior reimbursements, lender forms and reserve balances. The surfaced content concentrates more on development construction draws than recurring operating-portfolio reimbursements. URLs: https://datagrid.com/blog/ai-agents-automate-property-financial-modeling-commercial-real-estate-brokers ; https://pacificsoftwareventures.com/ai-for-commercial-real-estate-developers",
+    "score": 54,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-02019c5c4b",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can AI complete an institutional real estate DDQ using our current fund data instead of recycling last year's answers?"
+    ],
+    "evidence": "LLM web research (fund): AutoRFP.ai targets investment-manager DDQs directly, V7 has a real-estate-specific AI DDQ guide, and ANREV supplies the institutional questionnaire and implementation materials. Generic AI DDQ drafting is already competitive. The narrower opportunity is a worked production process for refreshing quantitative schedules and operating facts from administrator and asset-management records, distinguishing reusable policy language from answers requiring new calculations or owner confirmation. URLs: https://autorfp.ai/teams/investor-relations ; https://www.v7labs.com/blog/real-estate-due-diligence-questionnaire ; https://www.anrev.org/en/standards/due-diligence-questionnaire/",
+    "score": 53,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-f964164db9",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can AI prepare a seller's bid comparison from commercial property LOIs and track revised offers?"
+    ],
+    "evidence": "LLM web research (brokerage): CRE Ops Guide has a directly matching article comparing AI call-for-offers bid-grid approaches, while Serif discusses tracking LOI versions within deal coordination. This is a narrow gap rather than an untouched subject: an institutional investment-sales example showing successive bid rounds, price credits, deposits, financing conditions, diligence periods and closing dates, with a change history and a seller-ready comparison. The surfaced specialist article means this opportunity should score below less directly answered questions. URLs: https://creopsguide.com/blog/ai-cre-call-for-offers-bid-grid-compared/ ; https://www.serif.ai/industries/ai-for-commercial-real-estate",
+    "score": 51,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-33cd48fe6b",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "How can AI track tenant estoppel and SNDA collection against our sale or refinancing closing requirements?"
+    ],
+    "evidence": "LLM web research (owner-operator): Pyxis Labs lists tenant estoppel workflows, and Serif describes collecting estoppels and SNDAs as part of transaction coordination. Legal materials explain why particular certificates and signatures matter. The underdeveloped content angle is closing readiness rather than lease discrepancy analysis: mapping required tenants and coverage thresholds to received documents, tracking signatures and aging requests, and producing a counsel-reviewed outstanding-items schedule. URLs: https://pyxislabs.ai/atlas ; https://www.serif.ai/industries/ai-for-commercial-real-estate ; https://swsslaw.com/wp-content/uploads/2025/08/SW-clip-Commercial-Property-Executive-The-ABCs-of-Estoppels-and-SNDAs-3-27-23.pdf",
+    "score": 51,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-6c1cff0513",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can AI prepare a commercial BOV in our firm's template using our own approved comps and valuation workbook?"
+    ],
+    "evidence": "LLM web research (brokerage): King & Company already publishes a specific AI first-pass BOV workflow, and Antela markets BOV and listing-presentation assistance. Consequently, a general 'AI BOV' article would offer little differentiation. The remaining inferred opening is an implementation-level example of recurring team production: selecting from the firm's licensed comp library, populating its existing workbook and branded presentation, and carrying broker-approved assumptions consistently into the client deliverable. URLs: https://www.kingcompanyconsulting.com/insights/ai-broker-opinion-of-value-first-pass ; https://www.antela.ai/ai-commercial-real-estate",
+    "score": 48,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-connectors-3ec46cc9b0",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can one custom MCP server connect our CRM to both Claude and ChatGPT, or do we need two integrations?"
+    ],
+    "evidence": "LLM web research (connectors, founder, service=connectors): Found in search: Transica's guide explicitly covers connecting the same API to Claude and ChatGPT; Microsoft's EnterpriseMCP documentation describes client registration for both assistants. Sources: https://transica.dev/guides/add-your-api-to-claude-and-chatgpt and https://github.com/microsoft/EnterpriseMCP/blob/main/README.md. Inferred content gap: a buyer-facing explanation of which backend components are reusable and which authentication registrations, workspace approvals and ongoing support obligations remain client-specific—not another installation tutorial.",
+    "score": 58,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-connectors-3c3c7ba25d",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Will disabling an employee in Okta immediately revoke their custom Claude connector access?"
+    ],
+    "evidence": "LLM web research (connectors, it-leader, service=custom-claude-connectors): Found in search: Anthropic describes centrally managed connector authorization through an identity provider; Salesforce documents explicit MCP token revocation; Redpanda warns that already-issued access tokens can remain valid until expiry after client revocation. Sources: https://claude.com/resources/articles/enterprise-managed-auth and https://developer.salesforce.com/blogs/2026/06/how-to-secure-salesforce-hosted-mcp-servers and https://docs.redpanda.com/agentic-data-plane/connect/remote-mcp-clients/. Inferred content gap: a cross-system offboarding explanation that distinguishes IdP deprovisioning, connector sessions, refresh tokens and downstream credentials, with an explicit revocation-latency commitment for a custom build.",
+    "score": 56,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-connectors-bfbcb99ba2",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can a hosted custom MCP server meet our data residency requirements without storing CRM records in its logs?"
+    ],
+    "evidence": "LLM web research (connectors, it-leader, service=custom-mcp-servers): Found in search: OpenAI's MCP documentation says third-party MCP servers have their own retention and residency policies; MongoDB warns that MCP logs and exports can contain sensitive information; AWS documents its own server's transient storage behavior. Sources: https://developers.openai.com/api/docs/guides/tools-connectors-mcp and https://www.mongodb.com/docs/mcp-server/local-mcp/security-best-practices/ and https://docs.aws.amazon.com/agent-toolkit/latest/userguide/data-protection.html. Inferred content gap: a procurement-ready data-flow and retention schedule covering connector hosting, observability, backups and AI-provider processing separately, rather than treating hosting region as the entire answer.",
+    "score": 57,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-connectors-22323052cf",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Do we need a separate custom MCP server for NetSuite, or can someone build tools inside NetSuite's existing AI Connector Service?"
+    ],
+    "evidence": "LLM web research (connectors, ops-leader, service=connectors): Found in search: Oracle's FAQ directly distinguishes standard tools from custom tools for specialized workflows and single-step operations; NetSuite also offers custom AI implementation support. Sources: https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_4160616848.html and https://www.netsuite.com/portal/products/artificial-intelligence-ai/mcp-server.shtml. Inferred content gap: an independent architectural buying decision between extending the native service and commissioning an external server, including cross-application requirements, operational ownership and reasons not to add another hosted component.",
+    "score": 58,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-connectors-90f4a84ee2",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Who fixes our custom Claude connector when the ERP API changes, and what support coverage do we actually need?"
+    ],
+    "evidence": "LLM web research (connectors, ops-leader, service=done-for-you-claude-connectors): Found in search: Portkeel explicitly includes upstream API drift fixes and authentication upkeep but excludes 24/7 pager coverage. Codersarts publishes maintenance tiers with different response targets, while Errandkit describes ongoing support as business-hours best effort. Sources: https://portkeel.com/services/managed-maintenance and https://www.codersarts.com/solutions/operations/mcp-maintenance and https://errandkit.com/services/mcp-servers/. Inferred content gap: a business-continuity guide distinguishing acknowledgement from restoration targets, assigning responsibility across ERP, connector and assistant providers, and defining after-hours escalation for operationally critical connectors.",
+    "score": 58,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-connectors-011b41f920",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Will connecting our operations team to NetSuite through MCP slow down the integrations we already run?"
+    ],
+    "evidence": "LLM web research (connectors, ops-leader, service=custom-mcp-servers): Found in search: Oracle's NetSuite AI Connector FAQ covers governance and concurrency; Workato's MCP FAQ documents configurable throttling and cumulative quotas, with no limits enforced by default when left blank. Microsoft's architecture describes per-tenant quotas to prevent one agent starving other workloads. Sources: https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_4160616848.html and https://docs.workato.com/en/mcp/faqs.html and https://github.com/microsoft/agenticai-design-patterns/blob/main/assets/ai-gateway/multi-tenant-mcp-gateway/docs/architecture.md. Inferred content gap: an operations-focused capacity plan showing how a custom connector protects existing ERP workloads through reserved headroom, request budgets, concurrency caps and backpressure.",
+    "score": 55,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-connectors-82c7f89b51",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Should we build our SaaS product's MCP server in-house or hire someone to build and maintain it?"
+    ],
+    "evidence": "LLM web research (connectors, founder, service=custom-mcp-servers): Found in search: Prismatic markets MCP infrastructure for B2B SaaS with customer isolation and authentication; AWS's multi-tenant agent guidance identifies tenant identity, observability, isolation and noisy-neighbor concerns; Errandkit sells custom builds and ongoing operation. Sources: https://prismatic.io/platform/mcp-for-ai-agents/ and https://aws.amazon.com/blogs/machine-learning/building-multi-tenant-agents-with-amazon-bedrock-agentcore/ and https://errandkit.com/services/mcp-servers/. Inferred content gap: a founder-specific build-versus-outsource decision based on internal engineering ownership, customer authentication complexity and recurring maintenance responsibility, rather than a platform feature comparison.",
+    "score": 56,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-connectors-b4c97ee75a",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can our customers use one hosted MCP server without exposing one customer's data or credentials to another?"
+    ],
+    "evidence": "LLM web research (connectors, founder, service=custom-mcp-servers): Found in search: Prismatic explicitly promises multi-tenant isolation, Google Cloud compares shared and tenant-specific MCP deployments, and Microsoft's reference architecture describes tenant-scoped tools, credentials, quotas and logs. Sources: https://prismatic.io/platform/mcp-for-ai-agents/ and https://docs.cloud.google.com/architecture/multi-tenant-agentic-ai-system and https://github.com/microsoft/agenticai-design-patterns/blob/main/assets/ai-gateway/multi-tenant-mcp-gateway/docs/architecture.md. Inferred content gap: a custom-build buying guide explaining when shared hosting is appropriate, when a customer needs dedicated deployment, and which tenant-isolation guarantees should appear in the delivery scope.",
+    "score": 57,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-connectors-a89cd1c117",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can we roll out a private ChatGPT integration to employees without publishing it in the public app directory?"
+    ],
+    "evidence": "LLM web research (connectors, it-leader, service=custom-chatgpt-plugins): Found in search: OpenAI documents connecting custom MCP servers and workspace-specific creation and publishing permissions. Transica separately discusses public directory submission for discoverability. Sources: https://developers.openai.com/api/docs/guides/custom-mcp-server and https://help-lb.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt and https://transica.dev/guides/add-your-api-to-claude-and-chatgpt. Inferred content gap: a private enterprise deployment brief separating internal workspace publishing from public distribution, with customer/vendor responsibilities for OAuth registration, administrator approval and employee rollout.",
+    "score": 56,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-custom-builds-a0143b618d",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "When is HubSpot's prospecting agent enough, and when do we need a custom agent for sales follow-up?"
+    ],
+    "evidence": "LLM web research (custom-builds, sales-leader, service=ai-sales-agents): Search surfaced HubSpot's configuration and settings documentation, covering adaptive outreach, sequence steps, contact sources and exclusion segments. These explain the native product rather than when custom development becomes justified. Inferred content gap: a workflow-specific native-versus-custom decision guide for teams needing external account signals, cross-system suppression and bespoke approval policies—not a generic vendor comparison. URLs: https://knowledge.hubspot.com/prospecting/configure-prospecting-agent ; https://knowledge.hubspot.com/prospecting/manage-prospecting-agent-settings . ([knowledge.hubspot.com](https://knowledge.hubspot.com/prospecting/configure-prospecting-agent))",
+    "score": 58,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-custom-builds-d940524020",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "How do we stop an AI sales agent from contacting customers, opted-out prospects or accounts another rep is already working?"
+    ],
+    "evidence": "LLM web research (custom-builds, sales-leader, service=ai-sales-agents): HubSpot's settings documentation surfaced for exclusion searches and explicitly supports segments the agent must never source from or contact. The reviewed page does not explain coordination across multiple outreach platforms or suppression changes after a message is scheduled. Inferred gap: account-level contact arbitration, send-time suppression checks and cancellation of queued outreach when ownership or consent changes. URL: https://knowledge.hubspot.com/prospecting/manage-prospecting-agent-settings . ([knowledge.hubspot.com](https://knowledge.hubspot.com/prospecting/manage-prospecting-agent-settings))",
+    "score": 55,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-custom-builds-921058daff",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can we add an AI marketing agent without replacing our legal approval process in Workfront?"
+    ],
+    "evidence": "LLM web research (custom-builds, marketing-leader, service=ai-marketing-agents): Jasper has directly relevant competitor content explaining that it is not an approvals layer and can work with Adobe Workfront while retaining existing approval and publishing infrastructure. This is an implementation-depth opportunity, not an absent topic. Inferred gap: a worked design showing how approval status binds to a particular asset version, what edits invalidate approval and how the publishing system blocks unsigned versions. URL: https://www.jasper.ai/blog/where-jasper-fits-in-financial-services-marketing . ([jasper.ai](https://www.jasper.ai/blog/where-jasper-fits-in-financial-services-marketing))",
+    "score": 57,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-custom-builds-013ec8f504",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "How do we let an AI marketing agent optimize campaigns without letting it increase ad spend on its own?"
+    ],
+    "evidence": "LLM web research (custom-builds, marketing-leader, service=ai-marketing-agents): Jasper's multi-channel campaign execution article surfaced and explicitly says campaign-budget changes may need additional controls. The reviewed implementation guidance stays at the level of defining responsibilities and approval requirements. Inferred gap: enforceable per-campaign spending ceilings, cumulative limits across agents, approval for budget increases and a clear distinction between recommending a change and executing it. URL: https://www.jasper.ai/blog/agents-automating-campaign-execution . ([jasper.ai](https://www.jasper.ai/blog/agents-automating-campaign-execution))",
+    "score": 54,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-custom-builds-4376a7c1d6",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Can one AI marketing agent work across our brands without mixing confidential briefs, product claims or publishing accounts?"
+    ],
+    "evidence": "LLM web research (custom-builds, marketing-leader, service=ai-marketing-agents): Jasper's retail and consumer goods page explicitly addresses multi-brand portfolios through distinct voices, style guides and knowledge bases. Its Studio documentation also describes selectable agent context. Inferred gap: explaining the difference between brand personalization and enforceable isolation of confidential knowledge, credentials and publishing destinations, especially when the same team serves several brands. URLs: https://www.jasper.ai/solutions/by-industry/retail-and-consumer-goods ; https://help.jasper.ai/hc/en-us/articles/36783295610395-Jasper-Studio . ([jasper.ai](https://www.jasper.ai/solutions/by-industry/retail-and-consumer-goods))",
+    "score": 53,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-custom-builds-2413fe7838",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "How do we prevent an AI operations agent from issuing the same refund or creating the same order twice after a timeout?"
+    ],
+    "evidence": "LLM web research (custom-builds, ops-leader, service=ai-operations-agents): Temporal's agent memory and state documentation directly demonstrates refund-agent recovery and explains reconciling with Stripe using the same idempotency key after a crash. Its Activities documentation recommends idempotent actions. The technical mechanism is already covered; the inferred buyer-content gap is an operations-facing specification for duplicate prevention, reconciliation ownership and safe recovery across systems that do not share transaction boundaries. URLs: https://docs.temporal.io/ai/featured/memory-state-stripe ; https://docs.temporal.io/activities . ([docs.temporal.io](https://docs.temporal.io/ai/featured/memory-state-stripe))",
+    "score": 56,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-custom-builds-d4aa4783f7",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "What happens if nobody approves an AI agent's purchase or refund request before the deadline?"
+    ],
+    "evidence": "LLM web research (custom-builds, ops-leader, service=ai-operations-agents): n8n's official human-review reference documents approval timeouts and warns about paused executions accumulating. Its production oversight article explains approval gates before tool execution. Inferred gap: a business continuity playbook specifying substitute approvers, escalation deadlines, cancellation versus retry, and revalidation of prices or customer eligibility before delayed execution—not review-queue metrics. URLs: https://github.com/n8n-io/skills/blob/main/skills/n8n-ai-nodes-official/references/HUMAN_REVIEW.md ; https://blog.n8n.io/production-ai-playbook-human-oversight/ . ([github.com](https://github.com/n8n-io/skills/blob/main/skills/n8n-ai-nodes-official/references/HUMAN_REVIEW.md))",
+    "score": 51,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-custom-builds-7c30178bea",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "Should our enterprise AI agent use its own identity or act on behalf of each employee, and how do we audit both?"
+    ],
+    "evidence": "LLM web research (custom-builds, cto, service=enterprise-ai-automation): Microsoft Foundry documentation distinguishes application-only from delegated access and separates identity logs from tool-call tracing. Workato's runtime governance article advocates end-user connections rather than shared service accounts. Inferred gap: a cross-platform architecture decision for workflows mixing unattended work and employee-triggered actions, with correlated agent, requesting-user and approving-user identities. URLs: https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-identity ; https://www.workato.com/the-connector/how-to-govern-ai-agents-at-runtime/ . ([learn.microsoft.com](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-identity))",
+    "score": 58,
+    "createdAt": "2026-11-30T12:05:41.034Z",
+    "status": "open"
+  },
+  {
+    "id": "research-custom-builds-1d0185964a",
+    "kind": "new-topic",
+    "path": null,
+    "queries": [
+      "How do we stop emails and documents from tricking our AI agent into exporting customer data or bypassing approval?"
+    ],
+    "evidence": "LLM web research (custom-builds, cto, service=enterprise-ai-automation): Anthropic's containment research surfaced and explicitly distinguishes environmental restrictions from probabilistic model defenses, including risks introduced by external content and connectors. This is not an uncovered security topic. Inferred gap: a buyer-ready implementation blueprint for business agents reading inboxes and documents, specifying credential isolation, outbound destination restrictions and approval enforcement outside the model. URL: https://www.anthropic.com/research/how-we-contain-claude . ([anthropic.com](https://www.anthropic.com/research/how-we-contain-claude?utm_source=openai))",
+    "score": 56,
+    "createdAt": "2026-11-30T12:05:41.034Z",
     "status": "open"
   }
 ]
