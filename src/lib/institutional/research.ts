@@ -188,6 +188,17 @@ export const researchArticles: readonly ResearchArticle[] = [
     description:
       "A borrower-side framework for assembling lender-specific submissions, resolving missing attachments, approving release, and retaining delivery evidence.",
   },
+  {
+    slug: "one-mcp-server-claude-chatgpt",
+    lane: "connectors",
+    service: "connectors",
+    capabilities: [],
+    topics: ["integration", "review-controls", "access-boundaries"],
+    category: "AI connectors",
+    title: "Shared server, separate assistant acceptance",
+    description:
+      "How to commission reusable source-system integration without assuming Claude and ChatGPT have identical authentication, administration or user experience.",
+  },
 ] as const;
 
 export function articleLane(article: Pick<ResearchArticle, "lane">): ArticleLane {

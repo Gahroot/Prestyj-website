@@ -1,0 +1,235 @@
+---
+title: "One Custom MCP Server for Claude and ChatGPT?"
+description: "Commission a shared MCP backend for Claude and ChatGPT, with separate authentication, admin setup and acceptance tests. Learn what to put in the scope."
+date: "2026-12-07"
+author: "Nolan Grout"
+keywords:
+  - "one MCP server for Claude and ChatGPT"
+  - "custom MCP server"
+  - "Claude ChatGPT integration"
+  - "shared MCP backend"
+  - "MCP authentication"
+---
+
+Yes—scope a shared custom MCP backend for Claude and ChatGPT, subject to testing in each assistant. Both document connections to remote custom MCP servers. Commission reusable source-system integration, but require separate authentication, administration and user-experience acceptance for each assistant.
+
+## What should “one MCP server” mean in the scope?
+
+Define “one” before approving a proposal. Ask whether it means a shared codebase, a shared running deployment, a shared endpoint or a shared set of business tools.
+
+For procurement, use this distinction:
+
+| Delivery layer | What to request |
+| --- | --- |
+| Source-system integration | Shared adapters, field mappings, business rules and error handling |
+| MCP tool contract | A maintained definition of tool names, inputs, outputs and permission requirements |
+| Hosting | An explicit decision about shared or isolated deployments |
+| Assistant connection | Configuration and acceptance for Claude and ChatGPT separately |
+| Operations | Named ownership for monitoring, credential changes, releases and rollback |
+
+Prefer a shared core where the business requirements match. Do not require a shared runtime merely to satisfy the phrase “one integration.”
+
+Ask the builder to identify every proposed assistant-specific component and explain its purpose. Require a distinction between configuration, presentation work and duplicated business logic.
+
+For an [AI connectors](/connectors) engagement, make the deliverable a working business workflow in each named assistant—not just an endpoint that responds to a connection test.
+
+**Decision rule:** approve reuse at the business-logic level; approve deployment sharing only after reviewing access, network and operational requirements.
+
+## What should be reusable, and what needs separate acceptance?
+
+Request reuse of the work that describes your company’s systems and rules:
+
+- How to query the approved ERP, CRM, database or document store.
+- Which fields each tool may return.
+- How to represent missing, withheld or conflicting records.
+- Which business validations must pass before an action.
+- How to produce evidence references and operational logs.
+
+Treat this as your preferred architecture, not a promise that every component must remain identical.
+
+Claude documents remote custom connectors and an organization setup process followed by individual user connection. OpenAI documents custom MCP connections, private testing and administrator publication for workspace use.
+
+Accordingly, require separate acceptance records for:
+
+- Adding the connection in the intended workspace.
+- Completing sign-in with the intended identity.
+- Discovering the approved tools.
+- Selecting the right tool for a business request.
+- Presenting returned records and evidence clearly.
+- Handling denied access without substituting unauthorized information.
+- Obtaining any required approval before an action.
+
+Do not ask whether the assistants produce identical prose. Ask whether they respect the same business boundaries and complete the approved task correctly.
+
+**Decision rule:** share the business contract; test each assistant’s execution of that contract independently.
+
+## How should authentication and permissions be scoped?
+
+Do not accept “OAuth included” as a complete authentication specification. Require the builder to document the identity flow for each assistant.
+
+OpenAI’s connection documentation describes OAuth configuration through supplied client credentials, Client ID Metadata Documents or dynamic client registration, depending on configuration and authorization-server support. Claude’s documentation also describes OAuth client configuration choices.
+
+Request an authentication worksheet covering:
+
+- **Client setup:** which registration mechanism each assistant will use.
+- **User identity:** how the server establishes the authenticated person.
+- **Organization boundary:** how the server selects the correct company or tenant.
+- **Source access:** whether downstream calls use delegated user access or a service identity.
+- **Scopes:** what each granted permission permits.
+- **Session continuity:** how renewal, expiry and reauthentication will be tested.
+- **Revocation:** how access is removed and how removal is verified.
+
+Separate assistant-to-server authorization from server-to-source authorization in the design review. Ask for a diagram showing both, including where credentials are stored and which component validates them.
+
+The MCP authorization specification requires servers to verify that access tokens are intended for that server and prohibits accepting or forwarding other tokens.
+
+Turn that requirement into negative tests. Ask the reviewer to attempt access with an expired token, a token for the wrong resource and an identity lacking the requested permission.
+
+Claude also warns that a shared connector credential gives its users the access attached to that credential. Do not treat successful sign-in as proof of individual source-system permissions.
+
+**Decision rule:** accept authentication only after the intended access succeeds and prohibited access fails in each assistant.
+
+For a deeper design review, use the [OAuth for MCP servers](/connectors/oauth-for-mcp-servers) checklist alongside the statement of work.
+
+## When should you request separate deployments?
+
+Distinguish a separate deployment from a separate integration codebase. Ask for isolation where your requirements demand it, while retaining shared adapters and business rules where appropriate.
+
+Consider separate deployments when you require:
+
+- Independent credential storage or authorization administration.
+- Distinct network boundaries.
+- Different approved tool catalogs.
+- Separate release approval or rollback.
+- Independent operational ownership.
+- Contractual isolation between business units or customers.
+
+For each reason, ask whether configuration within a shared service is acceptable or whether physical deployment separation is required. Have the relevant security or infrastructure owner sign off.
+
+Network acceptance deserves its own workstream. Claude’s remote-connector documentation says connections originate from Anthropic infrastructure and require a reachable server. OpenAI documents public HTTPS endpoints and a Secure MCP Tunnel option for supported connections to private servers.
+
+Do not approve a network design solely because it works from a developer’s laptop. Require a connection test from each intended assistant, through the proposed production network path.
+
+If the source systems must remain private, review the boundary between the assistant-facing connection and downstream system access. Use [Public MCP endpoint, private ERP](/blog/managed-mcp-claude-on-prem-erp-private-access) for that narrower infrastructure discussion.
+
+**Decision rule:** require a stated isolation or operating need for each separate deployment; do not treat the assistant’s name alone as sufficient justification.
+
+## Illustrative example (synthetic)
+
+**Everything in this section is synthetic: the organization, workflow, tool names, architecture and acceptance conditions. It is not a Prestyj customer example or a delivery commitment.**
+
+A synthetic operations business wants staff to ask Claude or ChatGPT about customer orders. The synthetic workflow combines order records from an ERP, account ownership from a CRM and delivery notes from a document store.
+
+For this synthetic build, propose a shared backend with:
+
+- `find_customer_orders` to retrieve permitted order summaries.
+- `get_order_evidence` to return approved source references.
+- `prepare_followup` to produce a draft without sending it.
+
+Keep source mappings and access checks in the shared implementation. Request separate connection configuration and acceptance sessions for Claude and ChatGPT.
+
+Use the same synthetic business request in each assistant: “Show the delayed orders for the accounts I manage, with supporting delivery notes.”
+
+Require the following synthetic acceptance outcomes:
+
+- The authorized test user receives only permitted account records.
+- The restricted test user cannot retrieve another owner’s records.
+- Missing delivery evidence is reported as unavailable.
+- Conflicting source statuses remain visible rather than being silently combined.
+- Preparing a follow-up does not send a message or update a record.
+- A reviewer can trace each returned order to its permitted source evidence.
+
+Do not require identical wording. Require equivalent access boundaries, traceable records and correct task completion.
+
+If the synthetic business later requests a ChatGPT-specific interactive screen, scope that presentation work separately. Preserve the shared retrieval rules unless the business requirement itself changes.
+
+## How should you test compatibility before accepting delivery?
+
+Ask for an acceptance matrix organized by assistant, user role and business task. Reject a handoff consisting only of screenshots showing that the connection was added.
+
+Require these test groups:
+
+### Connection and identity
+
+Check connection setup, authorization, reconnection, expiry, revocation and workspace access. Record the tested account type, workspace policy and connection method.
+
+### Tool selection and task completion
+
+Ask testers to use direct requests, ambiguous requests and requests outside the approved scope. Check whether the assistant selects the appropriate tool and asks for clarification where required.
+
+OpenAI’s developer documentation recommends descriptive tool names, parameter guidance and explicit edge cases to improve tool selection. Make tool-description review part of acceptance rather than leaving it as undocumented implementation detail.
+
+### Access and exceptions
+
+Check denied records, partial results, unavailable sources and conflicting evidence. Require clear distinctions between “not found,” “not permitted” and “source unavailable.”
+
+### Writes and approvals
+
+If writes are in scope, require a separate test track. Check confirmation, duplicate submission, authorization failure and recovery after an interrupted request. Specify which checks belong on the server, not just in the conversation.
+
+### Changes and release management
+
+Require regression tests after tool-schema, authentication or permission changes. OpenAI documents tool-refresh and review controls, including circumstances where changed definitions can cause calls to fail until reviewed.
+
+**Decision rule:** mark each assistant accepted only when its agreed workflow and negative tests pass. Do not transfer acceptance from the other assistant.
+
+## What should the commissioning agreement include?
+
+Ask for a work breakdown that makes reuse and assistant-specific work visible.
+
+Include:
+
+- **Shared backend scope:** source systems, approved fields, business rules and tool definitions.
+- **Claude scope:** intended workspace, connection configuration, authentication and acceptance.
+- **ChatGPT scope:** intended workspace, connection configuration, authentication and acceptance.
+- **Deployment decision:** shared or isolated runtime, with the approved rationale.
+- **Security deliverables:** identity diagram, permission matrix and negative-test evidence.
+- **Operational handoff:** logs, alerts, credential procedures, release ownership and rollback instructions.
+- **Change policy:** who reviews new tools, expanded scopes and write capabilities.
+
+Name an owner for the backend and an owner for each assistant’s workspace administration. Require the handoff to explain where their responsibilities meet.
+
+Ask the builder to show which components would change if you replaced an assistant, added a source system or narrowed a user role. Use the answer to review whether business rules are unnecessarily tied to a particular assistant.
+
+Keep optional interface work separate from basic tool access. OpenAI explicitly documents that an MCP server can expose tools without a custom interface, while MCP apps can add an interactive interface.
+
+## Frequently asked questions
+
+### Can Claude and ChatGPT use the same endpoint?
+
+Treat a shared endpoint as a proposed architecture to validate, not a guaranteed property. Require both assistants to pass connection, authorization, permission and workflow tests against that endpoint before accepting it.
+
+### Does a shared server mean one user login covers both assistants?
+
+Do not make that an acceptance assumption. Specify sign-in and session behavior separately, then test each assistant’s connection, renewal and revocation flows.
+
+### Do we need a custom interface in ChatGPT?
+
+Not for basic tool exposure: OpenAI documents MCP servers without custom interfaces. Commission an interactive interface only where your workflow requires it, and give that interface its own acceptance criteria.
+
+### Should we start with read-only tools?
+
+Prefer a read-only initial scope when the immediate requirement is retrieving and explaining information. Add writes only after agreeing on action permissions, confirmation, duplicate handling, audit evidence and recovery procedures.
+
+### Should adding another assistant mean rebuilding the source integrations?
+
+Make reuse the commissioning requirement. Ask for a written explanation of any proposed source-adapter rewrite, and distinguish necessary business changes from assistant-specific configuration or presentation work.
+
+## Review and limitations
+
+Assign the integration engineer to review source mappings, tool contracts and failure handling. Assign the identity and security reviewers to assess authorization, credential storage, access boundaries and negative tests.
+
+Have each workspace administrator approve installation and publication procedures. Have the business workflow owner assess task completion and evidence quality.
+
+Use this article as a scoping framework, not certification that a particular server works with either assistant. It does not assess your workspace eligibility, network design, regulatory obligations, data residency, source-system licensing or application-specific write risks.
+
+Before signing, require the builder to verify the relevant official documentation and record the exact environments covered by acceptance.
+
+## Sources
+
+- https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp — Supports Claude’s remote custom connectors, network requirements, organization and user connection setup, OAuth configuration choices, and shared-credential access warning.
+- https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt — Supports ChatGPT custom MCP connections, workspace testing and publication, public HTTPS and tunnel connection options, optional interfaces, and tool-definition refresh and review behavior.
+- https://developers.openai.com/api/docs/guides/custom-mcp-server — Supports ChatGPT OAuth configuration mechanisms and guidance on tool names, descriptions, parameters and edge cases.
+- https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/authorization/index.mdx — Supports MCP access-token audience validation and restrictions on accepting or forwarding tokens not intended for the server.
+
+To scope a shared backend with explicit Claude and ChatGPT acceptance, [book a scoping call](/book-demo?service=connectors). Bring the source-system list, intended workflows, workspace administrators and permission requirements.

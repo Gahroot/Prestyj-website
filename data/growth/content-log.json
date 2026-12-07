@@ -566,5 +566,20 @@
     ],
     "sourcesChecked": 4,
     "costUsd": 0
+  },
+  {
+    "at": "2026-12-07T12:05:08.082Z",
+    "action": "publish",
+    "slug": "one-mcp-server-claude-chatgpt",
+    "path": "/blog/one-mcp-server-claude-chatgpt",
+    "title": "One Custom MCP Server for Claude and ChatGPT?",
+    "opportunityId": "research-connectors-85725abf8f",
+    "reasons": [
+      "New buyer guide separating shared MCP backend delivery from assistant-specific configuration, permission checks and acceptance testing.",
+      "fact-check: 14 claims, 0 fixed/removed",
+      "files: content/blog/one-mcp-server-claude-chatgpt.mdx, src/lib/institutional/research.ts"
+    ],
+    "sourcesChecked": 4,
+    "costUsd": 0
   }
 ]
