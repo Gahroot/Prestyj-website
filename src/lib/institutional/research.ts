@@ -199,6 +199,15 @@ export const researchArticles: readonly ResearchArticle[] = [
     description:
       "How to commission reusable source-system integration without assuming Claude and ChatGPT have identical authentication, administration or user experience.",
   },
+  {
+    slug: "automate-side-letter-event-triggered-lp-notices",
+    capabilities: ["fund-operations", "investor-reporting"],
+    topics: ["review-controls", "exceptions", "source-lineage"],
+    category: "Fund operations",
+    title: "From fund event to completed LP notice",
+    description:
+      "A practical framework for matching fund events to approved side-letter obligations, assigning owners, reviewing notices, and documenting delivery.",
+  },
 ] as const;
 
 export function articleLane(article: Pick<ResearchArticle, "lane">): ArticleLane {

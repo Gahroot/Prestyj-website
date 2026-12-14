@@ -1,0 +1,234 @@
+---
+title: "Automate Side-Letter LP Notices From Fund Events"
+description: "Connect property sales, refinancings, and fund events to reviewed LP notices, with source-backed obligations, deadline controls, and delivery evidence."
+date: "2026-12-14"
+author: "Nolan Grout"
+keywords:
+  - "side-letter reporting obligations"
+  - "event-triggered LP notices"
+  - "property sale investor notices"
+  - "refinancing LP notices"
+  - "fund obligation tracking"
+  - "AI agents for institutional real estate"
+---
+
+Automate side-letter notices by matching verified fund events to counsel-approved obligations, then routing dated notice packages through review and delivery controls. Require a named owner, the source attached, an approved deadline calculation, and completion evidence for each required LP notice.
+
+## How should you define the work from event to delivery?
+
+Set the acceptance standard at a completed obligation record, not an extracted clause or a drafted email.
+
+Use your reviewed side-letter compendium as an input. Build the operating process around this sequence:
+
+**Event intake → obligation matching → trigger review → deadline approval → notice approval → delivery → completion reconciliation.**
+
+For every candidate obligation, require a disposition: applicable, not applicable, or unresolved. Do not let an unresolved match disappear because no notice was drafted.
+
+Define the finished work product as a package containing:
+
+- The verified event and supporting evidence.
+- The applicable obligation and governing clause reference.
+- The affected LP legal entity and approved notice recipients.
+- The deadline calculation and responsible owner.
+- The reviewed notice and attachments.
+- The approval record, delivery evidence, and remaining exceptions.
+
+Keep the system of record authoritative. Follow the operating principle in [keep the system of record](/blog/keep-the-system-of-record): require approved status changes and retain the supporting evidence alongside the obligation record.
+
+Prestyj builds and operates AI agents for institutional real estate that deliver reviewed work product with the source attached, controlled by your review rules and review gates, while the system of record stays authoritative.
+
+## What must an approved obligation record contain?
+
+ILPA’s definition of fund formation documents includes the LPA, agreed side letters, and subscription documents binding an LP to the fund.
+
+Have counsel approve the relevant document set before translating obligations into operating instructions. Include amendments and effective MFN elections in that review; do not infer an election from eligibility alone.
+
+For each obligation, require these fields:
+
+| Field | Review requirement |
+|---|---|
+| Authority | Identify the executed document, version, clause, and effective period. |
+| Beneficiary | Identify the LP legal entity and the fund interest to which the right applies. |
+| Trigger | Preserve the event language, conditions, exclusions, and defined terms. |
+| Required action | Separate notice, information delivery, consultation, and consent. |
+| Timing | Preserve the deadline wording and approve the calculation rule. |
+| Content | Identify required statements, calculations, and attachments. |
+| Delivery | Approve the method, address, copy recipients, and completion standard. |
+| Accountability | Assign a preparer, reviewer, delivery owner, and escalation owner. |
+
+Keep the original clause attached to the operational interpretation. Require counsel to resolve precedence questions rather than instructing the workflow to assume that one document overrides another.
+
+Make the approved interpretation version-specific. When an amendment or election changes an obligation, require a decision about pending notices as well as future events.
+
+**Decision rule:** do not activate an obligation until its trigger, timing, beneficiary, and required action have approved interpretations. Put incomplete records in the exception queue with a named owner.
+
+## How should you identify a qualifying property or fund event?
+
+Define an event record independently of the notice. Require evidence of what happened before asking whether it triggers an LP obligation.
+
+For a property sale or refinancing, capture:
+
+- The property, transaction entities, and affected fund interests.
+- The event classification and transaction status.
+- The proposed, signed, effective, funded, or completed date, as applicable.
+- The supporting document and the person confirming the event.
+- The financial measures needed to evaluate the approved trigger.
+- The date the fund became aware of the event, where relevant to the approved timing rule.
+
+Require a reviewed ownership mapping from the property-level entity to the affected fund, feeder, or parallel vehicle. Do not infer an LP notice solely from a property name.
+
+Configure separate treatment for prospective and completed events. Where the approved obligation requires action before an event, initiate review at the relevant prospective stage; do not wait for completion evidence.
+
+Assign an event owner in asset management, transactions, treasury, or fund operations. Require that owner to confirm the event facts, not the legal interpretation.
+
+Also designate an authoritative event register. Reconcile its events against the notice workflow, including events marked as producing no notices. Require an explanation for unmatched events and unprocessed updates.
+
+**Decision rule:** treat a detected event as a candidate until its identity, status, date, and fund mapping have been verified.
+
+## How should you determine which LPs need notice and when?
+
+Evaluate the verified event against the approved obligation population. Retain the result for each candidate match, including the reason for a no-match decision.
+
+Require separate answers to these questions:
+
+- Does the event satisfy the approved trigger?
+- Does the obligation apply to this fund interest and LP?
+- Are all conditions and thresholds resolved?
+- Is the required action notice, consultation, consent, or another deliverable?
+- What starts the clock?
+- What evidence supports the deadline?
+
+Preserve the contractual wording alongside the calculated date. Have counsel approve the treatment of calendar days, business days, holidays, time zones, excluded days, and any notice-effectiveness provisions.
+
+For qualitative timing language, require a reviewer-approved target and rationale. Label that target as an operating decision, not a numerical deadline stated in the contract.
+
+Keep contractual deadlines separate from preparation targets. Escalate against the contractual deadline even when the internal target has already been missed.
+
+Where prior consultation or consent is required, route that obligation to the appropriate transaction decision-maker. Do not substitute an after-the-event notice.
+
+**Decision rule:** never convert missing information into “not applicable.” Hold unresolved materiality, timing, or beneficiary questions in an exception queue with an escalation time.
+
+## Who should own each review gate?
+
+NIST’s AI Risk Management Framework calls for documented responsibilities and communication lines for managing AI risks.
+
+Apply that principle through explicit assignments:
+
+| Responsibility | Recommended owner | Required decision |
+|---|---|---|
+| Event confirmation | Transaction or asset-management lead | Confirm the event facts and evidence. |
+| Trigger interpretation | Fund counsel | Approve applicability and unresolved terms. |
+| Financial content | Fund finance | Validate amounts and supporting calculations. |
+| Notice preparation | Fund operations or investor relations | Prepare the package against approved requirements. |
+| Release approval | Designated fund reviewer | Approve the final notice, recipients, and method. |
+| Delivery and reconciliation | Named delivery owner | Record evidence and resolve unsuccessful delivery. |
+
+NIST also calls for human-oversight processes to be defined, evaluated, and documented under organizational policies.
+
+Define each review gate as a specific decision with an authorized reviewer and recorded outcome. Require renewed approval when a change affects the trigger, deadline, notice content, recipients, or delivery method.
+
+Do not let an AI confidence score stand in for legal approval. Require the reviewer to see both the source clause and the event evidence.
+
+For unresolved work, record the missing decision, responsible person, due time, and next escalation. Use the approach in [start with exception queues](/blog/ai-for-real-estate-investment-funds-exception-queues), but keep the queue organized around completing notice obligations.
+
+## How should you document delivery and close the obligation?
+
+Approve the completion standard before sending. Ask counsel what evidence establishes performance under the applicable notice provision.
+
+Require the delivery owner to retain:
+
+- The exact approved notice and attachments.
+- The recipient list and delivery method used.
+- The approval identity and timestamp.
+- The dispatch evidence and any delivery or receipt evidence required.
+- Failed-delivery records, retries, and corrective actions.
+- The completion decision and the person authorizing it.
+
+Keep approval, dispatch, delivery, and acknowledgment as distinct statuses. Do not mark an obligation complete merely because the draft was approved or a send request was created.
+
+Use a stable obligation-event-recipient identifier to control duplicate delivery. Require an explicit decision before resending a notice or issuing a correction.
+
+If an event date or transaction fact changes, reopen affected deadline and content reviews. Preserve the prior calculation and approval rather than silently replacing them.
+
+**Decision rule:** close only when the approved completion standard is satisfied. Escalate unsuccessful delivery, disputed receipt, and late performance instead of treating them as ordinary completion.
+
+## What should an illustrative event-to-delivery run look like?
+
+### Illustrative example (synthetic)
+
+**Illustrative (fixture):** All entities, documents, dates, terms, deadlines, and outcomes in this scenario are synthetic. This is not a Prestyj customer implementation or result.
+
+Assume a synthetic fund confirms that a synthetic property sale completed on March 2, 2027. Its synthetic event record includes a closing confirmation and an approved property-to-fund mapping.
+
+Evaluate the synthetic event against these synthetic obligations:
+
+| Synthetic LP | Synthetic approved obligation | Synthetic disposition |
+|---|---|---|
+| LP Alder | Written notice within five calendar days after a completed disposition. | Applicable; approved deadline of March 7, 2027. |
+| LP Birch | Notice following a completed refinancing. | Not applicable; retain the reviewed event classification. |
+| LP Cedar | Prompt notice of a material disposition. | Unresolved; route materiality and timing to counsel. |
+
+For synthetic LP Alder, assume counsel has approved excluding the closing date and counting all subsequent calendar days. Require fund operations to prepare the notice, fund finance to verify its financial content, and the designated reviewer to authorize release.
+
+For synthetic LP Cedar, keep the notice decision open. Assign counsel to resolve materiality and approve a timing target; do not treat the absence of a numerical deadline as permission to close the record.
+
+For synthetic LP Birch, preserve the no-match reason.
+
+Require the synthetic event’s reconciliation record to show completed, excluded, and unresolved obligations separately. Do not close the event while the synthetic LP Cedar exception remains unresolved.
+
+## How should you test the workflow before authorizing delivery?
+
+NIST recommends testing AI systems before deployment and continuing testing during operation.
+
+Begin with synthetic fixtures and authorized historical records. Have counsel and fund operations establish the expected decisions before evaluating workflow output.
+
+Include synthetic test cases covering:
+
+- A proposed event that never completes.
+- A changed effective date after notice approval.
+- An unresolved materiality condition.
+- A right changed by an effective amendment or MFN election.
+- Duplicate event intake.
+- Unsuccessful delivery.
+- An event received after its approved notice deadline.
+- A reviewed determination that no notice applies.
+
+Test missed obligations as well as incorrect matches. Reconcile the expected event population and LP population against the workflow’s dispositions.
+
+Authorize external delivery only after the designated reviewers accept trigger matching, deadline treatment, release controls, duplicate handling, and completion evidence. Retain a manual escalation path for unresolved cases.
+
+## Frequently asked questions
+
+### Should we rebuild our side-letter compendium?
+
+Use the reviewed compendium as an input. Assess whether it contains approved triggers, beneficiaries, timing rules, and document references. Add the event-to-delivery controls around it rather than making document extraction the project’s acceptance standard.
+
+### Can notices be sent without reviewing every draft?
+
+Start with a release review gate. Consider a narrower release policy only after counsel and the accountable fund executive approve its scope, required evidence, stop conditions, and exception handling. Do not extend that policy to unresolved interpretations.
+
+### What should happen when a deadline has already passed?
+
+Escalate immediately to counsel and the accountable fund executive. Preserve the original event and timing evidence. Require an approved remediation decision, and distinguish late performance from timely completion.
+
+### Can a general investor update satisfy the obligation?
+
+Require counsel to assess the approved content, recipients, timing, and delivery method against the specific obligation. Do not mark completion solely because an investor update mentions the transaction.
+
+## Review and limitations
+
+Assign counsel responsibility for contractual interpretation, document precedence, MFN effectiveness, deadlines, consent requirements, and remediation. Assign transaction personnel responsibility for event facts, fund finance for financial content, and investor relations or fund operations for preparation and delivery reconciliation.
+
+Treat this article as an operating-design recommendation, not legal advice. Do not use it to determine governing law, tax reporting, regulatory filings, or whether a particular transaction legally triggers notice.
+
+The SEC states that the court’s vacatur of its 2023 Private Fund Adviser Rules took effect on June 5, 2024, removing the new rules and associated amendments.
+
+Do not use those vacated rules as the authority for this workflow. Have counsel approve the applicable contractual and legal requirements independently.
+
+## Sources
+
+- [ILPA Principles 3.0 — Definitions](https://ilpa.org/wp-content/flash/ILPA%20Principles%203.0/inc/html/41.html): Supports the statement that fund formation documents include the LPA, agreed side letters, and subscription documents binding the LP.
+- [NIST AI Risk Management Framework — Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/): Supports documented responsibilities and communication lines, defined and assessed human oversight, and testing before deployment and during operation.
+- [SEC — Private Fund Advisers; Documentation of Registered Investment Adviser Compliance Reviews](https://www.sec.gov/rules-regulations/2024/11/s7-03-22): Supports the June 5, 2024 effective date and stated effects of the court’s vacatur.
+
+For a discussion centered on event qualification, notice review gates, and completion evidence, [book the matching fund-operations workflow demo](/book-demo).

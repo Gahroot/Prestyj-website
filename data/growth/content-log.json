@@ -581,5 +581,33 @@
     ],
     "sourcesChecked": 4,
     "costUsd": 0
+  },
+  {
+    "at": "2026-12-14T12:02:34.533Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can AI reconcile commercial leasing commissions against signed agreements, rent commencement dates and payments before we pay broker splits?",
+    "opportunityId": "research-76023d56c5",
+    "reasons": [
+      "duplicates /blog/ai-commercial-leasing-approval-packages (shares \"commercial leasing\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-14T12:02:34.533Z",
+    "action": "publish",
+    "slug": "automate-side-letter-event-triggered-lp-notices",
+    "path": "/blog/automate-side-letter-event-triggered-lp-notices",
+    "title": "Automate Side-Letter LP Notices From Fund Events",
+    "opportunityId": "research-95216c55e5",
+    "reasons": [
+      "Adds an event-to-delivery operating framework focused on trigger qualification, deadline calculation, responsibility, review gates, and completion evidence.",
+      "fact-check: 7 claims, 0 fixed/removed",
+      "files: content/blog/automate-side-letter-event-triggered-lp-notices.mdx, src/lib/institutional/research.ts"
+    ],
+    "sourcesChecked": 3,
+    "costUsd": 0
   }
 ]
