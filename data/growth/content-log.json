@@ -609,5 +609,62 @@
     ],
     "sourcesChecked": 3,
     "costUsd": 0
+  },
+  {
+    "at": "2026-12-16T12:03:47.257Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can a specialist take over hosting and support for the MCP server our developer already built?",
+    "opportunityId": "research-connectors-2f3dcb4585",
+    "reasons": [
+      "duplicates /blog/one-mcp-server-claude-chatgpt (shares \"mcp server\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-16T12:03:47.257Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Will the standard NetSuite Claude connector understand our custom fields and records, or do we need custom tools?",
+    "opportunityId": "research-connectors-8dd0949f86",
+    "reasons": [
+      "duplicates /blog/outsource-claude-connector-without-integration-platform (shares \"claude connector\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-16T12:03:47.257Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can a custom Claude connector use each employee's Entra ID login when our ERP only supports a shared API key?",
+    "opportunityId": "research-connectors-8ee6ad49cd",
+    "reasons": [
+      "duplicates /blog/outsource-claude-connector-without-integration-platform (shares \"claude connector\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-16T12:03:47.257Z",
+    "action": "reject",
+    "slug": "ai-tenant-cam-audit-response-yardi",
+    "path": null,
+    "title": "Can AI Prepare a Tenant CAM Audit Response from Yardi?",
+    "opportunityId": "research-6b7d977c77",
+    "reasons": [
+      "7 claims, 2 unsupported, 3 sources fetched",
+      "source unreachable or empty: https://www.yardi.com/blog/cam-reconciliations/",
+      "source unreachable or empty: https://www.yardi.com/client-story/trinity-property-consultants-on-yardi-payscan/",
+      "core claim unsupported: Yardi’s CAM guide describes recoverable-account coding, balancing charges or credits, and tenant letters with annual calculation detail in Breeze and Breeze Premier.",
+      "core claim unsupported: PAYscan is built into Voyager and supports retrieval of invoice images.",
+      "2/7 claims unsupported (>20%)"
+    ],
+    "sourcesChecked": 3,
+    "costUsd": 0
   }
 ]
