@@ -1,10 +1,12 @@
 import { capabilities, type CapabilitySlug } from "@/lib/institutional/capabilities";
 import { proofRecords, type ProofStage } from "@/lib/institutional/proof";
-import type { ResearchArticle } from "@/lib/institutional/research";
+import { getBookableService } from "@/lib/attribution/services";
+import { referenceBuildStage, referenceBuilds } from "@/lib/connectors/reference-builds";
+import { articleLane, type ResearchArticle } from "@/lib/institutional/research";
 import { workSamples } from "@/lib/institutional/work-samples";
 
 /** Fixture = synthetic example, never a customer result. Others are proof.ts stages. */
-export type ProofItemStage = ProofStage | "Fixture";
+export type ProofItemStage = ProofStage | "Fixture" | typeof referenceBuildStage;
 
 export type ProofItem = {
   key: string;
@@ -24,15 +26,41 @@ const PROOF_RECORD_BY_CAPABILITY: Record<CapabilitySlug, string> = {
   "listing-media": "Creative and ads operations",
 };
 
-export function primaryCapability(article: Pick<ResearchArticle, "capabilities">): CapabilitySlug {
-  return article.capabilities[0] ?? "fund-operations";
+export function primaryCapability(article: Pick<ResearchArticle, "capabilities">) {
+  return article.capabilities[0];
 }
 
 export function workflowLabel(slug: CapabilitySlug): string {
   return capabilities.find((capability) => capability.slug === slug)?.navLabel ?? "workflow";
 }
 
-/** 1 to `limit` proof items for the given workflows, records first, then fixtures. Deduplicated. */
+// Connector CTAs point to service pages with first-party builds, not real-estate outcomes.
+const CONNECTOR_BUILD_BY_SERVICE: Record<string, string> = {
+  "custom-mcp-servers": "Multi-tenant MCP for isolated customer deployments",
+  "done-for-you-claude-connectors": "Portfolio data connector for an investment firm",
+  connectors: "Connect-once business memory over MCP",
+};
+
+export function getArticleProof(article: ResearchArticle, limit = 3): readonly ProofItem[] {
+  if (articleLane(article) === "real-estate") return getWorkflowProof(article.capabilities, limit);
+  const service = getBookableService(article.service);
+  if (!service || service.lane !== article.lane || limit < 1) return [];
+  const build = referenceBuilds.find(
+    (item) => item.name === CONNECTOR_BUILD_BY_SERVICE[service.slug],
+  );
+  if (!build) return [];
+  return [
+    {
+      key: `build:${build.name}`,
+      stage: referenceBuildStage,
+      title: build.name,
+      summary: build.summary,
+      href: `/${service.slug}`,
+    },
+  ];
+}
+
+// Records first, then fixtures. Empty capabilities have no workflow proof.
 export function getWorkflowProof(caps: readonly CapabilitySlug[], limit = 3): readonly ProofItem[] {
   const items: ProofItem[] = [];
   const seen = new Set<string>();

@@ -5,7 +5,7 @@ import { ExperimentCta } from "@/components/conversion/experiment-cta";
 import { bookDemoHref } from "@/lib/attribution/cta";
 import { getExperimentForPlacement } from "@/lib/conversion/cta-experiments";
 import {
-  getWorkflowProof,
+  getArticleProof,
   primaryCapability,
   proofStageLabel,
   workflowLabel,
@@ -22,9 +22,10 @@ export function ArticleCta({ article, placement }: ArticleCtaProps): ReactElemen
   const experiment = getExperimentForPlacement(placement);
   if (!experiment) return null;
   const capability = primaryCapability(article);
+  if (!capability) return null;
   const label = workflowLabel(capability);
   const inline = placement === "article-inline";
-  const proof = getWorkflowProof(article.capabilities, inline ? 1 : 3);
+  const proof = getArticleProof(article, inline ? 1 : 3);
 
   return (
     <ExperimentCta
