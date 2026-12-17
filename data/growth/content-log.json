@@ -666,5 +666,62 @@
     ],
     "sourcesChecked": 3,
     "costUsd": 0
+  },
+  {
+    "at": "2026-12-17T12:03:46.394Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Will a standard NetSuite MCP connector understand our custom records and segments, or do we need a custom build?",
+    "opportunityId": "research-connectors-96ef431634",
+    "reasons": [
+      "duplicates /blog/custom-ai-agents-real-estate (shares \"custom build\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-17T12:03:46.394Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can a custom MCP server preserve each employee's ERP permissions if our ERP doesn't support OAuth?",
+    "opportunityId": "research-connectors-9a9ea3be48",
+    "reasons": [
+      "duplicates /blog/one-mcp-server-claude-chatgpt (shares \"mcp server\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-17T12:03:46.394Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can we use the same custom MCP server in Claude and ChatGPT, or will we need two integrations?",
+    "opportunityId": "research-connectors-c944c5a645",
+    "reasons": [
+      "duplicates /blog/one-mcp-server-claude-chatgpt (shares \"claude chatgpt\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-17T12:03:46.394Z",
+    "action": "reject",
+    "slug": "ai-cam-reconciliation-statements-yardi-leases",
+    "path": null,
+    "title": "Can AI Prepare CAM Statements from Yardi and Leases?",
+    "opportunityId": "research-983b6004d8",
+    "reasons": [
+      "12 claims, 3 unsupported, 3 sources fetched",
+      "source unreachable or empty: https://www.yardi.com/blog/cam-reconciliations/",
+      "core claim unsupported: AI can prepare draft tenant-by-tenant CAM reconciliation statements from Yardi records and commercial leases under approved calculation rules.",
+      "core claim unsupported: Yardi describes CAM reconciliation as comparing a tenant’s allocated actual expenses with estimated charges paid, producing an additional charge or credit.",
+      "claim unsupported: The linked “keep the system of record” article describes the operating boundary of preserving accounting-system authority rather than silently overriding discrepancies.",
+      "3/12 claims unsupported (>20%)"
+    ],
+    "sourcesChecked": 3,
+    "costUsd": 0
   }
 ]

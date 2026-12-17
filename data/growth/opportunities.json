@@ -1496,8 +1496,8 @@
     "queries": [
       "quickbooks mcp"
     ],
-    "evidence": "~67 weighted impressions/citations (gsc); best live page position 19.2",
-    "score": 8.375,
+    "evidence": "~63 weighted impressions/citations (gsc); best live page position 19.1",
+    "score": 7.875,
     "createdAt": "2026-11-09T12:03:29.301Z",
     "status": "open"
   },
@@ -2738,8 +2738,8 @@
     "queries": [
       "quickbooks mcp server"
     ],
-    "evidence": "~37 weighted impressions/citations (gsc); best live page position 17.9",
-    "score": 4.625,
+    "evidence": "~34 weighted impressions/citations (gsc); best live page position 19.3",
+    "score": 4.25,
     "createdAt": "2026-11-20T12:01:20.365Z",
     "status": "open"
   },
@@ -2753,7 +2753,7 @@
     "evidence": "LLM web research (owner-operator): Search surfaced CREModels' landlord CAM reconciliation case study (https://www.cremodels.com/case-study-streamlining-cam-reconciliation), Oracle's recovery-calculation documentation (https://docs.oracle.com/cd/E79783_07/current/acrobat/122pnug.pdf), and an AI for CRE walkthrough (https://aiforcrecollective.com/stories/how-we-turned-a-cam-reconciliation-into-a-repeatable-ai-workflow). The walkthrough explicitly substitutes estimated monthly CAM payments for an actual receivables ledger. Content opportunity inferred from these results: an institutional landlord workflow that uses actual tenant billings, applies lease-specific pools, caps, gross-ups and exclusions, and produces reviewable tenant statements plus supporting schedules. Existing coverage establishes the calculation problem but is thinner on producing the complete owner-side deliverable from live accounting records.",
     "score": 57,
     "createdAt": "2026-11-23T12:06:32.808Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-fe85280979",
@@ -2861,7 +2861,7 @@
     "evidence": "LLM web research (connectors, founder, service=connectors): Search surfaced OpenAI's migration guidance, which explicitly supports reusing a remote MCP server but identifies authentication, packaging and client-specific differences: https://developers.openai.com/plugins/guides/submit-claude-plugin . Zapier documents separate server configurations per client: https://help.zapier.com/hc/en-us/articles/48308034391821-What-is-Zapier-MCP . Inferred content gap: a buyer-facing explanation of what can be built once, what needs separate configuration, and who maintains compatibility. These sources establish the question's practical basis, not measured search volume.",
     "score": 59,
     "createdAt": "2026-11-23T12:06:32.808Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-connectors-1b570ec51d",
@@ -3233,7 +3233,7 @@
     "evidence": "LLM web research (connectors, it-leader, service=custom-mcp-servers): Workato's MCP FAQ explicitly says Verified User Access requires upstream OAuth authorization-code support; API keys and basic authentication do not work with it. This exposes a concrete buying obstacle for legacy systems. Inferred content gap: explain the identity-mapping and credential-broker options for a custom connector, including when per-user access cannot safely be preserved. URL: https://docs.workato.com/en/mcp/faqs.html. ([docs.workato.com](https://docs.workato.com/en/mcp/faqs.html?utm_source=openai))",
     "score": 59,
     "createdAt": "2026-11-26T12:05:16.324Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-connectors-a6b5847d65",
@@ -3494,8 +3494,8 @@
     "queries": [
       "quickbooks claude connector"
     ],
-    "evidence": "~39 weighted impressions/citations (gsc); best live page position 24.7",
-    "score": 4.875,
+    "evidence": "~40 weighted impressions/citations (gsc); best live page position 25.7",
+    "score": 5,
     "createdAt": "2026-11-27T12:05:12.231Z",
     "status": "open"
   },
@@ -3865,13 +3865,13 @@
     "path": "/connectors/add-custom-connector-claude-team-enterprise",
     "queries": [
       "add custom connector claude",
-      "claude custom connector",
       "claude connector development services",
-      "claude add custom connector",
-      "claude enterprise connectors setup"
+      "claude custom connector",
+      "how to add a custom connector in claude",
+      "claude add custom connector"
     ],
-    "evidence": "avg position 11.9 on 273 impressions, 1 clicks (28d)",
-    "score": 39.435,
+    "evidence": "avg position 11.8 on 291 impressions, 1 clicks (28d)",
+    "score": 42.166,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3886,8 +3886,8 @@
       "claude add custom connector greyed out",
       "claude connectors add button missing"
     ],
-    "evidence": "avg position 11.2 on 159 impressions, 1 clicks (28d)",
-    "score": 22.347,
+    "evidence": "avg position 11.5 on 160 impressions, 1 clicks (28d)",
+    "score": 22.488,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3900,8 +3900,8 @@
       "how do per-user oauth and sso work for mcp servers in sales tools?",
       "which providers support mcp oauth for enterprise use?"
     ],
-    "evidence": "avg position 12.7 on 117 impressions, 0 clicks (28d)",
-    "score": 17.55,
+    "evidence": "avg position 12.6 on 121 impressions, 0 clicks (28d)",
+    "score": 18.15,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3916,8 +3916,8 @@
       "mcp tunnels vs managed mcp platform — what's the difference?",
       "how does the jepto mcp compare to connecting each platform’s own mcp server?"
     ],
-    "evidence": "avg position 15.8 on 100 impressions, 0 clicks (28d)",
-    "score": 15,
+    "evidence": "avg position 16.2 on 103 impressions, 0 clicks (28d)",
+    "score": 15.45,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3932,8 +3932,8 @@
       "p r e j",
       "pjestj"
     ],
-    "evidence": "avg position 16.5 on 55 impressions, 4 clicks (28d)",
-    "score": 2.252,
+    "evidence": "avg position 16.4 on 56 impressions, 4 clicks (28d)",
+    "score": 2.402,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -4284,8 +4284,8 @@
       "claude quickbooks integration",
       "connect claude to quickbooks"
     ],
-    "evidence": "avg position 16.6 on 544 impressions, 0 clicks (28d)",
-    "score": 81.6,
+    "evidence": "avg position 16.9 on 528 impressions, 0 clicks (28d)",
+    "score": 79.2,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4300,8 +4300,8 @@
       "claude quickbooks integration",
       "connect claude to quickbooks"
     ],
-    "evidence": "544 impressions, CTR 0.0% vs ~1.0% expected at position 16.6 (28d)",
-    "score": 27.2,
+    "evidence": "528 impressions, CTR 0.0% vs ~1.0% expected at position 16.9 (28d)",
+    "score": 26.4,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4327,13 +4327,13 @@
     "path": "/connectors/add-custom-connector-claude-team-enterprise",
     "queries": [
       "add custom connector claude",
-      "claude custom connector",
       "claude connector development services",
-      "claude add custom connector",
-      "claude enterprise connectors setup"
+      "claude custom connector",
+      "how to add a custom connector in claude",
+      "claude add custom connector"
     ],
-    "evidence": "273 impressions, CTR 0.4% vs ~1.0% expected at position 11.9 (28d)",
-    "score": 8.599,
+    "evidence": "291 impressions, CTR 0.3% vs ~1.0% expected at position 11.8 (28d)",
+    "score": 9.603,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4362,8 +4362,8 @@
       "how do per-user oauth and sso work for mcp servers in sales tools?",
       "which providers support mcp oauth for enterprise use?"
     ],
-    "evidence": "117 impressions, CTR 0.0% vs ~1.0% expected at position 12.7 (28d)",
-    "score": 5.85,
+    "evidence": "121 impressions, CTR 0.0% vs ~1.0% expected at position 12.6 (28d)",
+    "score": 6.05,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4374,8 +4374,8 @@
     "queries": [
       "cre due diligence technology"
     ],
-    "evidence": "~46 weighted impressions/citations (gsc); best live page position 77.8",
-    "score": 5.75,
+    "evidence": "~51 weighted impressions/citations (gsc); best live page position 78.3",
+    "score": 6.375,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4386,8 +4386,8 @@
     "queries": [
       "commercial real estate due diligence platform for lenders"
     ],
-    "evidence": "~41 weighted impressions/citations (gsc); best live page position 65.4",
-    "score": 5.125,
+    "evidence": "~43 weighted impressions/citations (gsc); best live page position 65.4",
+    "score": 5.375,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4398,8 +4398,8 @@
     "queries": [
       "portfolio intelligence tool"
     ],
-    "evidence": "~33 weighted impressions/citations (gsc); best live page position 68.6",
-    "score": 4.125,
+    "evidence": "~34 weighted impressions/citations (gsc); best live page position 68.5",
+    "score": 4.25,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4410,8 +4410,8 @@
     "queries": [
       "cre due diligence platform"
     ],
-    "evidence": "~30 weighted impressions/citations (gsc); best live page position 72.2",
-    "score": 3.75,
+    "evidence": "~32 weighted impressions/citations (gsc); best live page position 71.7",
+    "score": 4,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4605,7 +4605,7 @@
     "evidence": "LLM web research (connectors, ops-leader, service=connectors): Search found an explicit company-evaluation discussion asking about NetSuite MCP connectors for Claude and ChatGPT, with replies flagging custom fields and records: https://www.reddit.com/r/Netsuite/comments/1rfrsqy/is_netsuite_mcp_connector_for_claudechatgpt_a/ . Primary documentation shows that custom metadata support already exists: CData documents custom-field and custom-record discovery at https://cdn.cdata.com/help/DNK/mcp/pg_suiteql.htm , while Oracle documents AI descriptions for custom objects at https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_0109014837.html . Gap opportunity: explain the difference between discovering custom fields and correctly interpreting company-specific business semantics, without falsely claiming standard connectors cannot access customization. ([reddit.com](https://www.reddit.com/r/Netsuite/comments/1rfrsqy/is_netsuite_mcp_connector_for_claudechatgpt_a/?utm_source=ope",
     "score": 59,
     "createdAt": "2026-12-14T12:02:34.533Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-connectors-f072b20e29",
@@ -4810,8 +4810,8 @@
       "mcp tunnels vs managed mcp platform — what's the difference?",
       "how does the jepto mcp compare to connecting each platform’s own mcp server?"
     ],
-    "evidence": "100 impressions, CTR 0.0% vs ~1.0% expected at position 15.8 (28d)",
-    "score": 5,
+    "evidence": "103 impressions, CTR 0.0% vs ~1.0% expected at position 16.2 (28d)",
+    "score": 5.15,
     "createdAt": "2026-12-16T12:03:37.972Z",
     "status": "open"
   },
@@ -4822,8 +4822,8 @@
     "queries": [
       "enterprise portfolio intelligence"
     ],
-    "evidence": "~21 weighted impressions/citations (gsc); best live page position 72.0",
-    "score": 2.625,
+    "evidence": "~22 weighted impressions/citations (gsc); best live page position 72.0",
+    "score": 2.75,
     "createdAt": "2026-12-16T12:03:37.972Z",
     "status": "open"
   },

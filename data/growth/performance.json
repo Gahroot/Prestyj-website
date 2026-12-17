@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T12:03:37.972Z",
+  "generatedAt": "2026-12-17T12:03:36.748Z",
   "window": {
-    "start": "2026-11-18",
-    "end": "2026-12-15"
+    "start": "2026-11-19",
+    "end": "2026-12-16"
   },
   "sources": {
     "gsc": "ok",
@@ -23,9 +23,9 @@
     {
       "path": "/",
       "gscClicks": 4,
-      "gscImpressions": 55,
-      "gscCtr": 0.0727,
-      "gscPosition": 16.53,
+      "gscImpressions": 56,
+      "gscCtr": 0.0714,
+      "gscPosition": 16.36,
       "bingClicks": 0,
       "bingImpressions": 11,
       "organicSessions": null,
@@ -36,9 +36,9 @@
     {
       "path": "/about",
       "gscClicks": 0,
-      "gscImpressions": 15,
+      "gscImpressions": 16,
       "gscCtr": 0,
-      "gscPosition": 2.93,
+      "gscPosition": 2.81,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -101,9 +101,9 @@
     {
       "path": "/blog",
       "gscClicks": 0,
-      "gscImpressions": 5,
+      "gscImpressions": 7,
       "gscCtr": 0,
-      "gscPosition": 4.2,
+      "gscPosition": 3.29,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -114,9 +114,9 @@
     {
       "path": "/blog/ai-agents-real-estate-investment-funds",
       "gscClicks": 0,
-      "gscImpressions": 4,
+      "gscImpressions": 3,
       "gscCtr": 0,
-      "gscPosition": 6.5,
+      "gscPosition": 7.67,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -127,9 +127,9 @@
     {
       "path": "/blog/ai-assisted-quarter-end-close",
       "gscClicks": 0,
-      "gscImpressions": 1,
+      "gscImpressions": 0,
       "gscCtr": 0,
-      "gscPosition": 8,
+      "gscPosition": null,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -140,9 +140,9 @@
     {
       "path": "/blog/ai-commercial-leasing-approval-packages",
       "gscClicks": 0,
-      "gscImpressions": 3,
+      "gscImpressions": 2,
       "gscCtr": 0,
-      "gscPosition": 1.33,
+      "gscPosition": 1.5,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -153,9 +153,9 @@
     {
       "path": "/blog/ai-for-real-estate-investment-funds-exception-queues",
       "gscClicks": 0,
-      "gscImpressions": 1,
+      "gscImpressions": 0,
       "gscCtr": 0,
-      "gscPosition": 10,
+      "gscPosition": null,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -179,9 +179,9 @@
     {
       "path": "/blog/ai-operating-systems-real-estate",
       "gscClicks": 1,
-      "gscImpressions": 16,
-      "gscCtr": 0.0625,
-      "gscPosition": 8.5,
+      "gscImpressions": 9,
+      "gscCtr": 0.1111,
+      "gscPosition": 8.89,
       "bingClicks": 0,
       "bingImpressions": 1,
       "organicSessions": null,
@@ -205,9 +205,9 @@
     {
       "path": "/blog/ai-voice-agents-commercial-brokerage",
       "gscClicks": 0,
-      "gscImpressions": 1,
+      "gscImpressions": 0,
       "gscCtr": 0,
-      "gscPosition": 7,
+      "gscPosition": null,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -244,9 +244,9 @@
     {
       "path": "/blog/evidence-led-real-estate-diligence",
       "gscClicks": 0,
-      "gscImpressions": 3,
+      "gscImpressions": 2,
       "gscCtr": 0,
-      "gscPosition": 4.67,
+      "gscPosition": 5,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -257,9 +257,9 @@
     {
       "path": "/blog/explainable-distribution-waterfalls",
       "gscClicks": 1,
-      "gscImpressions": 3,
-      "gscCtr": 0.3333,
-      "gscPosition": 3,
+      "gscImpressions": 2,
+      "gscCtr": 0.5,
+      "gscPosition": 2,
       "bingClicks": 0,
       "bingImpressions": 1,
       "organicSessions": null,
@@ -270,9 +270,9 @@
     {
       "path": "/blog/keep-the-system-of-record",
       "gscClicks": 0,
-      "gscImpressions": 1,
+      "gscImpressions": 0,
       "gscCtr": 0,
-      "gscPosition": 6,
+      "gscPosition": null,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -348,9 +348,9 @@
     {
       "path": "/blog/reconciling-property-data-conflicts",
       "gscClicks": 0,
-      "gscImpressions": 1,
+      "gscImpressions": 0,
       "gscCtr": 0,
-      "gscPosition": 2,
+      "gscPosition": null,
       "bingClicks": 0,
       "bingImpressions": 4,
       "organicSessions": null,
@@ -374,9 +374,9 @@
     {
       "path": "/capabilities/deal-diligence",
       "gscClicks": 0,
-      "gscImpressions": 153,
+      "gscImpressions": 165,
       "gscCtr": 0,
-      "gscPosition": 66.33,
+      "gscPosition": 66.43,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -413,9 +413,9 @@
     {
       "path": "/capabilities/listing-media",
       "gscClicks": 0,
-      "gscImpressions": 8,
+      "gscImpressions": 7,
       "gscCtr": 0,
-      "gscPosition": 2.38,
+      "gscPosition": 2.57,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -428,7 +428,7 @@
       "gscClicks": 0,
       "gscImpressions": 68,
       "gscCtr": 0,
-      "gscPosition": 61.49,
+      "gscPosition": 62.93,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -439,9 +439,9 @@
     {
       "path": "/capabilities/portfolio-intelligence",
       "gscClicks": 0,
-      "gscImpressions": 168,
+      "gscImpressions": 170,
       "gscCtr": 0,
-      "gscPosition": 61.03,
+      "gscPosition": 61.12,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -478,9 +478,9 @@
     {
       "path": "/connectors/add-custom-connector-claude-team-enterprise",
       "gscClicks": 1,
-      "gscImpressions": 273,
-      "gscCtr": 0.0037,
-      "gscPosition": 11.88,
+      "gscImpressions": 291,
+      "gscCtr": 0.0034,
+      "gscPosition": 11.85,
       "bingClicks": 0,
       "bingImpressions": 2,
       "organicSessions": null,
@@ -491,9 +491,9 @@
     {
       "path": "/connectors/build-custom-chatgpt-plugin",
       "gscClicks": 0,
-      "gscImpressions": 20,
+      "gscImpressions": 21,
       "gscCtr": 0,
-      "gscPosition": 16.05,
+      "gscPosition": 16.67,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -530,9 +530,9 @@
     {
       "path": "/connectors/claude-custom-connector-not-working",
       "gscClicks": 1,
-      "gscImpressions": 159,
+      "gscImpressions": 160,
       "gscCtr": 0.0063,
-      "gscPosition": 11.2,
+      "gscPosition": 11.53,
       "bingClicks": 0,
       "bingImpressions": 2,
       "organicSessions": null,
@@ -556,9 +556,9 @@
     {
       "path": "/connectors/custom-mcp-server-cost",
       "gscClicks": 0,
-      "gscImpressions": 4,
+      "gscImpressions": 6,
       "gscCtr": 0,
-      "gscPosition": 7.5,
+      "gscPosition": 26.17,
       "bingClicks": 0,
       "bingImpressions": 1,
       "organicSessions": null,
@@ -584,7 +584,7 @@
       "gscClicks": 0,
       "gscImpressions": 36,
       "gscCtr": 0,
-      "gscPosition": 22.89,
+      "gscPosition": 23.28,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -634,9 +634,9 @@
     {
       "path": "/connectors/for/quickbooks-online",
       "gscClicks": 0,
-      "gscImpressions": 544,
+      "gscImpressions": 528,
       "gscCtr": 0,
-      "gscPosition": 16.59,
+      "gscPosition": 16.85,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -660,9 +660,9 @@
     {
       "path": "/connectors/for/salesforce",
       "gscClicks": 0,
-      "gscImpressions": 13,
+      "gscImpressions": 16,
       "gscCtr": 0,
-      "gscPosition": 28.69,
+      "gscPosition": 27.81,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -686,9 +686,9 @@
     {
       "path": "/connectors/for/snowflake",
       "gscClicks": 0,
-      "gscImpressions": 99,
+      "gscImpressions": 87,
       "gscCtr": 0,
-      "gscPosition": 19.28,
+      "gscPosition": 21.02,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -751,9 +751,9 @@
     {
       "path": "/connectors/oauth-for-mcp-servers",
       "gscClicks": 0,
-      "gscImpressions": 117,
+      "gscImpressions": 121,
       "gscCtr": 0,
-      "gscPosition": 12.69,
+      "gscPosition": 12.6,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -764,9 +764,9 @@
     {
       "path": "/connectors/remote-vs-local-mcp-servers",
       "gscClicks": 0,
-      "gscImpressions": 100,
+      "gscImpressions": 103,
       "gscCtr": 0,
-      "gscPosition": 15.77,
+      "gscPosition": 16.21,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -790,9 +790,9 @@
     {
       "path": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
       "gscClicks": 1,
-      "gscImpressions": 60,
-      "gscCtr": 0.0167,
-      "gscPosition": 10.18,
+      "gscImpressions": 48,
+      "gscCtr": 0.0208,
+      "gscPosition": 10.92,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -816,9 +816,9 @@
     {
       "path": "/custom-ai-agents",
       "gscClicks": 0,
-      "gscImpressions": 9,
+      "gscImpressions": 11,
       "gscCtr": 0,
-      "gscPosition": 3.56,
+      "gscPosition": 3.09,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -829,9 +829,9 @@
     {
       "path": "/custom-chatgpt-plugins",
       "gscClicks": 0,
-      "gscImpressions": 60,
+      "gscImpressions": 57,
       "gscCtr": 0,
-      "gscPosition": 21.32,
+      "gscPosition": 22.21,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -946,9 +946,9 @@
     {
       "path": "/for/investment-funds",
       "gscClicks": 0,
-      "gscImpressions": 2,
+      "gscImpressions": 4,
       "gscCtr": 0,
-      "gscPosition": 6,
+      "gscPosition": 8,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -985,9 +985,9 @@
     {
       "path": "/platform",
       "gscClicks": 0,
-      "gscImpressions": 15,
+      "gscImpressions": 16,
       "gscCtr": 0,
-      "gscPosition": 2.27,
+      "gscPosition": 2.19,
       "bingClicks": 0,
       "bingImpressions": 2,
       "organicSessions": null,
@@ -1037,7 +1037,7 @@
     {
       "path": "/results",
       "gscClicks": 0,
-      "gscImpressions": 5,
+      "gscImpressions": 6,
       "gscCtr": 0,
       "gscPosition": 1,
       "bingClicks": 0,
@@ -1050,9 +1050,9 @@
     {
       "path": "/terms",
       "gscClicks": 0,
-      "gscImpressions": 4,
+      "gscImpressions": 3,
       "gscCtr": 0,
-      "gscPosition": 3.25,
+      "gscPosition": 1.67,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -1086,9 +1086,9 @@
       "query": "quickbooks mcp",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 67,
+      "impressions": 63,
       "ctr": 0,
-      "position": 19.21,
+      "position": 19.05,
       "source": "gsc"
     },
     {
@@ -1104,81 +1104,72 @@
       "query": "cre due diligence technology",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 51,
       "ctr": 0,
-      "position": 77.85,
+      "position": 78.27,
       "source": "gsc"
     },
     {
       "query": "commercial real estate due diligence platform for lenders",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 43,
       "ctr": 0,
-      "position": 65.39,
+      "position": 65.37,
       "source": "gsc"
     },
     {
       "query": "quickbooks claude connector",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 40,
       "ctr": 0,
-      "position": 24.72,
-      "source": "gsc"
-    },
-    {
-      "query": "quickbooks mcp server",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 37,
-      "ctr": 0,
-      "position": 17.89,
+      "position": 25.7,
       "source": "gsc"
     },
     {
       "query": "portfolio intelligence tool",
       "page": "/capabilities/portfolio-intelligence",
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 34,
       "ctr": 0,
-      "position": 68.61,
+      "position": 68.47,
+      "source": "gsc"
+    },
+    {
+      "query": "quickbooks mcp server",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 19.26,
       "source": "gsc"
     },
     {
       "query": "cre due diligence platform",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 32,
       "ctr": 0,
-      "position": 72.17,
-      "source": "gsc"
-    },
-    {
-      "query": "ai receptionist software for plumbers 2026",
-      "page": "/blog/best-ai-receptionist-for-plumbers-2026",
-      "clicks": 0,
-      "impressions": 23,
-      "ctr": 0,
-      "position": 30.39,
-      "source": "gsc"
-    },
-    {
-      "query": "claude quickbooks integration",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 21,
-      "ctr": 0,
-      "position": 14.1,
+      "position": 71.69,
       "source": "gsc"
     },
     {
       "query": "enterprise portfolio intelligence",
       "page": "/capabilities/portfolio-intelligence",
       "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 72.05,
+      "source": "gsc"
+    },
+    {
+      "query": "ai receptionist software for plumbers 2026",
+      "page": "/blog/best-ai-receptionist-for-plumbers-2026",
+      "clicks": 0,
       "impressions": 21,
       "ctr": 0,
-      "position": 72,
+      "position": 30.71,
       "source": "gsc"
     },
     {
@@ -1188,6 +1179,15 @@
       "impressions": 21,
       "ctr": 0,
       "position": 17.95,
+      "source": "gsc"
+    },
+    {
+      "query": "claude quickbooks integration",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 14.05,
       "source": "gsc"
     },
     {
@@ -1203,72 +1203,45 @@
       "query": "connect claude to quickbooks",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 17,
-      "ctr": 0,
-      "position": 21.82,
-      "source": "gsc"
-    },
-    {
-      "query": "connect claude to snowflake",
-      "page": "/connectors/for/snowflake",
-      "clicks": 0,
-      "impressions": 17,
-      "ctr": 0,
-      "position": 7.94,
-      "source": "gsc"
-    },
-    {
-      "query": "what branded calling options are available for amazon connect?",
-      "page": "/blog/amazon-connect-branded-calling-msps-2026",
-      "clicks": 0,
       "impressions": 16,
       "ctr": 0,
-      "position": 6.5,
-      "source": "gsc"
-    },
-    {
-      "query": "which branded calling vendors integrate directly with amazon connect?",
-      "page": "/blog/amazon-connect-branded-calling-msps-2026",
-      "clicks": 0,
-      "impressions": 16,
-      "ctr": 0,
-      "position": 5.94,
-      "source": "gsc"
-    },
-    {
-      "query": "claude quickbooks",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 14,
-      "ctr": 0,
-      "position": 14.29,
-      "source": "gsc"
-    },
-    {
-      "query": "quickbooks online mcp",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 14,
-      "ctr": 0,
-      "position": 11.43,
+      "position": 22.63,
       "source": "gsc"
     },
     {
       "query": "ai real estate due diligence",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 46.15,
+      "position": 46.71,
       "source": "gsc"
     },
     {
       "query": "commercial real estate due diligence software",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 45.64,
+      "source": "gsc"
+    },
+    {
+      "query": "quickbooks online mcp",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 11.08,
+      "source": "gsc"
+    },
+    {
+      "query": "claude quickbooks",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
       "impressions": 12,
       "ctr": 0,
-      "position": 45.92,
+      "position": 9.5,
       "source": "gsc"
     },
     {
@@ -1281,21 +1254,12 @@
       "source": "gsc"
     },
     {
-      "query": "snowflake mcp",
-      "page": "/connectors/for/snowflake",
+      "query": "open source vs custom mcp server",
+      "page": "/connectors/remote-vs-local-mcp-servers",
       "clicks": 0,
       "impressions": 12,
       "ctr": 0,
-      "position": 23.17,
-      "source": "gsc"
-    },
-    {
-      "query": "composio vs zapier mcp for company use",
-      "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 7.64,
+      "position": 51.5,
       "source": "gsc"
     },
     {
@@ -1326,21 +1290,12 @@
       "source": "gsc"
     },
     {
-      "query": "ai front desk assistant plumbing",
-      "page": "/blog/best-ai-receptionist-for-plumbers-2026",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 15.5,
-      "source": "gsc"
-    },
-    {
-      "query": "claude snowflake integration",
+      "query": "snowflake mcp",
       "page": "/connectors/for/snowflake",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 20.7,
+      "position": 22.82,
       "source": "gsc"
     },
     {
@@ -1353,21 +1308,30 @@
       "source": "gsc"
     },
     {
-      "query": "how to connect quickbooks to claude",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
+      "query": "prestyj",
+      "page": "/",
+      "clicks": 3,
       "impressions": 10,
-      "ctr": 0,
-      "position": 22,
+      "ctr": 0.3,
+      "position": 1,
       "source": "gsc"
     },
     {
-      "query": "open source vs custom mcp server",
-      "page": "/connectors/remote-vs-local-mcp-servers",
+      "query": "prestyj",
+      "page": "/about",
       "clicks": 0,
       "impressions": 10,
       "ctr": 0,
-      "position": 53.2,
+      "position": 1,
+      "source": "gsc"
+    },
+    {
+      "query": "prestyj",
+      "page": "/platform",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 1,
       "source": "gsc"
     },
     {
@@ -1389,6 +1353,42 @@
       "source": "bing"
     },
     {
+      "query": "ai front desk assistant plumbing",
+      "page": "/blog/best-ai-receptionist-for-plumbers-2026",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 15.56,
+      "source": "gsc"
+    },
+    {
+      "query": "claude snowflake integration",
+      "page": "/connectors/for/snowflake",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 21,
+      "source": "gsc"
+    },
+    {
+      "query": "connect claude to snowflake",
+      "page": "/connectors/for/snowflake",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 9.11,
+      "source": "gsc"
+    },
+    {
+      "query": "how to connect quickbooks to claude",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 19.44,
+      "source": "gsc"
+    },
+    {
       "query": "lead reactivation for builders",
       "page": "/capabilities/origination",
       "clicks": 0,
@@ -1407,39 +1407,12 @@
       "source": "gsc"
     },
     {
-      "query": "prestyj",
-      "page": "/",
-      "clicks": 3,
-      "impressions": 9,
-      "ctr": 0.3333,
-      "position": 1,
-      "source": "gsc"
-    },
-    {
-      "query": "prestyj",
-      "page": "/platform",
-      "clicks": 0,
-      "impressions": 9,
-      "ctr": 0,
-      "position": 1,
-      "source": "gsc"
-    },
-    {
       "query": "real estate database reactivation",
       "page": "/capabilities/origination",
       "clicks": 0,
       "impressions": 9,
       "ctr": 0,
       "position": 68.67,
-      "source": "gsc"
-    },
-    {
-      "query": "best enterprise technical services for amazon connect branded calling?",
-      "page": "/blog/amazon-connect-branded-calling-msps-2026",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 5.5,
       "source": "gsc"
     },
     {
@@ -1452,39 +1425,12 @@
       "source": "gsc"
     },
     {
-      "query": "connect snowflake to claude",
-      "page": "/connectors/for/snowflake",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 12.38,
-      "source": "gsc"
-    },
-    {
       "query": "how can businesses leverage mcp tunnels for remote work?",
       "page": "/connectors/remote-vs-local-mcp-servers",
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
       "position": 9.5,
-      "source": "gsc"
-    },
-    {
-      "query": "how much does an ai sales agent cost compared to hiring an sdr?",
-      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 9.38,
-      "source": "gsc"
-    },
-    {
-      "query": "prestyj",
-      "page": "/about",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 1,
       "source": "gsc"
     },
     {
@@ -1515,12 +1461,21 @@
       "source": "bing"
     },
     {
-      "query": "best technical services providers for amazon connect branded caller id?",
+      "query": "best enterprise technical services for amazon connect branded calling?",
       "page": "/blog/amazon-connect-branded-calling-msps-2026",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 3,
+      "position": 5.29,
+      "source": "gsc"
+    },
+    {
+      "query": "connect snowflake to claude",
+      "page": "/connectors/for/snowflake",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 12.29,
       "source": "gsc"
     },
     {
@@ -1533,21 +1488,21 @@
       "source": "gsc"
     },
     {
-      "query": "quickbooks desktop mcp",
-      "page": "/connectors/for/quickbooks-online",
+      "query": "how much does an ai sales agent cost compared to hiring an sdr?",
+      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 14.14,
+      "position": 9.14,
       "source": "gsc"
     },
     {
-      "query": "structurely alternative",
-      "page": "/alternatives/structurely",
+      "query": "what branded calling options are available for amazon connect?",
+      "page": "/blog/amazon-connect-branded-calling-msps-2026",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 8.57,
+      "position": 7,
       "source": "gsc"
     },
     {
@@ -1560,21 +1515,12 @@
       "source": "gsc"
     },
     {
-      "query": "ai sdr vs human sdr",
-      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
+      "query": "best technical services providers for amazon connect branded caller id?",
+      "page": "/blog/amazon-connect-branded-calling-msps-2026",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 28.17,
-      "source": "gsc"
-    },
-    {
-      "query": "evaluate tortus on ai-native operating system for real estate",
-      "page": "/blog/ai-operating-systems-real-estate",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 8,
+      "position": 2.67,
       "source": "gsc"
     },
     {
@@ -1605,12 +1551,21 @@
       "source": "gsc"
     },
     {
-      "query": "quickbooks to claude",
+      "query": "prestyj",
+      "page": "/custom-ai-agents",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 1,
+      "source": "gsc"
+    },
+    {
+      "query": "quickbooks desktop mcp",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 16,
+      "position": 11.67,
       "source": "gsc"
     },
     {
@@ -1623,12 +1578,12 @@
       "source": "gsc"
     },
     {
-      "query": "what is the most effective meta creative testing structure for high-volume ad teams in 2026?",
-      "page": "/blog/meta-ad-creative-testing-guide-2026",
+      "query": "structurely alternative",
+      "page": "/alternatives/structurely",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 10.33,
+      "position": 8.33,
       "source": "gsc"
     },
     {
@@ -1647,6 +1602,15 @@
       "impressions": 5,
       "ctr": 0,
       "position": 3.6,
+      "source": "gsc"
+    },
+    {
+      "query": "claude connector development services",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 55.4,
       "source": "gsc"
     },
     {
@@ -1677,15 +1641,6 @@
       "source": "gsc"
     },
     {
-      "query": "prestyj",
-      "page": "/capabilities/origination",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 1,
-      "source": "gsc"
-    },
-    {
       "query": "property intelligence platform for multifamily investors",
       "page": "/capabilities/portfolio-intelligence",
       "clicks": 0,
@@ -1701,6 +1656,15 @@
       "impressions": 5,
       "ctr": 0,
       "position": 7,
+      "source": "gsc"
+    },
+    {
+      "query": "what is the most effective meta creative testing structure for high-volume ad teams in 2026?",
+      "page": "/blog/meta-ad-creative-testing-guide-2026",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 10.2,
       "source": "gsc"
     },
     {
@@ -1728,15 +1692,6 @@
       "impressions": 4,
       "ctr": 0,
       "position": 14,
-      "source": "gsc"
-    },
-    {
-      "query": "claude connector development services",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 54.75,
       "source": "gsc"
     },
     {
@@ -1785,21 +1740,21 @@
       "source": "gsc"
     },
     {
+      "query": "how to add a custom connector in claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 23.25,
+      "source": "gsc"
+    },
+    {
       "query": "how to connect claude to quickbooks",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 3.25,
-      "source": "gsc"
-    },
-    {
-      "query": "leading technical services companies for amazon connect branded calling and caller id?",
-      "page": "/blog/amazon-connect-branded-calling-msps-2026",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 4.75,
       "source": "gsc"
     },
     {
@@ -1831,7 +1786,7 @@
     },
     {
       "query": "prestyj",
-      "page": "/capabilities/listing-media",
+      "page": "/capabilities/origination",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
@@ -1840,7 +1795,7 @@
     },
     {
       "query": "prestyj",
-      "page": "/custom-ai-agents",
+      "page": "/results",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
@@ -1857,12 +1812,21 @@
       "source": "gsc"
     },
     {
-      "query": "quickbooks online mcp server intuit 2026",
+      "query": "quickbooks mcp claude",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 2,
+      "position": 38,
+      "source": "gsc"
+    },
+    {
+      "query": "quickbooks to claude",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 13.25,
       "source": "gsc"
     },
     {
@@ -1884,15 +1848,6 @@
       "source": "gsc"
     },
     {
-      "query": "zapier vs composio",
-      "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 14.25,
-      "source": "gsc"
-    },
-    {
       "query": "ai for real estate lead reactivation",
       "page": "/capabilities/origination",
       "clicks": 0,
@@ -1911,21 +1866,21 @@
       "source": "gsc"
     },
     {
+      "query": "ai sdr vs human sdr",
+      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 33,
+      "source": "gsc"
+    },
+    {
       "query": "best ai answering service for plumbing",
       "page": "/blog/best-ai-receptionist-for-plumbers-2026",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 23.33,
-      "source": "gsc"
-    },
-    {
-      "query": "best ai sales agent software 2026",
-      "page": "/blog/best-ai-sales-agent-software-2026",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 58.33,
       "source": "gsc"
     },
     {
@@ -1974,6 +1929,15 @@
       "source": "gsc"
     },
     {
+      "query": "connect claude to quickbooks online",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 16.33,
+      "source": "gsc"
+    },
+    {
       "query": "corporate real estate portfolio intelligence platform",
       "page": "/capabilities/portfolio-intelligence",
       "clicks": 0,
@@ -2001,30 +1965,12 @@
       "source": "gsc"
     },
     {
-      "query": "how do ai sales agents compare with human sdrs in conversion rates?",
-      "page": "/blog/ai-sales-agents-vs-human-sdr-conversion-rates-2026",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 2,
-      "source": "gsc"
-    },
-    {
       "query": "how does the jepto mcp compare to connecting each platform’s own mcp server?",
       "page": "/connectors/remote-vs-local-mcp-servers",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 9.67,
-      "source": "gsc"
-    },
-    {
-      "query": "how to add a custom connector in claude",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 20,
       "source": "gsc"
     },
     {
@@ -2055,6 +2001,15 @@
       "source": "gsc"
     },
     {
+      "query": "leading technical services companies for amazon connect branded calling and caller id?",
+      "page": "/blog/amazon-connect-branded-calling-msps-2026",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 4,
+      "source": "gsc"
+    },
+    {
       "query": "mcp vs api vs zapier",
       "page": "/connectors/mcp-vs-api-vs-zapier",
       "clicks": 0,
@@ -2065,7 +2020,7 @@
     },
     {
       "query": "prestyj",
-      "page": "/results",
+      "page": "/capabilities/listing-media",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
@@ -2118,12 +2073,39 @@
       "source": "gsc"
     },
     {
+      "query": "salesforce mcp connector",
+      "page": "/connectors/for/salesforce",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 37,
+      "source": "gsc"
+    },
+    {
       "query": "voicevalet vs ask benny for a plumbing company",
       "page": "/blog/best-ai-receptionist-for-plumbers-2026",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 8,
+      "source": "gsc"
+    },
+    {
+      "query": "which branded calling vendors integrate directly with amazon connect?",
+      "page": "/blog/amazon-connect-branded-calling-msps-2026",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5,
+      "source": "gsc"
+    },
+    {
+      "query": "zapier vs composio",
+      "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 18.67,
       "source": "gsc"
     },
     {
@@ -2142,24 +2124,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 23.5,
-      "source": "gsc"
-    },
-    {
-      "query": "ai bdr vs human bdr effectiveness",
-      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 30,
-      "source": "gsc"
-    },
-    {
-      "query": "ai dispatcher for septic",
-      "page": "/blog/best-ai-receptionist-for-plumbers-2026",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 17.5,
       "source": "gsc"
     },
     {
@@ -2217,6 +2181,15 @@
       "source": "gsc"
     },
     {
+      "query": "best ai sales agent software 2026",
+      "page": "/blog/best-ai-sales-agent-software-2026",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 61.5,
+      "source": "gsc"
+    },
+    {
       "query": "build custom salesforce connector",
       "page": "/connectors/for/salesforce",
       "clicks": 0,
@@ -2244,6 +2217,24 @@
       "source": "gsc"
     },
     {
+      "query": "claude quickbooks mcp",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 38.5,
+      "source": "gsc"
+    },
+    {
+      "query": "claude snowflake connector",
+      "page": "/connectors/for/snowflake",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 35,
+      "source": "gsc"
+    },
+    {
       "query": "commercial real estate investor 3rd party document delivery",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
@@ -2253,30 +2244,12 @@
       "source": "gsc"
     },
     {
-      "query": "compare the efficacy of conversational ai voice agents versus human sdrs.",
-      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 2,
-      "source": "gsc"
-    },
-    {
       "query": "composio custom mcp",
       "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 9,
-      "source": "gsc"
-    },
-    {
-      "query": "connect claude to quickbooks online",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 19,
       "source": "gsc"
     },
     {
@@ -2352,6 +2325,15 @@
       "source": "gsc"
     },
     {
+      "query": "mcp integration cost",
+      "page": "/connectors/custom-mcp-server-cost",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 63.5,
+      "source": "gsc"
+    },
+    {
       "query": "mcp quickbooks",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
@@ -2367,6 +2349,24 @@
       "impressions": 2,
       "ctr": 0,
       "position": 62.5,
+      "source": "gsc"
+    },
+    {
+      "query": "prestyj",
+      "page": "/blog",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1,
+      "source": "gsc"
+    },
+    {
+      "query": "prestyj",
+      "page": "/for/investment-funds",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1,
       "source": "gsc"
     },
     {
@@ -2415,15 +2415,6 @@
       "source": "gsc"
     },
     {
-      "query": "salesforce mcp connector",
-      "page": "/connectors/for/salesforce",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 36,
-      "source": "gsc"
-    },
-    {
       "query": "septic ai receptionist",
       "page": "/blog/best-ai-receptionist-for-plumbers-2026",
       "clicks": 0,
@@ -2439,15 +2430,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 10.5,
-      "source": "gsc"
-    },
-    {
-      "query": "which branded calling vendors integrate directly with amazon connect? 2026",
-      "page": "/blog/amazon-connect-branded-calling-msps-2026",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 3,
       "source": "gsc"
     },
     {
@@ -2604,6 +2586,15 @@
       "source": "bing"
     },
     {
+      "query": "+dead lead reactivation service providers",
+      "page": "/capabilities/origination",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 99,
+      "source": "gsc"
+    },
+    {
       "query": "about me: revenue operations leader a revops or sales operations leader responsible for the go-to-market tech stack, data quality, lead routing, and automation across the funnel. they evaluate tools that automate prospecting, account research, lead qualification, routing, and follow-up, and that improve rep productivity and pipeline efficiency. they care deeply about how systems integrate with the crm and existing stack, data hygiene, attribution, and whether automation produces measurable lift without creating operational risk. question: can ai agents improve sales tech?",
       "page": "/ai-sales-agents",
       "clicks": 0,
@@ -2637,6 +2628,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 31,
+      "source": "gsc"
+    },
+    {
+      "query": "ai dispatcher for septic",
+      "page": "/blog/best-ai-receptionist-for-plumbers-2026",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 20,
       "source": "gsc"
     },
     {
@@ -2739,15 +2739,6 @@
       "source": "gsc"
     },
     {
-      "query": "best branded calling provider for it services firms? pricing",
-      "page": "/blog/branded-calling-cost-per-call-comparison-legal-2026",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4,
-      "source": "gsc"
-    },
-    {
       "query": "builder lead reactivation",
       "page": "/capabilities/origination",
       "clicks": 0,
@@ -2777,6 +2768,15 @@
     {
       "query": "can claude connect to quickbooks online",
       "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "source": "gsc"
+    },
+    {
+      "query": "can claude team admins control which connectors employees use",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -2901,39 +2901,12 @@
       "source": "gsc"
     },
     {
-      "query": "claude quickbooks mcp",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 40,
-      "source": "gsc"
-    },
-    {
       "query": "claude salesforce connector",
       "page": "/connectors/for/salesforce",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 43,
-      "source": "gsc"
-    },
-    {
-      "query": "claude snowflake connector",
-      "page": "/connectors/for/snowflake",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 35,
-      "source": "gsc"
-    },
-    {
-      "query": "claude snowflake plugin",
-      "page": "/connectors/for/snowflake",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 26,
       "source": "gsc"
     },
     {
@@ -2991,7 +2964,25 @@
       "source": "gsc"
     },
     {
+      "query": "compare the efficacy of conversational ai voice agents versus human sdrs.",
+      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "source": "gsc"
+    },
+    {
       "query": "composio vs zapier mcp",
+      "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "source": "gsc"
+    },
+    {
+      "query": "composio vs zapier mcp for company use",
       "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
       "clicks": 0,
       "impressions": 1,
@@ -3063,6 +3054,15 @@
       "source": "gsc"
     },
     {
+      "query": "evaluate tortus on ai-native operating system for real estate",
+      "page": "/blog/ai-operating-systems-real-estate",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "source": "gsc"
+    },
+    {
       "query": "fund operations automation",
       "page": "/capabilities/fund-operations",
       "clicks": 0,
@@ -3099,6 +3099,15 @@
       "source": "gsc"
     },
     {
+      "query": "how do ai sales agents compare with human sdrs in conversion rates?",
+      "page": "/blog/ai-sales-agents-vs-human-sdr-conversion-rates-2026",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "source": "gsc"
+    },
+    {
       "query": "how do ai sdr agents perform compared to human sales development reps?",
       "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
       "clicks": 0,
@@ -3117,15 +3126,6 @@
       "source": "gsc"
     },
     {
-      "query": "how do i decide whether time saved on research and crm admin justifies paying for an ai sales agent?",
-      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 14,
-      "source": "gsc"
-    },
-    {
       "query": "how do i handle oauth for an mcp server my customers install?",
       "page": "/connectors/oauth-for-mcp-servers",
       "clicks": 0,
@@ -3141,6 +3141,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1,
+      "source": "gsc"
+    },
+    {
+      "query": "how to add a connector to claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
       "source": "gsc"
     },
     {
@@ -3180,12 +3189,12 @@
       "source": "gsc"
     },
     {
-      "query": "human agent sales",
-      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
+      "query": "how to set up connectors in claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 38,
+      "position": 25,
       "source": "gsc"
     },
     {
@@ -3258,6 +3267,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 34,
+      "source": "gsc"
+    },
+    {
+      "query": "m365 mcp server for claude",
+      "page": "/connectors/for/dynamics-365",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29,
       "source": "gsc"
     },
     {
@@ -3334,25 +3352,7 @@
     },
     {
       "query": "prestyj",
-      "page": "/for/investment-funds",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
-      "source": "gsc"
-    },
-    {
-      "query": "prestyj",
       "page": "/pricing",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
-      "source": "gsc"
-    },
-    {
-      "query": "prestyj alternatives",
-      "page": "/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -3414,15 +3414,6 @@
       "source": "gsc"
     },
     {
-      "query": "quickbooks mcp claude",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 19,
-      "source": "gsc"
-    },
-    {
       "query": "quickbooks mcp connector",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
@@ -3438,6 +3429,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 36,
+      "source": "gsc"
+    },
+    {
+      "query": "quickbooks online mcp server intuit 2026",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
       "source": "gsc"
     },
     {
@@ -3540,6 +3540,15 @@
       "source": "gsc"
     },
     {
+      "query": "snowflake mcp for claude",
+      "page": "/connectors/for/snowflake",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 41,
+      "source": "gsc"
+    },
+    {
       "query": "stale lead reactivation",
       "page": "/capabilities/origination",
       "clicks": 0,
@@ -3576,30 +3585,12 @@
       "source": "gsc"
     },
     {
-      "query": "what is the difference between an ai marketing agent and an ai sdr?",
-      "page": "/blog/ai-sales-agent-vs-human-sdr-cost",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4,
-      "source": "gsc"
-    },
-    {
       "query": "what's the best ai for plumbers for customer messaging and diagnostics in service platforms",
       "page": "/blog/best-ai-receptionist-for-plumbers-2026",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 1,
-      "source": "gsc"
-    },
-    {
-      "query": "what's the best cost for branded calling among tech services firms?",
-      "page": "/blog/branded-calling-cost-per-call-comparison-legal-2026",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4,
       "source": "gsc"
     },
     {
