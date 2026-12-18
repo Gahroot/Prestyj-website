@@ -1,0 +1,240 @@
+---
+title: "MCP Maintenance Contracts: When ERP APIs or Claude Change"
+description: "Define MCP maintenance coverage for ERP API and Claude changes, with clear restoration commitments, upstream outage ownership, and redevelopment boundaries."
+date: "2026-12-18"
+author: "Nolan Grout"
+keywords:
+  - "MCP maintenance contract"
+  - "ERP API changes"
+  - "Claude connector maintenance"
+  - "MCP support agreement"
+  - "MCP protocol migration"
+---
+
+An MCP maintenance contract should preserve agreed business workflows when ERP APIs, MCP requirements, or Claude change. Define separate response and restoration commitments, plus ownership during upstream outages. Set an objective boundary between included compatibility repairs and separately approved redevelopment.
+
+## What should the contract promise to maintain?
+
+Start with the business workflow, not a promise to “keep the server running.” Ask for a maintenance schedule attached to the agreement, with a baseline both parties approve.
+
+Record:
+
+- **Business outcome:** State which questions or actions the connector must support.
+- **Covered systems:** Identify the ERP environment, identity provider, connector endpoint, and approved Claude applications.
+- **Access boundary:** Specify user roles, permitted records, available tools, and whether writes are allowed.
+- **Compatibility baseline:** Record deployed software, supported MCP revisions, ERP API versions, and authentication configuration.
+- **Acceptance evidence:** Attach approved test cases, expected records, permission-denial cases, and business-owner sign-off.
+- **Operating responsibilities:** Assign hosting, certificates, credentials, deployment access, monitoring, and escalation contacts.
+
+Anthropic documents that remote custom connectors are reached from its cloud infrastructure, rather than from the user’s local device. Its documentation distinguishes those connections from local MCP servers configured in Claude Desktop.
+
+Accordingly, require acceptance testing through the actual Claude connection path, not only an engineer’s workstation.
+
+For a [done-for-you Claude connector](/done-for-you-claude-connectors), use this schedule to define the service you are commissioning. Do not treat the service label itself as a maintenance commitment.
+
+## How should response, mitigation, and restoration commitments differ?
+
+Require separate commitments for each stage. Avoid accepting “response time” as the entire incident agreement.
+
+| Contract term | What to require |
+|---|---|
+| Acknowledgement | A named responder accepts the incident, confirms severity, and identifies the next update time. |
+| Investigation | The maintainer starts diagnosis and records the affected workflow, evidence, and suspected dependency. |
+| Mitigation | The maintainer implements an approved workaround or disables an unsafe capability. |
+| Restoration | The affected workflow passes its agreed acceptance tests again. |
+| Permanent correction | The maintainer removes the underlying connector defect and documents the release. |
+
+Ask for a severity schedule based on business impact, not merely whether the endpoint responds. Include unsafe access, incorrect business results, unavailable critical workflows, and degraded noncritical functions as classification criteria.
+
+For every commitment, specify:
+
+- The support window and applicable time zone.
+- Whether the clock starts at monitoring detection or incident submission.
+- Whether acknowledgement requires a human responder.
+- The update cadence and escalation route.
+- Who may change severity, with what evidence.
+- Whether the target concerns mitigation, restoration, or permanent correction.
+- The remedy or escalation if a commitment is missed.
+
+Define restoration as a verified business outcome. Do not allow a successful health check, deployment, or authentication attempt to close an incident by itself.
+
+Also distinguish temporary mitigation from full restoration. Require the business owner to approve any workaround that changes freshness, completeness, permissions, or available actions.
+
+## Who should own an outage caused by the ERP or Claude?
+
+Assign responsibility for the incident even when the failing component belongs to another provider.
+
+Use an ownership schedule with these boundaries:
+
+| Dependency | Responsibility to assign |
+|---|---|
+| Connector code and configuration | Diagnosis, repair, deployment, rollback, and verification by the maintainer. |
+| Hosting and network path | A named infrastructure owner, with a clear escalation handoff. |
+| ERP service or API | A named owner for the upstream support case and recovery coordination. |
+| Claude service or connection behavior | A named owner for reproduction evidence and escalation to Anthropic. |
+| Identity and permissions | A named customer administrator and maintainer contact for joint diagnosis. |
+
+Require the maintainer to distinguish an upstream outage from a connector defect before invoking an exclusion. Ask for sanitized request traces, timestamps, dependency responses, affected scope, and a documented reproduction.
+
+Do not accept a blanket clause that suspends every obligation whenever an upstream provider is involved.
+
+Instead, negotiate that:
+
+- A restoration-clock pause requires evidence of a specific external blocker.
+- The pause applies only to the blocked work.
+- Investigation, communication, escalation, and available mitigation continue.
+- The incident record identifies who must act next.
+- The clock resumes when the blocker clears.
+- Recovery includes an end-to-end verification run.
+
+Set a safe-fallback policy in advance. Require approval before serving cached data, substituting another source, reducing functionality, or changing access. If no acceptable fallback exists, instruct the maintainer to make the affected tool unavailable with an explicit explanation.
+
+## When should an API or Claude change count as maintenance rather than redevelopment?
+
+Use preservation of the agreed workflow as the starting decision rule. Do not let a version label alone decide coverage.
+
+MCP’s versioning documentation states that backward-compatible protocol updates do not require a new protocol version identifier.
+
+Microsoft’s Business Central documentation records removal of API v1.0 in update 28.0 and describes replacement API changes to property structures and record keys.
+
+For your contract, negotiate explicit coverage rather than relying on either “minor update” or “major migration.”
+
+### What should remain inside the maintenance boundary?
+
+Ask to include compatibility work that preserves the approved business outcome, system boundary, and permission model:
+
+- Adapting covered ERP request and response mappings.
+- Updating supported authentication and token-refresh behavior.
+- Maintaining compatibility with the agreed MCP support window.
+- Adjusting tool schemas or descriptions to restore approved Claude behavior.
+- Repairing regressions introduced by a maintenance release.
+- Updating deployment dependencies and rerunning acceptance tests.
+
+State whether announced API retirements and protocol migrations are included. If coverage is bounded, define the boundary through named interfaces, supported revisions, and review requirements—not an undefined “reasonable effort” clause.
+
+### What should require a separate change order?
+
+Reserve separate approval for an expanded business outcome or an expressly excluded architectural change. Require the proposal to identify the exact baseline item being changed.
+
+Make the change request describe:
+
+- The new requirement or excluded migration.
+- Why the existing acceptance baseline cannot remain satisfied under covered work.
+- Options for repair, restricted operation, replacement, or retirement.
+- Delivery assumptions, dependencies, and acceptance criteria.
+- The approved treatment of emergency mitigation while scope is disputed.
+
+Do not authorize redevelopment merely because a provider calls the work substantial. Require a written scope comparison and buyer approval before separately billed work begins.
+
+Conversely, do not leave a removed upstream capability without a decision path. Require a feasibility review and an explicit business decision if the original workflow can no longer be preserved.
+
+## How should the agreement handle advance notice and regression testing?
+
+Require planned change management alongside incident support.
+
+Assign an owner to review ERP release notices, MCP revisions, Claude connector documentation, and relevant security notices. Specify the review cadence and where the change register lives.
+
+For each relevant change, ask the maintainer to record:
+
+- The affected interface and deployed version.
+- The announced retirement or change date, where available.
+- The workflows and user roles requiring retesting.
+- The proposed migration or mitigation.
+- The customer actions needed before deployment.
+- The rollback or restricted-operation plan.
+
+Require a release gate that checks more than connectivity:
+
+- Confirm the correct tool is selected for approved business questions.
+- Compare returned records against approved source evidence.
+- Test pagination, missing values, unavailable records, and denied access.
+- Verify that errors remain explicit rather than producing unsupported answers.
+- Recheck write confirmation and duplicate-action protection where writes are permitted.
+- Record the tested Claude application and connector configuration.
+
+For deployments spanning assistants, use a separate acceptance record for each approved client. See [shared server, separate assistant acceptance](/blog/one-mcp-server-claude-chatgpt) for that scoping distinction.
+
+## What security obligations should survive a compatibility repair?
+
+Make security controls part of the maintenance acceptance baseline. Do not allow a repair to broaden access without separate authorization.
+
+MCP’s security guidance prohibits token passthrough: an MCP server must not accept credentials intended for another resource and forward them downstream as a substitute for proper validation.
+
+Anthropic also distinguishes individual access from shared-credential access; with a shared credential, connector users receive that credential’s access to the connected service.
+
+Require every relevant repair to preserve:
+
+- Token validation and intended-recipient checks.
+- Approved ERP scopes and record boundaries.
+- Isolation between users and business entities.
+- Credential storage, rotation, and revocation procedures.
+- Log redaction and controlled incident-evidence access.
+- Read-only restrictions or separately approved write controls.
+
+Set an emergency procedure for suspected unauthorized access. Identify who can disable tools, revoke credentials, approve recovery, and notify affected internal teams.
+
+Specify whether independent security testing is included or separately commissioned. Do not treat routine compatibility verification as your security reviewer’s approval.
+
+## Illustrative example (synthetic)
+
+**Illustrative (fixture):** Assume a synthetic purchasing workflow lets an authorized employee ask Claude for outstanding purchase orders. All events and decisions below are synthetic; this is not a Prestyj customer result or service commitment.
+
+An ERP update changes the purchase-order response structure. The connector fails to return the approved records.
+
+Under the proposed contract, classify the mapping repair as maintenance because the required outcome, source system, and permissions remain unchanged. Require the maintainer to reproduce the failure, adapt the mapping, and pass the approved record and permission tests.
+
+Separately, assume Claude is unavailable during verification. Record that external blocker, continue any server-side testing, and pause only the blocked restoration work under the agreed clause.
+
+Do not close the incident until the purchasing workflow succeeds through Claude.
+
+If the buyer then requests purchase-order creation with an approval workflow, route that request through change control. Treat the synthetic request as an expansion of the read-only baseline, not as a condition for completing the original repair.
+
+## What handover rights should the maintenance contract include?
+
+Require an exit package before signing, not only when changing maintainers.
+
+Specify access to:
+
+- Source code, deployment configuration, and dependency records.
+- Customer-controlled hosting and identity accounts, where agreed.
+- Runbooks, incident history, and the change register.
+- Acceptance tests and sanitized test fixtures.
+- Tool definitions, data mappings, and permission documentation.
+- Backup, recovery, credential-transfer, and revocation instructions.
+
+Assign responsibility for transition support and its approval process. Require the successor’s access to be established without sharing personal credentials.
+
+Make the final handover test practical: ask an authorized replacement engineer to deploy the connector, run acceptance tests, and follow the recovery runbook.
+
+## Frequently asked questions
+
+### Should the maintainer guarantee restoration during an ERP outage?
+
+Negotiate restoration commitments around controllable work and documented external blockers. Require continuing incident ownership, communication, escalation, and available mitigation even when upstream restoration is outside the maintainer’s assigned responsibility.
+
+### Should every new MCP revision trigger a migration?
+
+Use an agreed compatibility policy rather than automatic migration. Require an impact assessment, supported-version window, test evidence, and an approved decision to migrate, retain support, or retire a capability.
+
+### Who should decide whether a repair is separately billed redevelopment?
+
+Assign approval to the buyer’s named commercial owner, informed by engineering and business review. Require a written comparison against the signed workflow baseline before authorizing additional scope.
+
+### Can a maintenance provider close an incident after deploying a fix?
+
+Require workflow-level acceptance first. Ask the agreement to identify the technical reviewer, business approver, required evidence, and treatment of temporary workarounds before closure.
+
+## Review and limitations
+
+Have engineering review compatibility, monitoring, testing, and recovery provisions. Ask security to review access controls and incident handling, operations to approve workflow restoration criteria, and procurement or counsel to review obligations, exclusions, remedies, and change authorization.
+
+Use this article as a scoping framework, not legal advice or a statement of Prestyj contract terms. It does not cover ERP-specific implementation details, jurisdiction-specific requirements, or a complete security assessment.
+
+## Sources
+
+- https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp — Supports the remote connection origin, distinction from local MCP connections, and individual versus shared-credential access.
+- https://modelcontextprotocol.io/docs/2026-07-28/learn/versioning — Supports the statement that backward-compatible MCP updates do not require a new protocol version identifier.
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1?trk=public_post_comment-text — Supports Business Central API v1.0 removal in update 28.0 and the documented replacement changes to properties and keys.
+- https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices — Supports the prohibition on token passthrough and the requirement to accept only tokens issued for the MCP server.
+
+Bring your workflow baseline, dependency list, and incident requirements when you [book a scoping call](/book-demo?service=done-for-you-claude-connectors). Use that discussion to define maintenance coverage, acceptance evidence, and the boundary for separately approved changes.

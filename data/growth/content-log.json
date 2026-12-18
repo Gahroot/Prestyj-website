@@ -723,5 +723,46 @@
     ],
     "sourcesChecked": 3,
     "costUsd": 0
+  },
+  {
+    "at": "2026-12-18T12:03:09.252Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can you build a Claude connector for our ERP's custom fields and custom objects, not just the standard records?",
+    "opportunityId": "research-connectors-cd0dc6eece",
+    "reasons": [
+      "duplicates /blog/outsource-claude-connector-without-integration-platform (shares \"claude connector\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-18T12:03:09.252Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can we use one custom MCP server for both Claude and ChatGPT without maintaining two integrations?",
+    "opportunityId": "research-connectors-e4c5294637",
+    "reasons": [
+      "duplicates /blog/one-mcp-server-claude-chatgpt (shares \"claude chatgpt\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-18T12:03:09.252Z",
+    "action": "publish",
+    "slug": "mcp-maintenance-contract-erp-api-claude-changes",
+    "path": "/blog/mcp-maintenance-contract-erp-api-claude-changes",
+    "title": "MCP Maintenance Contracts: When ERP APIs or Claude Change",
+    "opportunityId": "research-connectors-004b463e84",
+    "reasons": [
+      "New article focused on enforceable maintenance boundaries, response versus restoration, upstream incident ownership, and acceptance evidence after dependency changes.",
+      "fact-check: 6 claims, 0 fixed/removed",
+      "files: content/blog/mcp-maintenance-contract-erp-api-claude-changes.mdx, src/lib/institutional/research.ts"
+    ],
+    "sourcesChecked": 4,
+    "costUsd": 0
   }
 ]

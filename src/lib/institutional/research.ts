@@ -208,6 +208,17 @@ export const researchArticles: readonly ResearchArticle[] = [
     description:
       "A practical framework for matching fund events to approved side-letter obligations, assigning owners, reviewing notices, and documenting delivery.",
   },
+  {
+    slug: "mcp-maintenance-contract-erp-api-claude-changes",
+    lane: "connectors",
+    service: "done-for-you-claude-connectors",
+    capabilities: [],
+    topics: ["integration", "review-controls", "exceptions"],
+    category: "AI connectors",
+    title: "Who owns the connector when dependencies change?",
+    description:
+      "A buyer’s framework for defining compatibility repairs, incident commitments, upstream outage duties, and the boundary between maintenance and redevelopment.",
+  },
 ] as const;
 
 export function articleLane(article: Pick<ResearchArticle, "lane">): ArticleLane {

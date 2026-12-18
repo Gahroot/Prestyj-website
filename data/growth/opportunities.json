@@ -1496,8 +1496,8 @@
     "queries": [
       "quickbooks mcp"
     ],
-    "evidence": "~63 weighted impressions/citations (gsc); best live page position 19.1",
-    "score": 7.875,
+    "evidence": "~61 weighted impressions/citations (gsc); best live page position 19.1",
+    "score": 7.625,
     "createdAt": "2026-11-09T12:03:29.301Z",
     "status": "open"
   },
@@ -2557,7 +2557,7 @@
     "evidence": "LLM web research (connectors, ops-leader, service=custom-claude-connectors): Custom Connectors' business-software comparison explicitly discusses mapping a company's actual schema, and its service page offers deeper integrations where existing connectors fall short. This is not an untouched topic. Opportunity inferred: a more specific custom-object coverage guide explaining metadata discovery, relationships, required fields, and what the buyer must supply before an implementation can be scoped. Sources: https://www.customconnectors.ai/blog/claude-vs-chatgpt-for-business-software ; https://www.customconnectors.ai/",
     "score": 59,
     "createdAt": "2026-11-19T12:04:44.293Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-connectors-e4c5294637",
@@ -2569,7 +2569,7 @@
     "evidence": "LLM web research (connectors, founder, service=connectors): Custom Connectors ranks in the searched comparison results and explicitly argues that one MCP connector can serve both assistants. Anthropic and OpenAI documentation separately describe their connection and workspace-administration requirements. Opportunity inferred: move beyond protocol portability to identify the reusable backend and the client-specific authentication, publication, and support work that remains. Sources: https://www.customconnectors.ai/blog/claude-vs-chatgpt-for-business-software ; https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp ; https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt",
     "score": 59,
     "createdAt": "2026-11-19T12:04:44.293Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-connectors-680b5b73d9",
@@ -2738,8 +2738,8 @@
     "queries": [
       "quickbooks mcp server"
     ],
-    "evidence": "~34 weighted impressions/citations (gsc); best live page position 19.3",
-    "score": 4.25,
+    "evidence": "~31 weighted impressions/citations (gsc); best live page position 19.1",
+    "score": 3.875,
     "createdAt": "2026-11-20T12:01:20.365Z",
     "status": "open"
   },
@@ -3494,8 +3494,8 @@
     "queries": [
       "quickbooks claude connector"
     ],
-    "evidence": "~40 weighted impressions/citations (gsc); best live page position 25.7",
-    "score": 5,
+    "evidence": "~39 weighted impressions/citations (gsc); best live page position 26.2",
+    "score": 4.875,
     "createdAt": "2026-11-27T12:05:12.231Z",
     "status": "open"
   },
@@ -3865,13 +3865,13 @@
     "path": "/connectors/add-custom-connector-claude-team-enterprise",
     "queries": [
       "add custom connector claude",
+      "how to add a custom connector in claude",
       "claude connector development services",
       "claude custom connector",
-      "how to add a custom connector in claude",
       "claude add custom connector"
     ],
-    "evidence": "avg position 11.8 on 291 impressions, 1 clicks (28d)",
-    "score": 42.166,
+    "evidence": "avg position 11.5 on 311 impressions, 1 clicks (28d)",
+    "score": 45.157,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3881,13 +3881,13 @@
     "path": "/connectors/claude-custom-connector-not-working",
     "queries": [
       "connector not found claude",
+      "claude connectors add button missing",
       "claude wont let me use my 1 free custom connector",
       "add custom connector claude not showing",
-      "claude add custom connector greyed out",
-      "claude connectors add button missing"
+      "claude add custom connector greyed out"
     ],
-    "evidence": "avg position 11.5 on 160 impressions, 1 clicks (28d)",
-    "score": 22.488,
+    "evidence": "avg position 11.1 on 175 impressions, 1 clicks (28d)",
+    "score": 24.754,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3898,10 +3898,12 @@
     "queries": [
       "how do i handle oauth for an mcp server my customers install?",
       "how do per-user oauth and sso work for mcp servers in sales tools?",
+      "looking for a way to ship a productized mcp server to customers with a real oauth flow",
+      "which providers support mcp oauth for enterprise use",
       "which providers support mcp oauth for enterprise use?"
     ],
-    "evidence": "avg position 12.6 on 121 impressions, 0 clicks (28d)",
-    "score": 18.15,
+    "evidence": "avg position 12.4 on 125 impressions, 0 clicks (28d)",
+    "score": 18.75,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3916,8 +3918,8 @@
       "mcp tunnels vs managed mcp platform — what's the difference?",
       "how does the jepto mcp compare to connecting each platform’s own mcp server?"
     ],
-    "evidence": "avg position 16.2 on 103 impressions, 0 clicks (28d)",
-    "score": 15.45,
+    "evidence": "avg position 16.1 on 106 impressions, 0 clicks (28d)",
+    "score": 15.9,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3932,8 +3934,8 @@
       "p r e j",
       "pjestj"
     ],
-    "evidence": "avg position 16.4 on 56 impressions, 4 clicks (28d)",
-    "score": 2.402,
+    "evidence": "avg position 16.1 on 58 impressions, 4 clicks (28d)",
+    "score": 2.697,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -4284,8 +4286,8 @@
       "claude quickbooks integration",
       "connect claude to quickbooks"
     ],
-    "evidence": "avg position 16.9 on 528 impressions, 0 clicks (28d)",
-    "score": 79.2,
+    "evidence": "avg position 16.7 on 520 impressions, 0 clicks (28d)",
+    "score": 78,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4300,8 +4302,8 @@
       "claude quickbooks integration",
       "connect claude to quickbooks"
     ],
-    "evidence": "528 impressions, CTR 0.0% vs ~1.0% expected at position 16.9 (28d)",
-    "score": 26.4,
+    "evidence": "520 impressions, CTR 0.0% vs ~1.0% expected at position 16.7 (28d)",
+    "score": 26,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4327,13 +4329,13 @@
     "path": "/connectors/add-custom-connector-claude-team-enterprise",
     "queries": [
       "add custom connector claude",
+      "how to add a custom connector in claude",
       "claude connector development services",
       "claude custom connector",
-      "how to add a custom connector in claude",
       "claude add custom connector"
     ],
-    "evidence": "291 impressions, CTR 0.3% vs ~1.0% expected at position 11.8 (28d)",
-    "score": 9.603,
+    "evidence": "311 impressions, CTR 0.3% vs ~1.0% expected at position 11.5 (28d)",
+    "score": 10.574,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4360,10 +4362,12 @@
     "queries": [
       "how do i handle oauth for an mcp server my customers install?",
       "how do per-user oauth and sso work for mcp servers in sales tools?",
+      "looking for a way to ship a productized mcp server to customers with a real oauth flow",
+      "which providers support mcp oauth for enterprise use",
       "which providers support mcp oauth for enterprise use?"
     ],
-    "evidence": "121 impressions, CTR 0.0% vs ~1.0% expected at position 12.6 (28d)",
-    "score": 6.05,
+    "evidence": "125 impressions, CTR 0.0% vs ~1.0% expected at position 12.4 (28d)",
+    "score": 6.25,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4374,8 +4378,8 @@
     "queries": [
       "cre due diligence technology"
     ],
-    "evidence": "~51 weighted impressions/citations (gsc); best live page position 78.3",
-    "score": 6.375,
+    "evidence": "~71 weighted impressions/citations (gsc); best live page position 78.3",
+    "score": 8.875,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4386,8 +4390,8 @@
     "queries": [
       "commercial real estate due diligence platform for lenders"
     ],
-    "evidence": "~43 weighted impressions/citations (gsc); best live page position 65.4",
-    "score": 5.375,
+    "evidence": "~56 weighted impressions/citations (gsc); best live page position 65.1",
+    "score": 7,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4410,8 +4414,8 @@
     "queries": [
       "cre due diligence platform"
     ],
-    "evidence": "~32 weighted impressions/citations (gsc); best live page position 71.7",
-    "score": 4,
+    "evidence": "~42 weighted impressions/citations (gsc); best live page position 70.8",
+    "score": 5.25,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4422,8 +4426,8 @@
     "queries": [
       "property intelligence platform for cre investors"
     ],
-    "evidence": "~22 weighted impressions/citations (gsc); best live page position 37.5",
-    "score": 2.75,
+    "evidence": "~51 weighted impressions/citations (gsc); best live page position 37.5",
+    "score": 6.375,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4653,7 +4657,7 @@
     "evidence": "LLM web research (connectors, founder, service=done-for-you-claude-connectors): Search surfaced Codersarts' maintenance page, which publishes response-time tiers, included engineering hours and exclusions such as hosting bills and major features: https://www.codersarts.com/solutions/operations/mcp-maintenance . Portkeel's pricing FAQ describes a retainer covering hosting, upstream API fixes and protocol migrations while excluding new systems and penetration testing: https://portkeel.com/pricing . Gap opportunity: go beyond already-available maintenance checklists to distinguish response from restoration commitments, define responsibility for upstream outages and explain when API changes become separately billed redevelopment. ([codersarts.com](https://www.codersarts.com/solutions/operations/mcp-maintenance?utm_source=openai))",
     "score": 58,
     "createdAt": "2026-12-14T12:02:34.533Z",
-    "status": "open"
+    "status": "done"
   },
   {
     "id": "research-connectors-2f3dcb4585",
@@ -4810,8 +4814,8 @@
       "mcp tunnels vs managed mcp platform — what's the difference?",
       "how does the jepto mcp compare to connecting each platform’s own mcp server?"
     ],
-    "evidence": "103 impressions, CTR 0.0% vs ~1.0% expected at position 16.2 (28d)",
-    "score": 5.15,
+    "evidence": "106 impressions, CTR 0.0% vs ~1.0% expected at position 16.1 (28d)",
+    "score": 5.3,
     "createdAt": "2026-12-16T12:03:37.972Z",
     "status": "open"
   },
