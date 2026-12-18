@@ -1,5 +1,6 @@
 import { defineDocs, defineConfig, frontmatterSchema } from "fumadocs-mdx/config";
 import { z } from "zod";
+import { researchArticles } from "./src/lib/institutional/research";
 
 const blogSchema = frontmatterSchema.extend({
   // Legacy content can lack a date; published registry members are validated at build time.
@@ -15,6 +16,8 @@ export const blog = defineDocs({
   dir: "content/blog",
   docs: {
     schema: blogSchema,
+    // Archived MDX stays on disk but is redirected; compiling it only adds build memory.
+    files: researchArticles.map((article) => `${article.slug}.mdx`),
   },
 });
 
