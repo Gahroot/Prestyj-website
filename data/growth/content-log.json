@@ -764,5 +764,21 @@
     ],
     "sourcesChecked": 4,
     "costUsd": 0
+  },
+  {
+    "at": "2026-12-19T12:03:09.924Z",
+    "action": "reject",
+    "slug": "ai-rebuild-real-estate-fund-track-record",
+    "path": null,
+    "title": "Can AI Rebuild a Real Estate Fund Track Record and Update Decks?",
+    "opportunityId": "research-accf76c84b",
+    "reasons": [
+      "8 claims, 2 unsupported, 4 sources fetched",
+      "claim unsupported: The GIPS handbook describes money-weighted returns as reflecting changes in investment value and the size and timing of external cash flows.",
+      "claim unsupported: Prestyj offers a demo specifically covering track-record reconstruction and fundraising-release workflows.",
+      "2/8 claims unsupported (>20%)"
+    ],
+    "sourcesChecked": 4,
+    "costUsd": 0
   }
 ]
