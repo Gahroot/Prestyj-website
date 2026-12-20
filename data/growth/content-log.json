@@ -780,5 +780,85 @@
     ],
     "sourcesChecked": 4,
     "costUsd": 0
+  },
+  {
+    "at": "2026-12-20T12:02:21.082Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can AI build a rolling liquidity forecast for our real estate fund from property cash flows, debt maturities and unfunded commitments?",
+    "opportunityId": "research-bea1ee8359",
+    "reasons": [
+      "duplicates /blog/ai-real-estate-fund-capital-call-plan (shares \"property cash\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-20T12:02:21.082Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "How can AI maintain a 13-week cash forecast for a real estate fund with property capex, capital calls and subscription-line repayments?",
+    "opportunityId": "research-db8e57705d",
+    "reasons": [
+      "duplicates /blog/ai-real-estate-fund-capital-call-plan (shares \"capital call\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-20T12:02:21.082Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can AI prepare our commercial property insurance renewal submission from property records, capital improvements and loss runs?",
+    "opportunityId": "research-dff18e43fe",
+    "reasons": [
+      "duplicates /blog/ai-lender-reporting-packages-commercial-property-portfolio (shares \"commercial property\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-20T12:02:21.082Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can AI assemble lender-ready TI and capital-improvement draw packages across our commercial property portfolio?",
+    "opportunityId": "research-ec3a2b87d3",
+    "reasons": [
+      "duplicates /blog/ai-lender-reporting-packages-commercial-property-portfolio (shares \"commercial property\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-20T12:02:21.082Z",
+    "action": "skip",
+    "slug": "-",
+    "path": null,
+    "title": "Can AI keep our real estate fund's fundraising track record updated from administrator reports and property cash flows?",
+    "opportunityId": "research-ef4feea008",
+    "reasons": [
+      "duplicates /blog/ai-real-estate-fund-capital-call-plan (shares \"property cash\"); candidate for a refresh of that article instead"
+    ],
+    "sourcesChecked": 0,
+    "costUsd": 0
+  },
+  {
+    "at": "2026-12-20T12:02:21.082Z",
+    "action": "publish",
+    "slug": "ai-weekly-seller-reports-crexi-crm-tours",
+    "path": "/blog/ai-weekly-seller-reports-crexi-crm-tours",
+    "title": "AI Weekly Seller Reports From Crexi, CRM Notes and Tours",
+    "opportunityId": "research-f0ed7cdad6",
+    "reasons": [
+      "New article with a synthetic cross-channel worked example, prospect-counting rules, an actual seller update and release controls.",
+      "fact-check: 6 claims, 0 fixed/removed",
+      "files: content/blog/ai-weekly-seller-reports-crexi-crm-tours.mdx, src/lib/institutional/research.ts"
+    ],
+    "sourcesChecked": 4,
+    "costUsd": 0
   }
 ]

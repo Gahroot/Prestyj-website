@@ -219,6 +219,15 @@ export const researchArticles: readonly ResearchArticle[] = [
     description:
       "A buyer’s framework for defining compatibility repairs, incident commitments, upstream outage duties, and the boundary between maintenance and redevelopment.",
   },
+  {
+    slug: "ai-weekly-seller-reports-crexi-crm-tours",
+    capabilities: ["origination"],
+    topics: ["review-controls", "exceptions", "source-lineage"],
+    category: "Brokerage operations",
+    title: "From listing activity to the seller’s weekly update",
+    description:
+      "A reporting framework for reconciling Crexi activity, CRM notes, tours and buyer feedback into a seller update ready for broker review.",
+  },
 ] as const;
 
 export function articleLane(article: Pick<ResearchArticle, "lane">): ArticleLane {

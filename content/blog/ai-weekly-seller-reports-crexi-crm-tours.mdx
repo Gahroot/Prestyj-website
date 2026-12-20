@@ -1,0 +1,209 @@
+---
+title: "AI Weekly Seller Reports From Crexi, CRM Notes and Tours"
+description: "Prepare broker-reviewed weekly seller reports from Crexi activity, CRM notes, tours and buyer feedback, with deduplicated prospects and sources attached."
+date: "2026-12-20"
+author: "Nolan Grout"
+keywords:
+  - "AI weekly seller reports"
+  - "Crexi activity reports"
+  - "commercial real estate seller reports"
+  - "buyer feedback reporting"
+  - "brokerage reporting"
+---
+
+Yes—use AI to draft weekly seller reports from Crexi activity, CRM notes, tours and buyer feedback, with broker approval before release. Require deduplicated prospects, a clear distinction between browsing and substantive interest, and a source attached to every material statement.
+
+## What should the finished seller report contain?
+
+Commission the seller’s actual update, not another dashboard. Require a finished work product that answers what happened, what buyers said, what remains unresolved and what the broker recommends doing next.
+
+Crexi’s listing dashboard provides access to property reports and, for Pro users, a listing lead report containing leads and their contact information. Build the reporting assignment around reconciling those records with your other approved evidence—not merely rewriting the export.
+
+Specify these sections:
+
+- **Reporting boundary:** Property, reporting period, cutoff time and sources received.
+- **Buyer movement:** Confirmed buying groups, new conversations, completed tours and documented changes in status.
+- **Feedback:** Attributed objections, outstanding questions and stated conditions for proceeding.
+- **Broker recommendation:** Proposed actions, clearly separated from buyer statements.
+- **Seller decisions:** Requests requiring the owner’s approval.
+- **Next steps:** Responsible person and target date.
+
+Keep detailed reconciliation behind the seller-facing narrative. Require the review package to retain source references, identity decisions and unresolved exceptions.
+
+For the broader evidence standard, see [why the source must survive the conclusion](/blog/evidence-led-real-estate-diligence). Here, apply that standard to the weekly client communication.
+
+## How should you define the reporting boundary?
+
+Before drafting, approve a source manifest: what was supplied, which property it concerns, what period it covers and who supplied it.
+
+Crexi documents lead downloads for an individual listing or across listings for Pro members. Check your actual export before specifying the workflow; do not assume that a lead download contains every field visible elsewhere.
+
+Crexi also documents action types and timestamps in listing activity history for Pro members. Preserve the available timestamps rather than treating the export date as the activity date.
+
+Require the manifest to identify:
+
+| Input | Check before drafting |
+|---|---|
+| Crexi activity | Listing identity, reporting window, metric labels and available lead identifiers |
+| CRM notes | Contact and buying-group identifiers, note author, event date and entry date |
+| Tour records | Scheduled, completed, canceled or rescheduled status |
+| Buyer feedback | Speaker, date, property, exact source and whether the note is verbatim or paraphrased |
+| Prior approved report | Opening pipeline position and unresolved actions |
+
+Adopt a written rule for late entries. Assign activity by its event date, while retaining when the record was entered.
+
+If an input is missing, disclose the gap. Do not translate “tour feedback not supplied” into “buyers raised no objections.”
+
+## How should you deduplicate prospects across channels?
+
+Approve separate definitions for a **contact**, a **buying group** and an **activity event**. Count each only in its designated category.
+
+HubSpot documents email-based contact deduplication and the use of record IDs to match records during imports. For the seller report, require an explicit cross-channel identity decision rather than relying on names alone.
+
+Use this matching policy:
+
+- Prefer an existing CRM contact ID or approved cross-reference.
+- Match an identical email address only after checking for shared addresses.
+- Group different contacts under the same buying mandate only with documented support.
+- Treat name-only or company-only matches as unresolved.
+- Preserve every source event after consolidating the prospect.
+- Keep reporting reconciliation separate from permission to merge CRM records.
+
+Put uncertain matches in an exception queue. Require a reviewer to record the decision and supporting evidence.
+
+Do not silently include an unresolved record in a confirmed unique-prospect total. Report the confirmed count and disclose the unresolved item separately. Keep the CRM authoritative as the system of record; an approved reporting cross-reference should not itself authorize a permanent merge.
+
+## How should you separate views from substantive buyer interest?
+
+Crexi distinguishes listing impressions, page views, logged-in visitors and document opens in its activity overview. Preserve those labels. Do not rename page views as buyers or document opens as qualified interest.
+
+Adopt a reporting classification before asking AI to write:
+
+| Classification | Recommended evidence threshold |
+|---|---|
+| Exposure | Platform-reported impressions or page views; retain the original metric name |
+| Identified engagement | An attributable document open or other recorded action |
+| Substantive conversation | A documented acquisition question, requirement, objection or explicit next step |
+| Completed tour | Evidence that the visit occurred |
+| Offer activity | An actual submission or documented communication about terms |
+
+Use these as categories, not an automatic scoring ladder. Require evidence for each status.
+
+Treat tour objections with equal care. Keep the speaker and scope attached to the comment. Describe a concern as buyer feedback, not an established property defect. Do not turn a request for information into a price indication.
+
+Require broker approval for every recommendation involving pricing, concessions, marketing strategy or a representation about property condition.
+
+## How would the cross-channel reconciliation work? Illustrative example (synthetic)
+
+**Illustrative (fixture).** All entities, dates, counts, identifiers, source records and report text in this section are synthetic. This is a worked reporting example, not a customer result.
+
+### Synthetic source packet
+
+The synthetic assignment covers Harbor Commerce Center for December 7–11, 2026, with a Friday cutoff at 5 p.m. Eastern.
+
+| Synthetic reference | Synthetic input |
+|---|---|
+| SYN-A | Crexi summary: 84 page views during the reporting period |
+| SYN-B | Crexi activity: Maya Chen opened the offering memorandum twice using the email associated with CRM contact C17 |
+| SYN-C | CRM contact C17: Maya represents Eastbank Acquisitions; her call note requests lease-expiration detail |
+| SYN-D | CRM contact C18: Luis Vega represents the same Eastbank acquisition mandate; the broker has confirmed the relationship |
+| SYN-E | Tour record: Maya and Luis completed a joint visit; the broker recorded a request for roof documentation |
+| SYN-F | Maya’s follow-up email: Eastbank wants the roof warranty and repair history before discussing terms; no price indication |
+| SYN-G | Crexi activity: Tom Reed opened the offering memorandum using the email associated with CRM contact C29 |
+| SYN-H | CRM contact C29: Tom represents Harbor Partners; a tour is scheduled for the following week, with no completed visit recorded |
+| SYN-I | Crexi record: Dana Cole appears under an email different from an older CRM record with the same name; identity unresolved |
+
+### Synthetic reconciliation
+
+For this fixture, reconcile Maya’s repeated document activity and CRM note to contact C17. Associate Maya and Luis with Eastbank’s confirmed buying mandate, while retaining them as separate people.
+
+Record the joint visit as a single completed tour. Preserve the roof-document request in both the tour record and follow-up email without presenting it as separate objections from independent buyers.
+
+Match Tom’s platform activity to C29. Keep his scheduled tour out of completed-tour activity.
+
+Route Dana’s identity question to the exception queue. Do not merge the records or include Dana in the confirmed buying-group count.
+
+The resulting synthetic report position is:
+
+- **84 page views**, retained as exposure.
+- **Three confirmed contacts across two buying groups**, excluding the unresolved identity.
+- **One buying group with substantive feedback:** Eastbank.
+- **One completed tour** and **one future scheduled tour**.
+- **One unresolved identity exception**.
+
+Do not calculate a view-to-buyer conversion rate from this packet. For this fixture, leave the page-view population unlinked to the confirmed contacts.
+
+### Synthetic seller-facing update
+
+> **Harbor Commerce Center — weekly seller update, December 7–11, 2026**
+>
+> **Activity and buyer movement.** Crexi recorded 84 page views during the reporting period. The reconciled records identify two confirmed buying groups: Eastbank Acquisitions and Harbor Partners. An additional platform identity remains unresolved and is excluded from that count. Sources: SYN-A through SYN-I.
+>
+> **Eastbank Acquisitions.** Maya Chen and Luis Vega completed a joint property tour. Eastbank requested lease-expiration detail, the roof warranty and roof repair history. Maya’s follow-up asks for the roof documents before discussing terms; it contains no price indication. Sources: SYN-C through SYN-F.
+>
+> **Harbor Partners.** Tom Reed opened the offering memorandum and has a tour scheduled for the following week. That visit is not included in completed tours. Sources: SYN-G and SYN-H.
+>
+> **Broker recommendation.** Authorize the listing team to request the roof documentation from property management. We recommend responding to Eastbank’s information requests before drawing a pricing conclusion from its feedback. Basis: SYN-C, SYN-E and SYN-F.
+>
+> **Seller decision requested.** Please approve the document request. The listing team’s proposed next steps are to provide the approved materials and reconfirm Harbor Partners’ visit.
+
+### Synthetic reviewer disposition
+
+For this fixture, approve the update only after checking the buying-group relationship, completed-tour evidence and buyer email.
+
+Keep Dana’s unresolved identity in the internal review package. Exclude the older CRM record’s private details from the seller version. Do not add a week-over-week trend because the synthetic packet contains no comparable prior-period evidence.
+
+## What should the broker check before releasing the report?
+
+Set a release checklist against the actual seller-facing draft, not only the reconciliation table.
+
+Require the reviewer to confirm:
+
+- **Counts:** Repeated events and shared buying mandates have been handled under the approved definitions.
+- **Status:** Scheduled tours are not described as completed; information requests are not described as offers.
+- **Attribution:** Each objection identifies its speaker and supporting record.
+- **Interpretation:** Buyer statements and broker recommendations remain visibly separate.
+- **Continuity:** Prior commitments are marked completed, outstanding, withdrawn or awaiting confirmation.
+- **Disclosure:** Contact details, negotiation information and attachments are approved for the recipient.
+- **Traceability:** Each material statement resolves to the relevant source record or excerpt.
+
+Return unsupported sentences to the exception queue. Require correction or removal before release.
+
+Make the review gate explicit: the responsible broker approves the narrative and recommendations; a designated operations reviewer checks reconciliation and completeness. Assign a backup approver before commissioning the workflow.
+
+For the authority boundary, follow the principle in [keep the system of record](/blog/keep-the-system-of-record): require separate authorization for record changes and report approval.
+
+## Frequently asked questions
+
+### Can we start with exports rather than a direct connection?
+
+Scope the first reporting assignment around approved exports and source files. Verify their fields, date coverage and completeness before commissioning access. Require the same identity, evidence and release rules regardless of how inputs arrive.
+
+### Should the report identify every buyer by name?
+
+Agree the seller-facing identification policy with the responsible broker. Decide whether to use contact names, buying-group names or approved aliases. Review the source attachments under the same disclosure policy.
+
+### What if a tour note conflicts with a buyer email?
+
+Keep both records and flag the conflict. Ask the broker whether the later communication changes the buyer’s position or addresses a different issue. Do not silently overwrite the tour note or invent a combined interpretation.
+
+### Should AI recommend a price reduction?
+
+Require any pricing recommendation to be separately authored or approved by the broker. Ask for the evidence and reasoning behind it. Do not approve a pricing conclusion based solely on views, document opens or an isolated objection.
+
+## Review and limitations
+
+Assign operations to verify source coverage, identities and counts. Assign the listing broker to review buyer intent, feedback, recommendations and seller-facing language. Assign the authorized approver to release the report.
+
+This article proposes reporting controls; it does not establish data-access rights, confidentiality permissions, retention requirements, valuation conclusions or brokerage-specific legal obligations. Confirm those separately. The synthetic example is not evidence of implementation performance.
+
+Prestyj builds and operates AI agents for institutional real estate that deliver reviewed work product with the source attached, controlled by your review rules and review gates, while the system of record stays authoritative.
+
+## Sources
+
+- https://learn.crexi.com/your-my-listings-dashboard-crexi-help-center — Supports access to property reports and Pro listing lead reports containing leads and contact information.
+- https://learn.crexi.com/downloading-your-leads-crexi-help-center — Supports Pro lead downloads for an individual listing or across listings.
+- https://learn.crexi.com/property-overview-dashboard-crexi-help-center — Supports Pro access to activity types and timestamps, and the distinctions among impressions, page views, visitors and document opens.
+- https://knowledge.hubspot.com/records/deduplication-of-records?offer=data-external-database — Supports email-based contact deduplication and record-ID matching during imports.
+
+To discuss this seller-reporting workflow, [book a workflow demo](/book-demo). Frame the discussion around the finished seller update, its attached evidence, unresolved exceptions and the broker’s release rules—not another activity dashboard.

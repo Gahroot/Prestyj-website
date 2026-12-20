@@ -813,7 +813,7 @@
     "evidence": "LLM web research (owner-operator): Briq explains borrower draw requests and gives a readiness-check prompt covering pay applications, budgets, waivers, title position and equity. MeltPlan describes automated draw-document checks. The gap is a CRE owner-operator implementation rather than another definition: property-specific lender requirements, TI eligibility, prior reimbursements, retainage and missing-document follow-up assembled into each lender's submission format across multiple assets. URLs: https://briq.ai/acu/object/draw-request ; https://www.meltplan.com/glossary/construction-funding-draw-ai . ([briq.ai](https://briq.ai/acu/object/draw-request?utm_source=openai))",
     "score": 57,
     "createdAt": "2026-11-04T12:04:27.215Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-9fa3ec52ce",
@@ -1496,8 +1496,8 @@
     "queries": [
       "quickbooks mcp"
     ],
-    "evidence": "~60 weighted impressions/citations (gsc); best live page position 19.3",
-    "score": 7.5,
+    "evidence": "~63 weighted impressions/citations (gsc); best live page position 19.2",
+    "score": 7.875,
     "createdAt": "2026-11-09T12:03:29.301Z",
     "status": "open"
   },
@@ -1535,7 +1535,7 @@
     "evidence": "LLM web research (fund): Maybern advertises fund liquidity optimization and borrowing-base tracking (https://www.maybern.com/solutions/fund-intelligence). Gradient CIO covers capital-call and distribution forecasting primarily for institutional allocators (https://www.gradientcio.com/platform/liquidity-forecasting). Quilvest's published liquidity procedure explicitly includes uncalled commitments, credit lines, operating expenses and capex (https://www.quilvestcapital.com/media/b5cb1jbu/10pr_liquidity_risk_procedure_2025.pdf). The content opportunity is a GP-side weekly cash-planning walkthrough connecting property funding requests to fund cash, restricted reserves and debt repayments, with delayed-sale and refinancing scenarios—not another capital-call notice generator.",
     "score": 57,
     "createdAt": "2026-11-09T12:03:41.197Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-e531fe74be",
@@ -2017,7 +2017,7 @@
     "evidence": "LLM web research (fund): Search surfaced Gradient CIO, TRTL and FRG discussing private-market liquidity forecasting, principally for allocators forecasting commitments, calls and distributions. Pyxis AI instead describes GP-side capital-call creation and funding-status tracking. Inferred content gap: the real estate GP's operating forecast connecting asset-level cash needs, TI/LC and capex obligations, debt maturities, available fund cash and the timing of the next capital call. This is a different buyer problem from allocator commitment pacing or issuing notices. URLs: https://www.gradientcio.com/platform/liquidity-forecasting ; https://www.trtl.work/liquidity-forecasting ; https://pyxisai.com/fund-administration . ([gradientcio.com](https://www.gradientcio.com/platform/liquidity-forecasting?utm_source=openai))",
     "score": 57,
     "createdAt": "2026-11-16T12:07:00.766Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-088ed9218c",
@@ -2738,7 +2738,7 @@
     "queries": [
       "quickbooks mcp server"
     ],
-    "evidence": "~31 weighted impressions/citations (gsc); best live page position 19.0",
+    "evidence": "~31 weighted impressions/citations (gsc); best live page position 19.4",
     "score": 3.875,
     "createdAt": "2026-11-20T12:01:20.365Z",
     "status": "open"
@@ -3161,7 +3161,7 @@
     "evidence": "LLM web research (brokerage): A commercial broker explicitly asks what others use for client activity reports; replies mention manual reports and Crexi exports: https://www.reddit.com/r/CommercialRealEstate/comments/1hlgcx7 . Crexi's own broker interview describes weekly engagement reports feeding a client feedback story: https://www.youtube.com/watch?v=3M4vgJQvEEc . Search also surfaced a competing implementation article that explicitly proposes AI-written seller reports: https://pacificsoftwareventures.com/ai-for-commercial-real-estate-brokers . The remaining gap is a detailed cross-channel worked example: deduplicating prospects, separating views from substantive interest, incorporating tour objections and producing the seller's actual update rather than another marketing dashboard.",
     "score": 57,
     "createdAt": "2026-11-26T12:05:16.324Z",
-    "status": "open"
+    "status": "done"
   },
   {
     "id": "research-67d0705ea1",
@@ -3506,8 +3506,8 @@
     "queries": [
       "portfolio intelligence"
     ],
-    "evidence": "~58 weighted impressions/citations (gsc); best live page position 57.2",
-    "score": 7.25,
+    "evidence": "~55 weighted impressions/citations (gsc); best live page position 57.2",
+    "score": 6.875,
     "createdAt": "2026-11-30T12:05:30.281Z",
     "status": "open"
   },
@@ -3533,7 +3533,7 @@
     "evidence": "LLM web research (fund): Search surfaced Relli's track-record presentation template and Asset Class's real estate fund platform. Relli explains presentation fields; Asset Class emphasizes fundraising, portfolio records and investor operations. Gap inferred from these pages: an operational walkthrough for refreshing an institutional manager's track record, preserving deal attribution, separating realized and unrealized investments, and producing dated fundraising tables for IR approval. These are proposed buyer questions, not verified search-volume data. URLs: https://www.relli.co/learn/how-to-present-a-real-estate-track-record ; https://www.assetclass.ai/real-estate",
     "score": 57,
     "createdAt": "2026-11-30T12:05:41.034Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-346a333134",
@@ -3865,13 +3865,13 @@
     "path": "/connectors/add-custom-connector-claude-team-enterprise",
     "queries": [
       "claude connector development services",
-      "add custom connector claude",
       "claude custom connector",
+      "add custom connector claude",
       "how to add a custom connector in claude",
       "claude add custom connector"
     ],
-    "evidence": "avg position 11.4 on 337 impressions, 1 clicks (28d)",
-    "score": 49.034,
+    "evidence": "avg position 11.3 on 365 impressions, 1 clicks (28d)",
+    "score": 53.272,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3886,8 +3886,8 @@
       "add custom connector claude not showing",
       "claude add custom connector greyed out"
     ],
-    "evidence": "avg position 10.9 on 187 impressions, 1 clicks (28d)",
-    "score": 26.563,
+    "evidence": "avg position 10.9 on 192 impressions, 1 clicks (28d)",
+    "score": 27.302,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3902,8 +3902,8 @@
       "which providers support mcp oauth for enterprise use",
       "which providers support mcp oauth for enterprise use?"
     ],
-    "evidence": "avg position 12.2 on 131 impressions, 0 clicks (28d)",
-    "score": 19.65,
+    "evidence": "avg position 11.8 on 156 impressions, 0 clicks (28d)",
+    "score": 23.4,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -3918,8 +3918,8 @@
       "mcp tunnels vs managed mcp platform — what's the difference?",
       "how does the jepto mcp compare to connecting each platform’s own mcp server?"
     ],
-    "evidence": "avg position 16.1 on 111 impressions, 0 clicks (28d)",
-    "score": 16.65,
+    "evidence": "avg position 15.6 on 124 impressions, 0 clicks (28d)",
+    "score": 18.6,
     "createdAt": "2026-12-07T12:04:57.107Z",
     "status": "open"
   },
@@ -4286,8 +4286,8 @@
       "claude quickbooks integration",
       "connect claude to quickbooks"
     ],
-    "evidence": "avg position 16.5 on 515 impressions, 0 clicks (28d)",
-    "score": 77.25,
+    "evidence": "avg position 16.4 on 514 impressions, 0 clicks (28d)",
+    "score": 77.1,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4302,8 +4302,8 @@
       "claude quickbooks integration",
       "connect claude to quickbooks"
     ],
-    "evidence": "515 impressions, CTR 0.0% vs ~1.0% expected at position 16.5 (28d)",
-    "score": 25.75,
+    "evidence": "514 impressions, CTR 0.0% vs ~1.0% expected at position 16.4 (28d)",
+    "score": 25.7,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4329,13 +4329,13 @@
     "path": "/connectors/add-custom-connector-claude-team-enterprise",
     "queries": [
       "claude connector development services",
-      "add custom connector claude",
       "claude custom connector",
+      "add custom connector claude",
       "how to add a custom connector in claude",
       "claude add custom connector"
     ],
-    "evidence": "337 impressions, CTR 0.3% vs ~1.0% expected at position 11.4 (28d)",
-    "score": 11.795,
+    "evidence": "365 impressions, CTR 0.3% vs ~1.0% expected at position 11.3 (28d)",
+    "score": 13.323,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4366,8 +4366,8 @@
       "which providers support mcp oauth for enterprise use",
       "which providers support mcp oauth for enterprise use?"
     ],
-    "evidence": "131 impressions, CTR 0.0% vs ~1.0% expected at position 12.2 (28d)",
-    "score": 6.55,
+    "evidence": "156 impressions, CTR 0.0% vs ~1.0% expected at position 11.8 (28d)",
+    "score": 7.8,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4378,8 +4378,8 @@
     "queries": [
       "cre due diligence technology"
     ],
-    "evidence": "~85 weighted impressions/citations (gsc); best live page position 77.9",
-    "score": 10.625,
+    "evidence": "~100 weighted impressions/citations (gsc); best live page position 77.3",
+    "score": 12.5,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4390,8 +4390,8 @@
     "queries": [
       "commercial real estate due diligence platform for lenders"
     ],
-    "evidence": "~68 weighted impressions/citations (gsc); best live page position 65.0",
-    "score": 8.5,
+    "evidence": "~88 weighted impressions/citations (gsc); best live page position 64.9",
+    "score": 11,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4414,8 +4414,8 @@
     "queries": [
       "cre due diligence platform"
     ],
-    "evidence": "~55 weighted impressions/citations (gsc); best live page position 71.0",
-    "score": 6.875,
+    "evidence": "~61 weighted impressions/citations (gsc); best live page position 71.1",
+    "score": 7.625,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4426,8 +4426,8 @@
     "queries": [
       "property intelligence platform for cre investors"
     ],
-    "evidence": "~80 weighted impressions/citations (gsc); best live page position 37.5",
-    "score": 10,
+    "evidence": "~92 weighted impressions/citations (gsc); best live page position 37.5",
+    "score": 11.5,
     "createdAt": "2026-12-14T12:02:25.880Z",
     "status": "open"
   },
@@ -4814,8 +4814,8 @@
       "mcp tunnels vs managed mcp platform — what's the difference?",
       "how does the jepto mcp compare to connecting each platform’s own mcp server?"
     ],
-    "evidence": "111 impressions, CTR 0.0% vs ~1.0% expected at position 16.1 (28d)",
-    "score": 5.55,
+    "evidence": "124 impressions, CTR 0.0% vs ~1.0% expected at position 15.6 (28d)",
+    "score": 6.2,
     "createdAt": "2026-12-16T12:03:37.972Z",
     "status": "open"
   },
@@ -4826,8 +4826,8 @@
     "queries": [
       "enterprise portfolio intelligence"
     ],
-    "evidence": "~22 weighted impressions/citations (gsc); best live page position 72.0",
-    "score": 2.75,
+    "evidence": "~21 weighted impressions/citations (gsc); best live page position 72.5",
+    "score": 2.625,
     "createdAt": "2026-12-16T12:03:37.972Z",
     "status": "open"
   },
@@ -4838,8 +4838,8 @@
     "queries": [
       "remote mcp server"
     ],
-    "evidence": "~21 weighted impressions/citations (gsc); best live page position 17.9",
-    "score": 2.625,
+    "evidence": "~22 weighted impressions/citations (gsc); best live page position 18.0",
+    "score": 2.75,
     "createdAt": "2026-12-16T12:03:37.972Z",
     "status": "open"
   },
@@ -5210,8 +5210,8 @@
     "queries": [
       "ai real estate due diligence"
     ],
-    "evidence": "~21 weighted impressions/citations (gsc); best live page position 47.0",
-    "score": 2.625,
+    "evidence": "~24 weighted impressions/citations (gsc); best live page position 47.0",
+    "score": 3,
     "createdAt": "2026-12-19T12:03:02.220Z",
     "status": "open"
   },
@@ -5222,8 +5222,8 @@
     "queries": [
       "commercial real estate due diligence software"
     ],
-    "evidence": "~20 weighted impressions/citations (gsc); best live page position 48.0",
-    "score": 2.5,
+    "evidence": "~22 weighted impressions/citations (gsc); best live page position 47.9",
+    "score": 2.75,
     "createdAt": "2026-12-19T12:03:02.220Z",
     "status": "open"
   },
@@ -5237,7 +5237,7 @@
     "evidence": "LLM web research (owner-operator): Search surfaced SPX, which targets real estate owners with portfolio insurance data and renewal alerts (https://getspx.com/), and AssetWorks AMP, which maintains statements of values and underwriting data (https://www.assetworks.com/risk/wp-content/uploads/sites/9/2023/06/AMP_Property_Risk_AW323.pdf). Moody's describes AI extraction of statements of values primarily for insurers (https://www.moodys.com/web/en/us/solutions/underwriting/property-underwriting.html). Inferred content gap: an owner-side walkthrough showing how acquisitions, dispositions, completed improvements and dated loss runs become a broker-ready renewal submission, including missing-information requests and risk-manager approval. Existing content establishes the components but does not explain that complete preparation workflow.",
     "score": 57,
     "createdAt": "2026-12-19T12:03:09.924Z",
-    "status": "open"
+    "status": "rejected"
   },
   {
     "id": "research-9dd4055841",
