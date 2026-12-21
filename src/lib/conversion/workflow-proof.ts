@@ -49,8 +49,13 @@ function serviceBuildName(slug: string): string | undefined {
 
 export function getArticleProof(article: ResearchArticle, limit = 3): readonly ProofItem[] {
   if (articleLane(article) === "real-estate") return getWorkflowProof(article.capabilities, limit);
-  const service = getBookableService(article.service);
-  if (!service || service.lane !== article.lane || limit < 1) return [];
+  return limit < 1 ? [] : getServiceProof(article.lane, article.service);
+}
+
+/** Documented build proof for a service-lane page; empty when the service has none. */
+export function getServiceProof(lane: unknown, serviceSlug: unknown): readonly ProofItem[] {
+  const service = getBookableService(serviceSlug);
+  if (!service || service.lane !== lane) return [];
   const build = referenceBuilds.find((item) => item.name === serviceBuildName(service.slug));
   if (!build) return [];
   return [

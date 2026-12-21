@@ -11,6 +11,7 @@ import {
   type Lane,
 } from "../../../src/lib/attribution/services";
 import { referenceBuildStage, referenceBuilds } from "../../../src/lib/connectors/reference-builds";
+import { getServiceProof } from "../../../src/lib/conversion/workflow-proof";
 import type { ContentLogEntry, Opportunity } from "../shared/contracts";
 
 export type { Lane };
@@ -74,6 +75,23 @@ export function liveServicePaths(root: string): string[] {
   return BOOKABLE_SERVICES.filter((service) =>
     existsSync(path.join(root, "src/app", service.slug, "page.tsx")),
   ).map((service) => `/${service.slug}`);
+}
+
+/**
+ * Why a service-lane article cannot cite proof for its service (null = it can). Uses the same
+ * mapping the article page renders, so a service without documented build proof never publishes.
+ */
+export function serviceProofGap(lane: Lane, service: string | null | undefined): string | null {
+  if (lane === "real-estate") return null;
+  if (!service) return `no service page chosen for the ${lane} lane`;
+  return getServiceProof(lane, service).length
+    ? null
+    : `service /${service} has no documented build proof to cite`;
+}
+
+/** Lane services whose article proof resolves; the writer may only choose from these. */
+export function provenServices(lane: Lane): readonly BookableService[] {
+  return laneServices(lane).filter((service) => !serviceProofGap(lane, service.slug));
 }
 
 export function resolveService(lane: Lane, requested: unknown): string | null {
@@ -172,7 +190,7 @@ export function laneProofText(root: string): string {
 /** Lane vocabulary for the writer. */
 export function laneWriterBrief(lane: Lane, root: string): string {
   if (lane === "real-estate") return "";
-  const services = laneServices(lane)
+  const services = provenServices(lane)
     .map((service) => `${service.slug} (${service.label})`)
     .join(", ");
   return `LANE: ${lane}. This article is NOT about real estate. ${LANE_PROFILES[lane].researchFocus.split("\n")[0]}
