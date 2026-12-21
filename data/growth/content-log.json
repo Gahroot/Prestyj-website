@@ -860,5 +860,20 @@
     ],
     "sourcesChecked": 4,
     "costUsd": 0
+  },
+  {
+    "at": "2026-12-21T12:05:08.318Z",
+    "action": "publish",
+    "slug": "ai-agent-shared-authorization-audit-layer",
+    "path": "/blog/ai-agent-shared-authorization-audit-layer",
+    "title": "AI Agent Authorization: Shared Layer or Platform Controls?",
+    "opportunityId": "research-custom-builds-bc226407fb",
+    "reasons": [
+      "New vendor-neutral decision guide separating shared policy and audit responsibilities from platform runtime controls and application enforcement.",
+      "fact-check: 12 claims, 0 fixed/removed",
+      "files: content/blog/ai-agent-shared-authorization-audit-layer.mdx, src/lib/institutional/research.ts"
+    ],
+    "sourcesChecked": 5,
+    "costUsd": 0
   }
 ]

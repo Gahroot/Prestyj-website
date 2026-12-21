@@ -228,6 +228,17 @@ export const researchArticles: readonly ResearchArticle[] = [
     description:
       "A reporting framework for reconciling Crexi activity, CRM notes, tours and buyer feedback into a seller update ready for broker review.",
   },
+  {
+    slug: "ai-agent-shared-authorization-audit-layer",
+    lane: "custom-builds",
+    service: "enterprise-ai-automation",
+    capabilities: [],
+    topics: ["integration", "review-controls", "exceptions"],
+    category: "Custom AI agents",
+    title: "Shared policy, local enforcement",
+    description:
+      "A buyer’s framework for sharing AI agent authorization and audit controls without replacing application-level permissions.",
+  },
 ] as const;
 
 export function articleLane(article: Pick<ResearchArticle, "lane">): ArticleLane {

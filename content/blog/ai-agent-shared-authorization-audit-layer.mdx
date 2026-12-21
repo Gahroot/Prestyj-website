@@ -1,0 +1,231 @@
+---
+title: "AI Agent Authorization: Shared Layer or Platform Controls?"
+description: "Decide which AI agent authorization and audit controls to share, which to keep in each application, and how to test enforcement before approving a build."
+date: "2026-12-21"
+author: "Nolan Grout"
+keywords:
+  - "AI agent authorization"
+  - "AI agent audit logs"
+  - "shared authorization layer"
+  - "AI agent governance architecture"
+  - "enterprise AI automation"
+---
+
+Build a shared authorization and audit foundation when your agents cross platforms, but retain enforcement inside each business application. Prefer existing identity, policy, and logging services; commission custom components only for requirements your selected services cannot satisfy.
+
+## How should we choose between shared and platform-native controls?
+
+Start with a control ownership map, not a gateway purchase. Ask the proposed builder to identify every execution path, its permission checks, and the evidence available afterward.
+
+NIST’s zero-trust architecture distinguishes the component that decides access from the component that enforces that decision. It also allows policy-engine responsibilities to be distributed across systems.
+
+Use that distinction to evaluate the build. Share policy ownership and evidence requirements without requiring every permission decision to run through a single remote service.
+
+**Prefer platform-native controls when you can demonstrate that:**
+
+- The intended workflow stays within the reviewed execution boundary.
+- Every protected action receives the required authorization check.
+- Approval records identify the action actually approved.
+- Your security team can retrieve and retain the required evidence.
+- Named owners can revoke access and investigate exceptions.
+
+**Add a shared foundation when your requirements include:**
+
+- Applying the same business restriction across different agent runtimes.
+- Following a request through agents, connectors, and business applications.
+- Suspending an agent’s access across those execution paths.
+- Reviewing policy changes through a shared approval process.
+- Investigating activity without depending on a particular agent interface.
+
+Do not make “shared” synonymous with “custom-built.” Ask bidders to separate reusable infrastructure, integration work, and genuinely custom policy logic.
+
+## What controls should be shared, and what should stay local?
+
+Use the following as a recommended allocation of responsibilities. Assign an accountable owner to each row before approving implementation.
+
+| Control | Recommended shared responsibility | Recommended local responsibility |
+|---|---|---|
+| Identity | Define agent identities, ownership, and delegation requirements | Verify the caller at each protected boundary |
+| Authorization | Maintain reviewed policy definitions and decision contracts | Enforce permissions for the actual operation and resource |
+| Human approval | Define approval requirements and evidence fields | Pause execution and verify approval before committing |
+| Audit | Define event vocabulary, access, retention, and correlation | Emit execution outcomes and application receipt references |
+| Revocation | Coordinate suspension and policy changes | Reject revoked access and stop affected work |
+| Exceptions | Define routing, accountability, and resolution records | Preserve failed or uncertain workflow state |
+
+OWASP recommends keeping enforcement near the protected resource, including checks on the action, object, and tenant. Its guidance also separates centrally managed policies from the location where those policies execute.
+
+For the business application, require a non-negotiable rule: **a shared approval must not override a local denial.**
+
+Keep record access, field restrictions, tenant isolation, and business-state validation inside the application or a narrowly scoped adapter serving it. Retain runtime tool restrictions and execution controls as additional boundaries.
+
+For a deeper connector-level review, use the [MCP server security checklist](/connectors/mcp-server-security-checklist). Do not treat that connector review as a substitute for reviewing the business application’s permissions.
+
+## How should authorization follow an agent’s business action?
+
+Require an action-level authorization contract. Review it independently of the model prompt.
+
+For each protected request, ask the builder to establish:
+
+- **Requesting principal:** the verified person or scheduled process initiating the work.
+- **Executing agent:** its identity, owner, and deployed version.
+- **Delegation context:** who authorized the agent to act and within what scope.
+- **Target:** the business application, tenant, record, and operation.
+- **Decision inputs:** authoritative attributes and the policy version evaluated.
+- **Outcome:** allow, deny, require approval, or route for review.
+
+Do not accept a model-generated username, tenant identifier, or approval statement as verified authority. Ask the implementation team to document where each trusted attribute originates.
+
+The Okta-hosted Blueprint Alliance architecture calls for traceable delegation, while explicitly describing complete multi-hop delegation as an aspirational target.
+
+Translate that limitation into a procurement question: **which delegation links can this proposed build verify today?** Where a link cannot be verified, require a narrower scope, additional review, or a blocked action.
+
+For unattended work, define an explicit workload identity and accountable business owner. Do not assign an arbitrary employee identity merely to populate an audit field.
+
+Require a new authorization decision whenever the effective target, operation, or relevant business context changes.
+
+## How should approvals connect to execution?
+
+Ask reviewers to approve a proposed change, not a vague instruction to “continue.”
+
+OWASP’s transaction-authorization guidance recommends showing significant transaction details and checking authorization at the final execution gate. It also describes invalidating authorization or restarting the process when transaction details change.
+
+Apply those principles to consequential agent actions. Require the approval package to identify:
+
+- The target application and record.
+- The proposed change and relevant current state.
+- The evidence supporting the request.
+- The reviewer’s authority to approve it.
+- The approval’s scope and expiration conditions.
+- The execution result or unresolved exception.
+
+Keep policy ownership separate from approval authority. Let security define access boundaries; ask the business owner to define who may authorize the business consequence.
+
+Before accepting the build, verify that editing an approved action requires renewed review. Also require duplicate-submission handling and a defined response when execution succeeds but the agent does not receive confirmation.
+
+Use [safe write-action design](/connectors/safe-write-actions-ai-connectors) as a companion scoping topic. Keep the approval requirement attached to the write path rather than only to the agent’s conversation.
+
+## What should a shared audit layer actually record?
+
+Specify an investigation record, not just a conversation archive.
+
+Open Policy Agent’s documentation describes decision logs containing policy-query inputs and policy metadata, with a decision identifier available when logging is enabled.
+
+Use that as a starting point, then require the execution boundary to supply its own outcome. Ask your reviewer to distinguish what was requested, permitted, attempted, and completed.
+
+Recommended audit fields include:
+
+- Workflow, run, parent-run, and action identifiers.
+- Requesting principal and executing agent.
+- Target application, tenant, resource, and operation.
+- Authorization decision, reason, and policy version.
+- Approval reference, reviewer, and approved action revision.
+- Application outcome and receipt reference.
+- Retry relationship and exception status.
+- Event time and collection time.
+
+Require denied actions and unresolved outcomes to remain visible. Do not let the reporting view silently translate an uncertain write into a successful completion.
+
+OPA also documents removing or modifying sensitive fields before decision logs are uploaded.
+
+Define a field allowlist and redaction policy before connecting log streams. Exclude credentials and unnecessary sensitive content. Where permitted, link to access-controlled evidence instead of copying complete business records into the audit store.
+
+Give security and application owners an acceptance question: can they reconstruct a selected action without relying on the agent’s narrative?
+
+## How should the architecture behave during outages and revocation?
+
+Make failure behavior part of the scope, not an implementation detail.
+
+OWASP recommends denying protected operations when policy evaluation fails or times out. Its architecture guidance also warns against assuming that deploying a gateway automatically covers every traffic path.
+
+Require an explicit operating policy for each dependency:
+
+- **Authorization unavailable:** reject protected operations unless a reviewed local evaluation remains valid under documented freshness rules.
+- **Approval unavailable:** preserve the proposal and route it to an exception queue.
+- **Audit destination unavailable:** define durable local capture, capacity limits, and the point at which protected writes must stop.
+- **Application response uncertain:** investigate the application’s state before attempting another write.
+- **Access revoked:** reject new work and recheck queued or paused actions before execution.
+
+Separate policy distribution from runtime evaluation in the design review. Ask how policy versions reach enforcement points and how stale permission data becomes unacceptable.
+
+For containment, require named owners for agent suspension, connector credentials, and application access. Test the complete procedure during acceptance; do not accept a switch in an interface as proof that downstream access has stopped.
+
+## What would this look like? Illustrative example (synthetic)
+
+**Illustrative example (synthetic):** A sales agent proposes a customer concession in a CRM, while an operations agent prepares the related service adjustment elsewhere. The workflow and outcomes below are synthetic, not Prestyj customer results.
+
+Under the proposed design:
+
+- The shared foundation associates both requests with the same authorized workflow.
+- The sales runtime prepares a concession proposal but does not commit it.
+- A reviewer approves the specific customer, concession, and conditions.
+- The CRM write path rechecks record access and the approved revision.
+- The operations application separately evaluates whether the service adjustment is permitted.
+- The audit view links the decisions, approval, and application outcomes.
+
+In the synthetic denial case, the operations application rejects the adjustment because the record is outside the caller’s permitted scope. The workflow records a partial completion and opens an exception rather than broadening access.
+
+Use this scenario as a synthetic acceptance fixture. Require the builder to demonstrate both permitted execution and local denial, with evidence linking the decision to the application result.
+
+## How should we scope and accept the build?
+
+Commission a bounded workflow before a general governance platform.
+
+For an [enterprise AI automation](/enterprise-ai-automation) scope, request these deliverables:
+
+- **Boundary map:** agent runtimes, connectors, applications, credentials, and protected entry points.
+- **Control ownership matrix:** the owner of each policy, enforcement check, approval, log stream, and exception queue.
+- **Authorization contract:** trusted inputs, decision outputs, policy versions, and failure behavior.
+- **Audit contract:** event fields, collection method, evidence access, retention, and deletion responsibilities.
+- **Acceptance pack:** executable tests and the evidence required to approve deployment.
+- **Operating runbook:** suspension, recovery, policy rollback, and incident handoff.
+
+Ask the acceptance reviewer to verify that:
+
+- A local denial remains effective after shared approval.
+- A changed action cannot reuse approval for its earlier revision.
+- Revocation affects queued and paused work.
+- Alternate entry points remain protected.
+- An uncertain write is reconciled before resubmission.
+- Missing audit evidence produces the agreed operating response.
+
+Evaluate proposals against these deliverables. Reject a scope that promises central governance without identifying the enforcement points or the team responsible for operating them.
+
+## Frequently asked questions
+
+### Should we build our own authorization engine?
+
+Prefer an established policy mechanism unless a documented requirement prevents its use. Ask the bidder to justify custom decision logic separately from adapters, workflow rules, and audit integration.
+
+Keep policy definitions, test cases, and operating responsibilities accessible to your team regardless of the implementation choice.
+
+### Can a gateway replace application permissions?
+
+Do not approve that design. Require application-level permission checks and business validation after the gateway decision. Treat the gateway as an additional boundary, with documented coverage and no authority to override application denials.
+
+### Do we need a single central log database?
+
+Choose storage according to your access, retention, and investigation requirements. Require consistent identifiers and a reconstructable action history, whether the evidence is collected centrally or queried across approved stores.
+
+Do not require unnecessary duplication of sensitive records merely to create a unified screen.
+
+### What if our selected platform meets all our requirements?
+
+Use its controls after verifying them against your acceptance pack. Keep the control map, policy ownership, evidence requirements, and operating runbook independent of the interface. Add shared infrastructure only when a documented requirement justifies it.
+
+## Review and limitations
+
+Before approving a build, assign security reviewers to identity, delegation, revocation, and enforcement coverage. Assign application owners to record permissions and business-state rules. Ask workflow owners to approve review gates, partial-completion handling, and exception ownership.
+
+Have privacy or legal reviewers determine applicable evidence-access and retention obligations.
+
+This article provides an architecture and procurement framework, not a product certification, legal assessment, or implementation security review. It does not establish that any particular platform meets your requirements. Verify selected capabilities in documentation and acceptance tests for the proposed deployment.
+
+## Sources
+
+- https://pages.nist.gov/zero-trust-architecture/VolumeB/architecture.html — Supports the distinction between policy decisions and enforcement, and the option to distribute policy-engine responsibilities.
+- https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Patterns_Cheat_Sheet.html — Supports resource-local enforcement, separately managed policies, gateway coverage requirements, and denial when valid authorization decisions are unavailable.
+- https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet — Supports reviewing significant transaction details, final execution authorization checks, and renewed authorization when transaction details change.
+- https://www.openpolicyagent.org/docs/management-decision-logs — Supports policy-query logging, decision identifiers, policy metadata, and sensitive-field masking before log upload.
+- https://www.okta.com/solutions/secure-ai/agentic-enterprise-blueprint/ — Supports traceable delegation as an architectural objective and the stated limitation that complete multi-hop delegation remains aspirational.
+
+To scope the decision with Prestyj, [book a scoping call](/book-demo?service=enterprise-ai-automation). Bring a workflow boundary map and your required approval and audit evidence; use the discussion to define what should be shared and what must remain enforced locally.
