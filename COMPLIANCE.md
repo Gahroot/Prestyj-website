@@ -1,5 +1,14 @@
 # Compliance Register
 
+## 2026-12-23 contact form and text permission: scoped update
+
+Engineering guidance, not legal advice. Based on `79b5adf`; not a full review.
+
+- **RUNTIME:** `/contact` has an optional, unticked, texts-only box. A number without the tick sends no permission. Checked in Chromium at 390px and 1280px against a stand-in CRM.
+- **RUNTIME (CRM tests):** The CRM stores the exact wording, page and time, never overrides STOP, and never calls or texts from this form.
+- **CODE:** `/privacy` and `/terms` gained a "Text messages" section. The CRM's ad-audience feature starts from Apollo lists and uses contacts only to exclude people; recheck the "not shared for their own marketing" sentence if that changes.
+- **Open:** No carrier texting registration exists yet. Legal entity, retention schedule and legal wording still need qualified review.
+
 ## 2026-09-27 search-content work — scoped update
 
 Engineering/editorial guidance, not legal advice. Working tree based on `7e9f2b1`; not a full-site legal, security, accessibility, or performance reassessment. Earlier findings not explicitly checked here remain historical, not newly cleared.

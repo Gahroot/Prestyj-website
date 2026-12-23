@@ -6,7 +6,11 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { PhoneInput } from "@/components/ui/phone-input";
-import { contactSchema, type ContactInput } from "@/lib/validations/contact-schemas";
+import {
+  contactSchema,
+  TEXT_CONSENT_WORDING,
+  type ContactInput,
+} from "@/lib/validations/contact-schemas";
 
 type Status =
   | { kind: "idle" }
@@ -17,6 +21,7 @@ const initialForm: ContactInput = {
   name: "",
   email: "",
   phone: "",
+  textConsent: false,
   message: "",
   website: "",
 };
@@ -170,6 +175,41 @@ export function ContactForm(): React.ReactElement {
             {errors.phone}
           </p>
         )}
+        {/* Optional, never pre-ticked, and about texts only: carriers require all three. */}
+        <div className="mt-3 flex items-start gap-3">
+          <input
+            id="contact-textConsent"
+            type="checkbox"
+            checked={formData.textConsent ?? false}
+            onChange={(e) => {
+              updateField("textConsent", e.target.checked);
+              // Unticking also settles "add your phone number".
+              if (!e.target.checked) updateField("phone", formData.phone);
+            }}
+            className="mt-0.5 size-5 shrink-0 accent-current"
+          />
+          <div className="text-muted-foreground text-xs leading-5">
+            <label htmlFor="contact-textConsent" className="cursor-pointer">
+              <span className="text-foreground font-medium">Text me too (optional).</span>{" "}
+              {TEXT_CONSENT_WORDING}
+            </label>{" "}
+            See our{" "}
+            <a
+              href="/privacy#text-messages"
+              className="hover:text-foreground underline underline-offset-2"
+            >
+              privacy policy
+            </a>{" "}
+            and{" "}
+            <a
+              href="/terms#text-messages"
+              className="hover:text-foreground underline underline-offset-2"
+            >
+              terms
+            </a>
+            .
+          </div>
+        </div>
       </div>
 
       <div>

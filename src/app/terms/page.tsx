@@ -32,6 +32,13 @@ const sections = [
     ],
   },
   {
+    title: "Text messages",
+    paragraphs: [
+      "If you tick the text message box on a form, PRESTYJ may send you recurring texts about your request, appointments, and our services. Consent is not a condition of purchase. Message frequency varies. Message and data rates may apply.",
+      "Reply STOP to opt out. We may send one text confirming it. Reply HELP for help, or email hello@prestyj.com. Carriers are not liable for delayed or undelivered messages.",
+    ],
+  },
+  {
     title: "Acceptable use",
     paragraphs: [
       "Do not attempt unauthorized access, interfere with site operation, probe another user's data, submit malware, evade limits, scrape the site in violation of applicable rules, impersonate another person, or use a demonstration for harassment, fraud, unlawful surveillance, spam, or deceptive content.",
@@ -81,12 +88,16 @@ export default function TermsPage() {
             <h1 className="font-heading mt-4 text-4xl font-bold tracking-tight sm:text-5xl">
               Website terms
             </h1>
-            <p className="text-muted-foreground mt-4">Last updated August 27, 2026</p>
+            <p className="text-muted-foreground mt-4">Last updated December 23, 2026</p>
           </header>
 
           <div className="divide-y">
             {sections.map((section) => (
-              <section key={section.title} className="py-9">
+              <section
+                key={section.title}
+                id={section.title.toLowerCase().replaceAll(" ", "-")}
+                className="scroll-mt-24 py-9"
+              >
                 <h2 className="font-heading text-2xl font-bold">{section.title}</h2>
                 <div className="text-muted-foreground mt-5 space-y-4 leading-7">
                   {section.paragraphs.map((paragraph) => (

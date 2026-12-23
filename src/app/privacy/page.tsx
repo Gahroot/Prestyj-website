@@ -39,6 +39,14 @@ const sections = [
     ],
   },
   {
+    title: "Text messages",
+    content: [
+      "We send marketing texts only if you tick the text message box on a form. The box is optional and is not pre-ticked. We keep the number, the date, and the wording you agreed to.",
+      "We do not sell or share phone numbers or text message consent with third parties or affiliates for their own marketing. Messaging providers and carriers process them only to deliver the texts.",
+      "Reply STOP to any text to opt out, or HELP for help. You can also email privacy@prestyj.com.",
+    ],
+  },
+  {
     title: "Retention",
     content: [
       "We retain inquiry and scheduling information only as long as reasonably necessary to respond, manage the relationship, maintain security records, resolve disputes, and meet legal obligations.",
@@ -52,7 +60,7 @@ const sections = [
       "Use Privacy choices in the footer to allow or reject marketing measurement. A recognized Global Privacy Control signal is treated as a rejection on this site.",
       "You may ask to access, correct, delete, or receive a copy of personal information associated with you. Rights and exceptions depend on where you live.",
       "To make a request, email privacy@prestyj.com. We may need to verify your identity and authority before completing it.",
-      "You may unsubscribe from a marketing email using the link in that message. A form submission does not by itself opt you into marketing texts or automated calls.",
+      "You may unsubscribe from a marketing email using the link in that message. Submitting a form does not by itself opt you into marketing texts or automated calls. Texts require the separate text message box.",
     ],
   },
   {
@@ -81,7 +89,7 @@ export default function PrivacyPage() {
             <h1 className="font-heading mt-4 text-4xl font-bold tracking-tight sm:text-5xl">
               Privacy policy
             </h1>
-            <p className="text-muted-foreground mt-4">Last updated August 27, 2026</p>
+            <p className="text-muted-foreground mt-4">Last updated December 23, 2026</p>
             <p className="text-muted-foreground mt-6 leading-7">
               This policy explains how Prestyj handles personal information on prestyj.com and its
               public demonstrations. A paid engagement may include additional privacy and
@@ -91,7 +99,11 @@ export default function PrivacyPage() {
 
           <div className="divide-y">
             {sections.map((section) => (
-              <section key={section.title} className="py-9">
+              <section
+                key={section.title}
+                id={section.title.toLowerCase().replaceAll(" ", "-")}
+                className="scroll-mt-24 py-9"
+              >
                 <h2 className="font-heading text-2xl font-bold">{section.title}</h2>
                 <ul className="text-muted-foreground mt-5 list-disc space-y-3 pl-5 leading-7">
                   {section.content.map((item) => (

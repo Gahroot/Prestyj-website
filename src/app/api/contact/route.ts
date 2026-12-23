@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { contactSchema } from "@/lib/validations/contact-schemas";
+import { contactSchema, TEXT_CONSENT_WORDING } from "@/lib/validations/contact-schemas";
 
 const API_BASE_URL = "https://backend-api-production-b536.up.railway.app";
 
@@ -8,7 +8,8 @@ export const runtime = "nodejs";
 /**
  * Generic contact form submission.
  *
- * Posts to the CRM without triggering an automated call or text.
+ * Posts to the CRM, which stores it and alerts the team. It never triggers a
+ * call or text. Permission to text is passed on only when the box was ticked.
  */
 export async function POST(request: NextRequest): Promise<NextResponse> {
   let body: unknown;
@@ -33,27 +34,19 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     return NextResponse.json({ success: true, message: "Thanks, we'll be in touch." });
   }
 
-  const firstName = data.name.split(" ")[0] ?? data.name;
-  const notes = [
-    "Contact form submission",
-    data.phone ? `Phone: ${data.phone}` : null,
-    `Message:\n${data.message}`,
-  ]
-    .filter(Boolean)
-    .join("\n");
-
   try {
-    const crmResponse = await fetch(`${API_BASE_URL}/api/v1/p/demo/leads`, {
+    const crmResponse = await fetch(`${API_BASE_URL}/api/v1/p/demo/contact`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        first_name: firstName,
+        name: data.name,
         email: data.email,
-        notes,
-        source: "institutional-contact-page",
-        trigger_call: false,
-        trigger_text: false,
+        phone_number: data.phone || null,
+        message: data.message,
+        page: "prestyj.com/contact",
+        text_consent_wording: data.textConsent ? TEXT_CONSENT_WORDING : null,
       }),
+      signal: AbortSignal.timeout(15_000),
     });
 
     if (!crmResponse.ok) {
