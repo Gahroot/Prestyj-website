@@ -5,8 +5,13 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { ContentLogEntry, Opportunity } from "../shared/contracts";
 import { loadContentConfig } from "./config";
 import { createFakeLlm, fakeArticleBody, fakeFetcher, passingRepoGates } from "./fake";
-import { AVOID_TERMS, findTerms, laneTerms, runContentGates } from "./gates";
-import { laneOfOpportunity, orderByLaneRotation, proofBoundaryViolations } from "./lanes";
+import { AVOID_TERMS, REGISTRY_TEST_PATHS, findTerms, laneTerms, runContentGates } from "./gates";
+import {
+  laneOfOpportunity,
+  orderByLaneRotation,
+  proofBoundaryViolations,
+  serviceProofGap,
+} from "./lanes";
 import { runContentCycle } from "./index";
 import { findOverlap } from "./dedupe";
 import { LlmAuthError, extractJson } from "./llm";
@@ -520,5 +525,164 @@ describe("registryDescription handling", () => {
     const result = await runContentCycle({ root, dryRun: true, now: NOW }, deps(llm));
     expect(result.publishedPaths).toEqual([]);
     expect(result.log.some((e) => e.action === "reject")).toBe(true);
+  });
+});
+
+describe("service proof and quarantine safeguards", () => {
+  const serviceOpp = (id: string, service: string, query: string, score: number): Opportunity => ({
+    id,
+    kind: "new-topic",
+    path: null,
+    queries: [query],
+    evidence: `research; service=${service}`,
+    score,
+    createdAt: NOW.toISOString(),
+    status: "open",
+  });
+  const UNSUPPORTED = [
+    serviceOpp(
+      "research-connectors-claude",
+      "custom-claude-connectors",
+      "What does a custom Claude connector need for our ticketing system?",
+      99,
+    ),
+    serviceOpp(
+      "research-connectors-plugin",
+      "custom-chatgpt-plugins",
+      "How should we scope a custom ChatGPT plugin for our order desk?",
+      98,
+    ),
+  ];
+  // Only service-lane candidates compete in these tests; no real estate prompt seed.
+  beforeEach(() => write("data/seo/institutional-buyer-prompts.json", '{"prompts":[]}'));
+  // Research finds nothing new, so only the seeded candidates compete.
+  const noResearch = (llm: ReturnType<typeof createFakeLlm>) => {
+    const complete = llm.complete.bind(llm);
+    llm.complete = async (request) =>
+      request.purpose === "research"
+        ? { text: "[]", inputTokens: 0, outputTokens: 0, webSearches: 0 }
+        : complete(request);
+    return llm;
+  };
+  const mcpLlm = (service = "custom-mcp-servers") =>
+    noResearch(
+      createFakeLlm({
+        slug: "evaluate-custom-mcp-server-vendor",
+        title: "How to Evaluate a Custom MCP Server Vendor",
+        metaOverride: { service },
+      }),
+    );
+
+  it("has no documented proof for custom-claude-connectors or custom-chatgpt-plugins", () => {
+    expect(serviceProofGap("connectors", "custom-claude-connectors")).toContain("no documented");
+    expect(serviceProofGap("connectors", "custom-chatgpt-plugins")).toContain("no documented");
+    expect(serviceProofGap("connectors", "custom-mcp-servers")).toBeNull();
+    expect(serviceProofGap("custom-builds", "enterprise-ai-automation")).toBeNull();
+    expect(serviceProofGap("real-estate", null)).toBeNull();
+  });
+
+  it("runs the conversion proof tests before accepting an article", () => {
+    expect(REGISTRY_TEST_PATHS).toContain("src/lib/conversion");
+  });
+
+  it("skips both unsupported services before writing and takes the next eligible candidate", async () => {
+    write(
+      "data/growth/opportunities.json",
+      JSON.stringify([
+        ...UNSUPPORTED,
+        serviceOpp(
+          "research-connectors-mcp",
+          "custom-mcp-servers",
+          "How should we evaluate a custom MCP server vendor for our ERP?",
+          50,
+        ),
+      ]),
+    );
+    const llm = mcpLlm();
+    const result = await runContentCycle({ root, dryRun: false, now: NOW }, deps(llm));
+    expect(result.publishedPaths).toEqual(["/blog/evaluate-custom-mcp-server-vendor"]);
+    expect(llm.calls.filter((c) => c.purpose === "write")).toHaveLength(1);
+    const status = (id: string) => opportunities().find((o) => o.id === id)?.status;
+    expect(status("research-connectors-claude")).toBe("rejected");
+    expect(status("research-connectors-plugin")).toBe("rejected");
+    expect(status("research-connectors-mcp")).toBe("done");
+    const skips = result.log.filter((e) => e.action === "skip").map((e) => e.reasons.join());
+    expect(skips.join("\n")).toContain("/custom-claude-connectors has no documented build proof");
+    expect(skips.join("\n")).toContain("/custom-chatgpt-plugins has no documented build proof");
+    // The writer is only offered services it can cite proof for.
+    const brief = llm.calls.find((c) => c.purpose === "write")?.system ?? "";
+    expect(brief).toContain("custom-mcp-servers");
+    expect(brief).not.toContain("custom-claude-connectors");
+    expect(brief).not.toContain("custom-chatgpt-plugins");
+  });
+
+  it("fails closed when every candidate lacks proof: nothing written, warning raised", async () => {
+    write("data/growth/opportunities.json", JSON.stringify(UNSUPPORTED));
+    const llm = mcpLlm();
+    const result = await runContentCycle({ root, dryRun: false, now: NOW }, deps(llm));
+    expect(result.publishedPaths).toEqual([]);
+    expect(llm.calls.filter((c) => c.purpose === "write")).toHaveLength(0);
+    expect(result.log.at(-1)?.reasons[0]).toContain("no eligible new-topic candidate");
+    expect(raise).toHaveBeenCalledWith(
+      expect.objectContaining({ severity: "warning", component: "content.pick" }),
+      expect.anything(),
+    );
+  });
+
+  it("rejects a draft whose writer picked a service without proof", async () => {
+    write(
+      "data/growth/opportunities.json",
+      JSON.stringify([
+        serviceOpp(
+          "research-connectors-mcp",
+          "custom-mcp-servers",
+          "How should we evaluate a custom MCP server vendor for our ERP?",
+          50,
+        ),
+      ]),
+    );
+    const llm = mcpLlm("custom-chatgpt-plugins");
+    const result = await runContentCycle({ root, dryRun: false, now: NOW }, deps(llm));
+    expect(result.publishedPaths).toEqual([]);
+    expect(result.log.find((e) => e.action === "reject")?.reasons.join()).toContain(
+      "/custom-chatgpt-plugins has no documented build proof",
+    );
+    expect(existsSync(path.join(root, "content/blog/evaluate-custom-mcp-server-vendor.mdx"))).toBe(
+      false,
+    );
+  });
+
+  it("quarantines a candidate that fails the conversion proof tests, with evidence, never published", async () => {
+    const researchBefore = read("src/lib/institutional/research.ts");
+    const result = await runContentCycle(
+      { root, dryRun: false, now: NOW },
+      {
+        ...deps(),
+        repoGates: {
+          ...passingRepoGates,
+          registryTests: async () => ({
+            name: "registry-tests",
+            passed: false,
+            details: ["FAIL src/lib/conversion/workflow-proof.test.ts"],
+          }),
+        },
+      },
+    );
+    expect(result.publishedPaths).toEqual([]);
+    expect(existsSync(path.join(root, "content/blog/covenant-watchlist-agent-review.mdx"))).toBe(
+      false,
+    );
+    expect(read("src/lib/institutional/research.ts")).toBe(researchBefore);
+    const dir = "data/growth/quarantine/2026-10-25-covenant-watchlist-agent-review";
+    const record = JSON.parse(read(`${dir}/record.json`)) as Record<string, unknown>;
+    expect(record).toMatchObject({ published: false, stage: "content-repo-gates" });
+    expect(read(`${dir}/content__blog__covenant-watchlist-agent-review.mdx.txt`)).toContain(
+      'title: "Covenant Watchlists',
+    );
+    expect(result.changedFiles).toContain(`${dir}/record.json`);
+    expect(result.changedFiles.every((f) => f.startsWith("data/growth/"))).toBe(true);
+    const entry = result.log.find((e) => e.action === "reject");
+    expect(entry?.reasons.join()).toContain("workflow-proof.test.ts");
+    expect(entry?.reasons.join()).toContain(`quarantined: ${dir}`);
   });
 });

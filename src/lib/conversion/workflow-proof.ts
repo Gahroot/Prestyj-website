@@ -2,6 +2,7 @@ import { capabilities, type CapabilitySlug } from "@/lib/institutional/capabilit
 import { proofRecords, type ProofStage } from "@/lib/institutional/proof";
 import { getBookableService } from "@/lib/attribution/services";
 import { referenceBuildStage, referenceBuilds } from "@/lib/connectors/reference-builds";
+import { customBuilds } from "@/lib/custom-builds/services";
 import { articleLane, type ResearchArticle } from "@/lib/institutional/research";
 import { workSamples } from "@/lib/institutional/work-samples";
 
@@ -41,13 +42,21 @@ const CONNECTOR_BUILD_BY_SERVICE: Record<string, string> = {
   connectors: "Connect-once business memory over MCP",
 };
 
+// Custom-build CTAs use the lead build their own service page already cites as proof.
+function serviceBuildName(slug: string): string | undefined {
+  return CONNECTOR_BUILD_BY_SERVICE[slug] ?? customBuilds.find((b) => b.slug === slug)?.proof[0];
+}
+
 export function getArticleProof(article: ResearchArticle, limit = 3): readonly ProofItem[] {
   if (articleLane(article) === "real-estate") return getWorkflowProof(article.capabilities, limit);
-  const service = getBookableService(article.service);
-  if (!service || service.lane !== article.lane || limit < 1) return [];
-  const build = referenceBuilds.find(
-    (item) => item.name === CONNECTOR_BUILD_BY_SERVICE[service.slug],
-  );
+  return limit < 1 ? [] : getServiceProof(article.lane, article.service);
+}
+
+/** Documented build proof for a service-lane page; empty when the service has none. */
+export function getServiceProof(lane: unknown, serviceSlug: unknown): readonly ProofItem[] {
+  const service = getBookableService(serviceSlug);
+  if (!service || service.lane !== lane) return [];
+  const build = referenceBuilds.find((item) => item.name === serviceBuildName(service.slug));
   if (!build) return [];
   return [
     {

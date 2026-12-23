@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { raiseException } from "../shared/alert";
 import {
@@ -25,7 +25,14 @@ import {
 } from "./llm";
 import { createCodexLlm, defaultSessionFile, fileSessionStore, withFallback } from "./codex";
 import { findOverlap, readArticleFingerprints } from "./dedupe";
-import { FileTransaction, registerArticle, syncLedgerRevision, writeArticle } from "./register";
+import { quarantineCandidate } from "../shared/quarantine";
+import {
+  FileTransaction,
+  registerArticle,
+  registryEntrySource,
+  syncLedgerRevision,
+  writeArticle,
+} from "./register";
 import { dueLanes, mergeOpportunities, researchTopics, seedFromPrompts } from "./research-queue";
 import {
   BOOKABLE_SERVICES,
@@ -34,6 +41,7 @@ import {
   recentPublishLanes,
   resolveService,
   serviceHint,
+  serviceProofGap,
   wireServiceLinks,
   LANE_PROFILES,
   type Lane,
@@ -186,12 +194,24 @@ export async function runContentCycle(
         text: item.topic,
       })),
     ];
+    let ineligible = 0;
+    const reject = (item: Opportunity, reason: string): void => {
+      progress(`skip ${item.id}: ${reason}`);
+      skip(item.queries[0] ?? item.id, [reason], item.id);
+      statuses.set(item.id, "rejected");
+      ineligible++;
+    };
+    // A service without documented proof is dropped before any spend and before lane rotation,
+    // so the next eligible candidate takes its place.
+    const eligible = open.filter((candidate) => {
+      if (candidate.kind !== "new-topic") return false;
+      const lane = laneOfOpportunity(candidate);
+      const gap = serviceProofGap(lane, resolveService(lane, serviceHint(candidate)));
+      if (gap) reject(candidate, `${gap}; skipped before writing`);
+      return !gap;
+    });
     // Lane rotation: real estate keeps at least half the weekly slots.
-    const newTopics = orderByLaneRotation(
-      open.filter((candidate) => candidate.kind === "new-topic"),
-      recentLanes,
-      config.caps.maxNewPerWeek,
-    );
+    const newTopics = orderByLaneRotation(eligible, recentLanes, config.caps.maxNewPerWeek);
     for (const item of newTopics) {
       if (picks.length >= newRoom) break;
       const overlap = findOverlap(item.queries[0] ?? "", fingerprints);
@@ -199,10 +219,25 @@ export async function runContentCycle(
         picks.push(item);
         continue;
       }
-      const reason = `duplicates /blog/${overlap.slug} (${overlap.reason}); candidate for a refresh of that article instead`;
-      progress(`skip ${item.id}: ${reason}`);
-      skip(item.queries[0] ?? item.id, [reason], item.id);
-      statuses.set(item.id, "rejected");
+      reject(
+        item,
+        `duplicates /blog/${overlap.slug} (${overlap.reason}); candidate for a refresh of that article instead`,
+      );
+    }
+    if (picks.length === 0) {
+      // Fail closed: nothing is written when no candidate is eligible.
+      skip("new article", [
+        `no eligible new-topic candidate (${ineligible} skipped as ineligible); nothing written`,
+      ]);
+      if (ineligible > 0)
+        await raise(
+          {
+            severity: "warning",
+            component: "content.pick",
+            message: `All ${ineligible} new-topic candidates were ineligible (duplicate or no documented proof); no article written.`,
+          },
+          root,
+        );
     }
   } else
     skip("new article", [
@@ -359,7 +394,12 @@ async function processItem(
     );
   }
   const publicPath = `/blog/${meta.slug}`;
-  const reject = (reasons: string[], gates: GateResult[], sourcesChecked = 0): ItemOutcome => ({
+  const reject = (
+    reasons: string[],
+    gates: GateResult[],
+    sourcesChecked = 0,
+    files: string[] = [],
+  ): ItemOutcome => ({
     entry: {
       at: ctx.now.toISOString(),
       action: "reject",
@@ -371,7 +411,7 @@ async function processItem(
       sourcesChecked,
       costUsd: 0,
     },
-    files: [],
+    files,
     status: "rejected",
     gates,
   });
@@ -381,6 +421,8 @@ async function processItem(
     metaErrors.push("real estate article needs at least one capability");
   if (service && !allowed.has(`/${service}`))
     metaErrors.push(`service page /${service} is not a live route yet`);
+  const proofGap = serviceProofGap(lane, service);
+  if (proofGap) metaErrors.push(proofGap);
   for (const capability of meta.capabilities)
     if (!CAPABILITY_SLUGS.includes(capability))
       metaErrors.push(`invalid capability: ${capability}`);
@@ -500,8 +542,30 @@ async function processItem(
     ];
     gates.push(...repoResults);
     if (repoResults.some((gate) => !gate.passed)) {
+      const reasons = failures(repoResults);
+      const evidence = ctx.dryRun
+        ? null
+        : quarantineCandidate(root, {
+            at: ctx.now.toISOString(),
+            stage: "content-repo-gates",
+            slug: meta.slug,
+            opportunityId: opportunity.id,
+            reasons,
+            artifacts: [
+              {
+                name: `content/blog/${meta.slug}.mdx`,
+                content: readFileSync(articleFile(root, meta.slug), "utf8"),
+              },
+              ...(isNew ? [{ name: "research-entry", content: registryEntrySource(meta) }] : []),
+            ],
+          });
       tx.rollback();
-      return reject(failures(repoResults), gates, fc.sourcesChecked);
+      return reject(
+        evidence ? [...reasons, `quarantined: ${evidence.dir}`] : reasons,
+        gates,
+        fc.sourcesChecked,
+        evidence?.files.map((file) => path.join(root, file)) ?? [],
+      );
     }
     if (ctx.dryRun) tx.rollback();
     return {
