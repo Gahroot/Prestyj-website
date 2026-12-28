@@ -875,5 +875,19 @@
     ],
     "sourcesChecked": 5,
     "costUsd": 0
+  },
+  {
+    "at": "2026-12-28T12:05:21.037Z",
+    "action": "reject",
+    "slug": "ai-lease-commission-cash-reconciliation-broker-payouts",
+    "path": null,
+    "title": "Can AI Reconcile Lease Commissions and Broker Payouts Due?",
+    "opportunityId": "research-06d38f2f87",
+    "reasons": [
+      "8 claims, 1 unsupported, 3 sources fetched",
+      "core claim unsupported: AI can prepare an installment-to-receipt reconciliation and broker payable schedule."
+    ],
+    "sourcesChecked": 3,
+    "costUsd": 0
   }
 ]
