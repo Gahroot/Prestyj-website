@@ -13,8 +13,6 @@ export type CustomBuildFaq = { question: string; answer: string };
 
 /** Names from src/lib/connectors/reference-builds.ts. */
 export type ReferenceBuildName =
-  | "Portfolio data connector for an investment firm"
-  | "Connect-once business memory over MCP"
   | "Governed context server for a research platform"
   | "Multi-tenant MCP for isolated customer deployments";
 
@@ -120,11 +118,7 @@ export const customBuilds: readonly CustomBuild[] = [
     ],
     related: ["ai-sales-agents", "ai-marketing-agents", "ai-operations-agents"],
     connectors: ["custom-mcp-servers", "custom-claude-connectors"],
-    proof: [
-      "Connect-once business memory over MCP",
-      "Governed context server for a research platform",
-      "Portfolio data connector for an investment firm",
-    ],
+    proof: ["Governed context server for a research platform"],
   },
   {
     slug: "ai-sales-agents",
@@ -185,10 +179,7 @@ export const customBuilds: readonly CustomBuild[] = [
     ],
     related: ["custom-ai-agents", "ai-marketing-agents", "enterprise-ai-automation"],
     connectors: ["custom-claude-connectors", "custom-chatgpt-plugins"],
-    proof: [
-      "Connect-once business memory over MCP",
-      "Governed context server for a research platform",
-    ],
+    proof: ["Governed context server for a research platform"],
   },
   {
     slug: "ai-marketing-agents",
@@ -250,10 +241,7 @@ export const customBuilds: readonly CustomBuild[] = [
     ],
     related: ["custom-ai-agents", "ai-sales-agents", "ai-operations-agents"],
     connectors: ["custom-claude-connectors", "custom-chatgpt-plugins"],
-    proof: [
-      "Connect-once business memory over MCP",
-      "Governed context server for a research platform",
-    ],
+    proof: ["Governed context server for a research platform"],
   },
   {
     slug: "ai-operations-agents",
@@ -314,10 +302,7 @@ export const customBuilds: readonly CustomBuild[] = [
     ],
     related: ["custom-ai-agents", "enterprise-ai-automation", "custom-software-development"],
     connectors: ["custom-mcp-servers", "done-for-you-claude-connectors"],
-    proof: [
-      "Portfolio data connector for an investment firm",
-      "Connect-once business memory over MCP",
-    ],
+    proof: ["Governed context server for a research platform"],
   },
   {
     slug: "enterprise-ai-automation",
@@ -383,7 +368,6 @@ export const customBuilds: readonly CustomBuild[] = [
     proof: [
       "Governed context server for a research platform",
       "Multi-tenant MCP for isolated customer deployments",
-      "Portfolio data connector for an investment firm",
     ],
   },
   {
@@ -444,7 +428,6 @@ export const customBuilds: readonly CustomBuild[] = [
     connectors: ["custom-mcp-servers", "custom-chatgpt-plugins"],
     proof: [
       "Multi-tenant MCP for isolated customer deployments",
-      "Connect-once business memory over MCP",
       "Governed context server for a research platform",
     ],
   },

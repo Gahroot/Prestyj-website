@@ -56,8 +56,8 @@ describe("getWorkflowProof", () => {
     }
   });
 
-  it("keeps reference architecture labeled as such", () => {
-    const [record] = getWorkflowProof(["portfolio-intelligence"], 1);
-    expect(record?.stage).toBe("Reference architecture");
+  it("falls back to a labeled fixture when a workflow has no publishable record", () => {
+    const [item] = getWorkflowProof(["deal-diligence"], 1);
+    expect(item?.stage).toBe("Fixture");
   });
 });

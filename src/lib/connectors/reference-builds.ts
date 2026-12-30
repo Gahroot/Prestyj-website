@@ -13,29 +13,6 @@ export const referenceBuildStage = "Built and tested by Prestyj. Client names wi
 
 export const referenceBuilds: readonly ReferenceBuild[] = [
   {
-    name: "Portfolio data connector for an investment firm",
-    systems: ["Yardi via Power BI", "Monday.com", "SharePoint"],
-    summary:
-      "A remote, read-only MCP server that answers portfolio questions from evidence-backed records across three source systems.",
-    details: [
-      "Streamable HTTP endpoint with OAuth protected-resource metadata and a delegated, API-scoped token per user",
-      "Denied data is reported as withheld, never guessed or filled from another source",
-      "Conflicting sources are shown side by side with their evidence instead of being averaged",
-      "Server instructions kept under the 2,048 character limit Claude Code applies, enforced by a test",
-    ],
-  },
-  {
-    name: "Connect-once business memory over MCP",
-    systems: ["Monday.com", "Yardi", "SharePoint", "Postgres"],
-    summary:
-      "Syncs a company's apps into typed facts in Postgres once, then hands them to any AI client over MCP.",
-    details: [
-      "Six tools: schema, brief, read-only SQL with a five second cap, document search, open conflicts, and resolve conflict",
-      "When sources disagree, a person answers once and the answer becomes a rule",
-      "Works in Claude Desktop, Claude Code, and any other MCP host",
-    ],
-  },
-  {
     name: "Governed context server for a research platform",
     systems: ["Versioned context API", "Webhooks"],
     summary:

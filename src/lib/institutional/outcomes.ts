@@ -105,12 +105,6 @@ export const proofSystems: readonly ProofSystem[] = [
     stage: "In production",
   },
   {
-    name: "Diligence and client platform",
-    who: "Firm serving family offices and UHNW principals",
-    what: "Versioned assessment engine, wallet-based identity verification, and signed PDF work product, with approval separated from submission on every record.",
-    stage: "In production",
-  },
-  {
     name: "Governed intelligence suite",
     who: "Defense-tech firms",
     what: "Screening and investigative intelligence on one evidence spine — row-level tenant isolation, hash-chained audit log, and nothing released without a named human reviewer.",
@@ -127,11 +121,5 @@ export const proofSystems: readonly ProofSystem[] = [
     who: "Marketing teams",
     what: "Creative generation, nine-platform publishing, and Meta and Google ads management from one workspace, with approval gates before anything goes out.",
     stage: "Live",
-  },
-  {
-    name: "Property data federation",
-    who: "CRE operator",
-    what: "Four sources reconciled into point-in-time answers with conflict detection and citation-exact evidence. Proven against synthetic data before any live system is touched.",
-    stage: "Reference architecture",
   },
 ];

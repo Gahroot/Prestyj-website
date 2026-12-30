@@ -51,7 +51,6 @@ describe("institutional public site", () => {
 
   it("labels non-live proof honestly", () => {
     const references = proofRecords.filter((record) => record.stage === "Reference architecture");
-    expect(references.length).toBeGreaterThan(0);
     expect(references.every((record) => record.delivered.length > 0)).toBe(true);
   });
 });

@@ -12,7 +12,7 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = pageMetadata({
   title: "AI Agent Work for Institutional Real Estate",
   description:
-    "Anonymized, honestly staged systems Prestyj has built across fund operations, diligence, governed intelligence, origination, and media production.",
+    "Anonymized, honestly staged systems Prestyj has built across fund operations, governed intelligence, origination, and media production.",
   path: "/results",
 });
 

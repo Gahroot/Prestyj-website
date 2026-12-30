@@ -18,8 +18,7 @@ export function ProofRecords({ compact = false }: { compact?: boolean }): ReactE
             Work records
           </h2>
           <p className="text-muted-foreground max-w-2xl text-lg leading-8">
-            Each record is anonymized and labeled by its actual stage. Reference architecture is not
-            a live deployment.
+            Each record is anonymized and labeled by its actual stage.
           </p>
         </div>
 

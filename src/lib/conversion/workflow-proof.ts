@@ -17,11 +17,10 @@ export type ProofItem = {
 };
 
 /** Which anonymized proof record best evidences each workflow. */
-const PROOF_RECORD_BY_CAPABILITY: Record<CapabilitySlug, string> = {
-  "deal-diligence": "Diligence and client platform",
+const PROOF_RECORD_BY_CAPABILITY: Partial<Record<CapabilitySlug, string>> = {
   "fund-operations": "Fund administration platform",
   "investor-reporting": "Fund administration platform",
-  "portfolio-intelligence": "Property data federation",
+  "portfolio-intelligence": "Fund administration platform",
   origination: "Voice and SMS origination",
   "listing-media": "Creative and ads operations",
 };
@@ -37,8 +36,8 @@ export function workflowLabel(slug: CapabilitySlug): string {
 // Connector CTAs point to service pages with first-party builds, not real-estate outcomes.
 const CONNECTOR_BUILD_BY_SERVICE: Record<string, string> = {
   "custom-mcp-servers": "Multi-tenant MCP for isolated customer deployments",
-  "done-for-you-claude-connectors": "Portfolio data connector for an investment firm",
-  connectors: "Connect-once business memory over MCP",
+  "done-for-you-claude-connectors": "Multi-tenant MCP for isolated customer deployments",
+  connectors: "Governed context server for a research platform",
 };
 
 export function getArticleProof(article: ResearchArticle, limit = 3): readonly ProofItem[] {

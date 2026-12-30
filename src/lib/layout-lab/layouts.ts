@@ -600,7 +600,8 @@ export const layoutLabContent = {
   audiences: requireThree(audiences, "audiences"),
   capabilities: requireSix(capabilities, "capabilities"),
   outcomes: requireNine(outcomes, "outcomes"),
-  proofRecords: requireSix(proofRecords, "proof records"),
+  // Prototype slots expect six; repeat records rather than invent any.
+  proofRecords: requireSix([...proofRecords, ...proofRecords], "proof records"),
 } as const;
 
 export function getLayoutRecipe(slug: string): LayoutRecipe | undefined {
