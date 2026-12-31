@@ -1,0 +1,12 @@
+Row,Entity,Entity Type,Owned By,Ownership %,Asset,Asset Type,Est. Value USD,Visibility
+1,Larkspur Holdings LLC,LLC,Maren Aldous Trust,60,14 Quayside Ln,Real estate,"$1,850,000",standard
+2,Larkspur Holdings LLC,LLC,Teo Aldous,40,14 Quayside Ln,Real estate,"$1,850,000",standard
+3,Larkspur Holdings LLC,LLC,Maren Aldous Trust,60,Harbor Slip 22,Boat slip,"$140,000",standard
+4,Fennel Creek Partners LP,LP,Larkspur Holdings LLC,25,Fennel Creek Orchard,Farmland,"$3,200,000",standard
+5,Fennel Creek Partners LP,LP,Outside Partners,75,Fennel Creek Orchard,Farmland,"$3,200,000",standard
+6,Maren Aldous Trust,Trust,Maren Aldous,100,Brokerage Account ...4471,Securities,"$6,420,300",standard
+7,Maren Aldous Trust,Trust,Maren Aldous,100,Art Collection (7 pieces),Art,"$910,000",standard
+8,Osprey Nominee Co,Corporation,Maren Aldous,100,Private Company Shares,Private equity,"$12,750,000",RESTRICTED
+9,Osprey Nominee Co,Corporation,Maren Aldous,100,Cedar Point Residence,Real estate,"$4,100,000",Restricted
+10,Teo Aldous,Individual,Teo Aldous,100,2023 Vehicle,Vehicle,"$62,000",standard
+11,larkspur holdings llc,LLC,Maren Aldous Trust,60,Storage Unit B-9,Other,,standard

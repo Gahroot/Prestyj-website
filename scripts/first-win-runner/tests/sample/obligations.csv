@@ -1,0 +1,12 @@
+Row,Entity,What,Due Date,Amount USD,Status,Paid To,Notes
+1,Larkspur Holdings LLC,Property tax - 14 Quayside Ln,01/15/2027,"11,240.00",Open,Harlow County,Second half
+2,Larkspur Holdings LLC,Insurance renewal - 14 Quayside Ln,2027-01-22,"6,875.50",Open,Bracken Mutual,
+3,Larkspur Holdings LLC,Slip fee - Harbor Slip 22,12/20/2026,"1,150.00",Open,Harbor Office,Past due?
+4,Fennel Creek Partners LP,Loan payment,01/05/2027,"18,300.00",Open,Alder Bank,
+5,Fennel Creek Partners LP,Capital call,02/28/2027,"40,000.00",Open,Fennel Creek Partners,Not in next 30 days
+6,Maren Aldous Trust,Trustee fee,2027-01-10,"4,500.00",Open,Sable Trust Co,
+7,Maren Aldous Trust,Estimated tax Q4,01/15/2027,"52,000.00",Paid,US Treasury,Paid 12/28
+8,Osprey Nominee Co,Property tax - Cedar Point Residence,01/12/2027,"27,900.00",Open,Harlow County,
+9,Osprey Nominee Co,Legal retainer,01/08/2027,"15,000.00",Open,Private counsel,Confidential
+10,Teo Aldous,Vehicle registration,01/29/2027,312.00,Open,State DMV,
+11,Larkspur Holdings LLC,Storage rent - Unit B-9,,95.00,Open,Keep-It Storage,No date in export

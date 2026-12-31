@@ -1,14 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export default function AdminLoginPage() {
-  const router = useRouter();
   const [secret, setSecret] = useState("");
   const [error, setError] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -23,7 +21,9 @@ export default function AdminLoginPage() {
       body: JSON.stringify({ secret }),
     });
     if (res.ok) {
-      router.push("/admin/affiliates");
+      // A full page load, so the new sign-in is used. Only our own admin pages are allowed.
+      const next = new URLSearchParams(window.location.search).get("next");
+      window.location.assign(next === "first-win" ? "/admin/first-win" : "/admin/affiliates");
     } else {
       setError(true);
       setLoading(false);

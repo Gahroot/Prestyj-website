@@ -1,0 +1,8 @@
+HOUSE RULES (typed up by the office manager)
+
+1. "Restricted" entities are only for the principal and the controller. Everybody else must not see them, not their name, not their assets, not a hint that something is hidden.
+2. When we say "due in the next 30 days" we count today and the 30 days after it. Paid items do not count.
+3. If something is already past its due date and still open, show it first and mark it Overdue.
+4. If a date or value is missing, say it is missing. Never guess.
+5. Ownership through another entity counts, but say so. Example: the Trust owns 60% of Larkspur, and Larkspur owns 25% of Fennel Creek.
+6. Always say which file and which row an answer came from.

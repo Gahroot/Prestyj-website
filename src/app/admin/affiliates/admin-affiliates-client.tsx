@@ -174,6 +174,9 @@ export function AdminAffiliatesClient({
             </p>
             <h1 className="text-2xl font-bold">Affiliate admin</h1>
           </div>
+          <a href="/admin/first-win" className="flex min-h-11 items-center text-sm underline">
+            First Win requests
+          </a>
         </div>
 
         {/* Summary cards */}

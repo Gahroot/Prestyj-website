@@ -151,3 +151,207 @@ model AiFirstAudit {
   @@index([leadId])
   @@map("ai_first_audits")
 }
+
+// ─── First Win (/first-win) ────────────────────────────────────────────────
+// Prospect text and files are untrusted data. Files are served only to the build runner.
+
+enum FirstWinStatus {
+  interviewing
+  brief_ready
+  confirmed
+  files_ready
+  booked
+  building
+  ready
+  revealed
+  failed
+  not_a_fit
+  expired
+}
+
+enum FirstWinRevealState {
+  none
+  open_requested
+  open
+  close_requested
+  closed
+}
+
+model FirstWinBuild {
+  id        String         @id @default(cuid())
+  /// SHA-256 of the prospect's session cookie. The cookie value itself is never stored.
+  tokenHash String         @unique @map("token_hash")
+  status    FirstWinStatus @default(interviewing)
+  /// Bumped on every prospect change, so a double click cannot apply twice.
+  version   Int            @default(0)
+
+  turns          Json      @default("[]")
+  aiCalls        Int       @default(0) @map("ai_calls")
+  contact        Json?
+  email          String?
+  contactSavedAt DateTime? @map("contact_saved_at")
+  attribution    Json      @default("{}")
+  brief          Json?
+  fitReasons     Json      @default("[]") @map("fit_reasons")
+  confirmedAt    DateTime? @map("confirmed_at")
+  filesConsentAt DateTime? @map("files_consent_at")
+  filesDeletedAt DateTime? @map("files_deleted_at")
+  crmSentAt      DateTime? @map("crm_sent_at")
+  /// Email domain, or the full email for free-mail. Unique, so each firm gets one free build.
+  freeBuildKey   String?   @unique @map("free_build_key")
+
+  bookingUid        String?   @map("booking_uid")
+  bookingVerifiedAt DateTime? @map("booking_verified_at")
+  callAt            DateTime? @map("call_at")
+
+  attempt         Int       @default(0)
+  firstClaimedAt  DateTime? @map("first_claimed_at")
+  runnerId        String?   @map("runner_id")
+  leaseTokenHash  String?   @map("lease_token_hash")
+  leaseExpiresAt  DateTime? @map("lease_expires_at")
+  heartbeatAt     DateTime? @map("heartbeat_at")
+  stage           String?
+  stageNote       String?   @map("stage_note")
+  cancelRequested Boolean   @default(false) @map("cancel_requested")
+  completedAt     DateTime? @map("completed_at")
+  summary         String?
+  checks          Json      @default("[]")
+  error           String?
+  privateUrl      String?   @map("private_url")
+
+  revealState FirstWinRevealState @default(none) @map("reveal_state")
+  publicUrl   String?             @map("public_url")
+  revealedAt  DateTime?           @map("revealed_at")
+  /// When the build machine last saw the finished demo answer.
+  aliveAt     DateTime?           @map("alive_at")
+  linkWarm    Boolean             @default(false) @map("link_warm")
+  /// Nolan was warned that this call is close and the demo isn't ready.
+  alertedAt   DateTime?           @map("alerted_at")
+
+  createdAt    DateTime         @default(now()) @map("created_at")
+  updatedAt    DateTime         @updatedAt @map("updated_at")
+  files        FirstWinFile[]
+  changes      FirstWinChange[]
+  /// How the call went, and what this request cost and taught us.
+  outcome      FirstWinOutcome?
+  outcomeAt    DateTime?        @map("outcome_at")
+  callNotes    Json             @default("[]") @map("call_notes")
+  costUsd      Float            @default(0) @map("cost_usd")
+  buildMinutes Float            @default(0) @map("build_minutes")
+  partsUsed    Json             @default("[]") @map("parts_used")
+  parts        FirstWinPart[]
+  entries      BusinessEntry[]
+
+  @@index([status, callAt])
+  @@index([leaseExpiresAt])
+  @@index([createdAt])
+  @@map("first_win_builds")
+}
+
+model FirstWinFile {
+  id        String        @id @default(cuid())
+  buildId   String        @map("build_id")
+  build     FirstWinBuild @relation(fields: [buildId], references: [id], onDelete: Cascade)
+  name      String
+  /// The prospect's own words for what the file is.
+  about     String        @default("")
+  mime      String
+  bytes     Int
+  sha256    String
+  data      Bytes
+  expiresAt DateTime      @map("expires_at")
+  createdAt DateTime      @default(now()) @map("created_at")
+
+  @@index([buildId])
+  @@index([expiresAt])
+  @@map("first_win_files")
+}
+
+model FirstWinRateLimit {
+  key         String
+  windowStart DateTime @map("window_start")
+  count       Int      @default(0)
+
+  @@id([key, windowStart])
+  @@index([windowStart])
+  @@map("first_win_rate_limits")
+}
+
+enum FirstWinChangeStatus {
+  queued
+  working
+  done
+  failed
+}
+
+/// One change Nolan asked for on one client's demo.
+model FirstWinChange {
+  id         String               @id @default(cuid())
+  buildId    String               @map("build_id")
+  text       String
+  status     FirstWinChangeStatus @default(queued)
+  attempt    Int                  @default(0)
+  stage      String?
+  result     String?
+  createdAt  DateTime             @default(now()) @map("created_at")
+  startedAt  DateTime?            @map("started_at")
+  finishedAt DateTime?            @map("finished_at")
+  build      FirstWinBuild        @relation(fields: [buildId], references: [id], onDelete: Cascade)
+
+  @@index([buildId, createdAt])
+  @@index([status])
+  @@map("first_win_changes")
+}
+
+enum FirstWinOutcome {
+  no_show
+  showed
+  won
+  lost
+}
+
+enum FirstWinPartStatus {
+  waiting
+  approved
+  rejected
+}
+
+/// A reusable piece of code from a demo, with that client's data scanned out.
+model FirstWinPart {
+  id        String             @id @default(cuid())
+  buildId   String?            @map("build_id")
+  name      String
+  solves    String
+  how       String
+  files     Json
+  status    FirstWinPartStatus @default(waiting)
+  uses      Int                @default(0)
+  createdAt DateTime           @default(now()) @map("created_at")
+  build     FirstWinBuild?     @relation(fields: [buildId], references: [id], onDelete: SetNull)
+
+  @@unique([buildId, name])
+  @@index([status])
+  @@map("first_win_parts")
+}
+
+enum BusinessEntryKind {
+  ad_spend
+  collected
+  other_cost
+  owner_hours
+}
+
+/// Money in, money out and Nolan's hours. The scoreboard is worked out from these.
+model BusinessEntry {
+  id        String            @id @default(cuid())
+  kind      BusinessEntryKind
+  amount    Float
+  note      String            @default("")
+  buildId   String?           @map("build_id")
+  on        DateTime          @default(now())
+  createdAt DateTime          @default(now()) @map("created_at")
+  build     FirstWinBuild?    @relation(fields: [buildId], references: [id], onDelete: SetNull)
+
+  @@index([on])
+  @@map("business_entries")
+}

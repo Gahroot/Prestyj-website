@@ -71,6 +71,17 @@ const sections = [
     ],
   },
   {
+    title: "First Win",
+    content: [
+      "When you use First Win, we save your answers, contact details, booking and the files you upload. We use them to write up your first win, build it from your files and talk with you about it. The files are used only for that build.",
+      "Anthropic, the company behind the Claude AI models, processes your answers and the contents of your files for us so its models can help write the questions and the write-up, make the build, and do the work inside it when you use it. Our hosting provider stores them, and the first win we build runs on our own systems.",
+      "We also learn from what people ask for. We use answers, call notes and results to improve what we build, our offers and our ads. We never publish your name, your company or your exact words without your permission. We may reuse general pieces of code from a build, never your files or information.",
+      "Your files are deleted from our site within 30 days of upload, or sooner if you ask. The build made from them, including its copy of your files, is removed then too, unless you've gone ahead with paid work and agreed otherwise in writing.",
+      "Your answers and contact details are kept like any other inquiry. See Retention above. To have files or answers deleted, email privacy@prestyj.com.",
+      "Remove social security, bank and card numbers, passwords and health details before you upload a file, and only send files you're allowed to share.",
+    ],
+  },
+  {
     title: "Children",
     content: [
       "This site and its business services are not directed to people under 18. Do not submit information through the site if you are under 18.",
@@ -89,7 +100,7 @@ export default function PrivacyPage() {
             <h1 className="font-heading mt-4 text-4xl font-bold tracking-tight sm:text-5xl">
               Privacy policy
             </h1>
-            <p className="text-muted-foreground mt-4">Last updated December 23, 2026</p>
+            <p className="text-muted-foreground mt-4">Last updated December 30, 2026</p>
             <p className="text-muted-foreground mt-6 leading-7">
               This policy explains how Prestyj handles personal information on prestyj.com and its
               public demonstrations. A paid engagement may include additional privacy and
