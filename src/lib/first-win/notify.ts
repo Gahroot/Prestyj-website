@@ -96,7 +96,8 @@ export async function notify(notice: Notice): Promise<void> {
       subject: subject.replace(/\s+/g, " ").slice(0, 200),
       text,
     });
-    if (error) console.error(`[first-win] ${notice.kind} email rejected:`, error.name);
+    if (error)
+      console.error(`[first-win] ${notice.kind} email rejected:`, error.name, error.message);
   } catch (error) {
     console.error(
       `[first-win] ${notice.kind} email failed:`,

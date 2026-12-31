@@ -4,7 +4,10 @@ import { answerLabel, answersFor, type Turn } from "@/lib/first-win/interview";
 
 const CRM_BASE_URL = "https://backend-api-production-b536.up.railway.app";
 
-/** Records a qualified prospect as a CRM lead. Never triggers a call or text. */
+/**
+ * Records a qualified prospect in the CRM through the contact-form endpoint, which alerts the team
+ * and never calls or texts. Not /demo/leads: that one needs a phone number and calls new leads.
+ */
 export async function sendToCrm(input: {
   contact: Contact;
   brief: Brief;
@@ -12,7 +15,6 @@ export async function sendToCrm(input: {
   attribution: Record<string, string>;
 }): Promise<boolean> {
   const { contact, brief, turns, attribution } = input;
-  const [firstName = contact.name, ...rest] = contact.name.split(/\s+/);
   const notes = [
     "First Win (/first-win)",
     `Company: ${contact.company}`,
@@ -27,19 +29,16 @@ export async function sendToCrm(input: {
   ].join("\n");
   try {
     const response = await fetch(
-      `${process.env.FIRST_WIN_CRM_BASE_URL || CRM_BASE_URL}/api/v1/p/demo/leads`,
+      `${process.env.FIRST_WIN_CRM_BASE_URL || CRM_BASE_URL}/api/v1/p/demo/contact`,
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          first_name: firstName,
-          last_name: rest.join(" ") || undefined,
+          name: contact.name.slice(0, 200),
           email: contact.email,
-          company_name: contact.company,
-          notes,
-          source: "first-win",
-          trigger_call: false,
-          trigger_text: false,
+          phone_number: null,
+          message: notes.slice(0, 4000),
+          page: "prestyj.com/first-win",
         }),
         signal: AbortSignal.timeout(10_000),
       },

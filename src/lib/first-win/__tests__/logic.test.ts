@@ -9,6 +9,7 @@ import { checkBooking, verifyBooking, type CalBooking } from "@/lib/first-win/bo
 import { acceptModelBrief, fallbackBrief, goalSentence, prdMarkdown } from "@/lib/first-win/brief";
 import { briefSchema } from "@/lib/first-win/brief-schema";
 import { contactSchema, freeBuildKey } from "@/lib/first-win/contact";
+import { sendToCrm } from "@/lib/first-win/crm";
 import { MAX_FILE_BYTES } from "@/lib/first-win/file-rules";
 import { checkFile } from "@/lib/first-win/files";
 import {
@@ -377,6 +378,23 @@ describe("lease, results and reveal", () => {
     expect(afterPublicUrl("revealed", "close_requested", null)).toMatchObject({
       revealState: "closed",
       publicUrl: null,
+    });
+  });
+});
+
+describe("the CRM", () => {
+  it("uses the contact path, which never calls or texts, and sends no phone number", async () => {
+    const send = vi.fn(async (_url: string, _init: RequestInit) => new Response("{}"));
+    vi.stubGlobal("fetch", send);
+    const turns = fixedInterview();
+    const contact = contactSchema.parse(CONTACT);
+    const brief = fallbackBrief(turns, contact);
+    expect(await sendToCrm({ contact, brief, turns, attribution: {} })).toBe(true);
+    const [url, init] = send.mock.calls[0]!;
+    expect(url).toMatch(/\/demo\/contact$/);
+    expect(JSON.parse(String(init.body))).toMatchObject({
+      email: CONTACT.email,
+      phone_number: null,
     });
   });
 });
