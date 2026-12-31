@@ -29,6 +29,8 @@ export const readContentLog = (root: string): ContentLogEntry[] =>
   readJsonArray(root, CONTENT_LOG_FILE, (v) => contentLogEntrySchema.array().parse(v));
 export const appendContentLog = (root: string, entries: ContentLogEntry[]): void =>
   writeJson(root, CONTENT_LOG_FILE, [...readContentLog(root), ...entries]);
+export const writeContentLog = (root: string, entries: ContentLogEntry[]): void =>
+  writeJson(root, CONTENT_LOG_FILE, entries);
 
 export function normalizeQuery(query: string): string {
   return query

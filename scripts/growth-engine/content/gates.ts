@@ -262,6 +262,9 @@ export type RepoGates = {
 
 const run = promisify(execFile);
 
+/** Suites a registered article must pass before it is accepted; conversion covers article proof. */
+export const REGISTRY_TEST_PATHS = ["src/lib/institutional", "src/lib/conversion", "scripts/seo"];
+
 async function exec(
   root: string,
   cmd: string,
@@ -318,12 +321,7 @@ export const commandRepoGates: RepoGates = {
     return { name: "institutional-check", passed: code === 0 && details.length === 0, details };
   },
   async registryTests(root) {
-    const { code, out } = await exec(root, "npx", [
-      "vitest",
-      "run",
-      "src/lib/institutional",
-      "scripts/seo",
-    ]);
+    const { code, out } = await exec(root, "npx", ["vitest", "run", ...REGISTRY_TEST_PATHS]);
     return {
       name: "registry-tests",
       passed: code === 0,
