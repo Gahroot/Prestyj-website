@@ -2,18 +2,20 @@ import type { Metadata } from "next";
 
 import { pageMetadata } from "@/components/seo/page-metadata";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, FileText } from "lucide-react";
+import { ArrowRight, FileText } from "lucide-react";
 import type { ReactElement } from "react";
 
+import { ClosingCall } from "@/components/sections/closing-call";
 import { EditorialShell } from "@/components/layout/editorial-shell";
 import { EditorialPageHeader } from "@/components/layout/editorial-page-header";
 import { Button } from "@/components/ui/button";
+import { ctaDataProps } from "@/lib/attribution/cta";
 import styles from "@/components/sections/institutional/workflow-pages.module.css";
 
 export const metadata: Metadata = pageMetadata({
-  title: "How AI Agent Engagements Are Scoped",
+  title: "Pricing: How We Scope the Work",
   description:
-    "Prestyj engagements start with one institutional real estate workflow, its source systems, review owner, and finished work product.",
+    "Prestyj prices the job, not the number of users. Start with one thing your team does by hand, compare the result with today, then decide what comes next.",
   path: "/pricing",
 });
 
@@ -21,26 +23,26 @@ const phases = [
   {
     number: "01",
     title: "Scope the work",
-    body: "Name the recurring workflow, source systems, current output, review owner, and failure modes.",
+    body: "Agree on the job, the systems it touches, who checks it and what goes wrong today.",
   },
   {
     number: "02",
-    title: "Prove it beside the team",
-    body: "Run representative records through the agent and reconcile every difference against the current process.",
+    title: "Try it next to your team",
+    body: "Run it on representative records and go through every difference from your current process.",
   },
   {
     number: "03",
-    title: "Operate and expand",
-    body: "Move the proven workflow into production, monitor exceptions, and add adjacent work only when the first output holds up.",
+    title: "Run it, then add to it",
+    body: "We run and maintain it, and watch the exceptions. More work gets added only once the first job holds up.",
   },
 ] as const;
 
 const scopeFactors = [
   { label: "Source systems", detail: "Number and quality of source systems" },
-  { label: "Volume", detail: "Frequency and volume of the workflow" },
-  { label: "Business logic", detail: "Complexity of fund, lease, or routing logic" },
-  { label: "Controls", detail: "Security, tenancy, and audit requirements" },
-  { label: "Integrations", detail: "External integrations and release controls" },
+  { label: "Volume", detail: "How often the job runs and how much goes through it" },
+  { label: "Business logic", detail: "How many rules and exceptions it has to follow" },
+  { label: "Controls", detail: "Security, access and record-keeping you need" },
+  { label: "Integrations", detail: "Other software it connects to, and who approves what" },
 ] as const;
 
 export default function PricingPage(): ReactElement {
@@ -52,17 +54,17 @@ export default function PricingPage(): ReactElement {
             <p className={`${styles.context} min-h-11`}>Engagements</p>
             <div className={styles.heroGrid}>
               <div className={styles.intro}>
-                <EditorialPageHeader title="Price the workflow, not the seat count.">
+                <EditorialPageHeader title="Pay for the work, not the number of users.">
                   <p>
-                    Scope depends on the work we take over, the systems involved, the controls
-                    required, and the volume that runs through it. We give you the number after we
-                    see the work.
+                    The price depends on the job we take on, the systems involved, the checks you
+                    need and how much runs through it. We give you the number after we’ve seen the
+                    work.
                   </p>
                 </EditorialPageHeader>
                 <div className="editorial-actions">
                   <Button asChild>
-                    <Link href="/book-demo">
-                      Book a workflow demo <ArrowUpRight aria-hidden="true" />
+                    <Link href="/book-demo" {...ctaDataProps("pricing-hero")}>
+                      Bring us a question
                     </Link>
                   </Button>
                   <a href="#engagement-process" className="editorial-text-link">
@@ -72,16 +74,16 @@ export default function PricingPage(): ReactElement {
               </div>
               <section className={styles.paper} aria-labelledby="brief-title">
                 <div className={styles.paperHeader}>
-                  <h2 id="brief-title">Your first workflow</h2>
+                  <h2 id="brief-title">Your first job</h2>
                   <FileText size={18} strokeWidth={1.5} aria-hidden="true" />
                 </div>
                 <div className={styles.paperBody}>
-                  <h3 className={styles.paperTitle}>Bring the work. Not a spec.</h3>
+                  <h3 className={styles.paperTitle}>You don’t need a spec.</h3>
                   <dl className="text-sm">
                     {[
-                      { label: "The process", value: "One recurring workflow" },
+                      { label: "The process", value: "One thing your team repeats" },
                       { label: "The sources", value: "The systems your team uses" },
-                      { label: "The output", value: "A current work product" },
+                      { label: "The output", value: "An example of the finished result" },
                       { label: "The owner", value: "The person who reviews it" },
                     ].map((item) => (
                       <div
@@ -106,11 +108,9 @@ export default function PricingPage(): ReactElement {
           <div className={`editorial-rail ${styles.sectionGrid}`}>
             <div>
               <h2 id="phases-title" className={styles.sectionHeading}>
-                One workflow first. Then the next.
+                One job first. Then the next.
               </h2>
-              <p className={styles.sectionIntro}>
-                Define the work, prove the output, and expand only when it holds up.
-              </p>
+              <p className={styles.sectionIntro}>You see it work before it takes on more.</p>
             </div>
             <ol>
               {phases.map((phase) => (
@@ -138,11 +138,9 @@ export default function PricingPage(): ReactElement {
           <div className={`editorial-rail ${styles.sectionGrid}`}>
             <div>
               <h2 id="scope-title" className={styles.sectionHeading}>
-                What shapes the engagement.
+                What affects the price.
               </h2>
-              <p className={styles.sectionIntro}>
-                The scope follows your operating requirements, not a software tier.
-              </p>
+              <p className={styles.sectionIntro}>It follows your work, not a software tier.</p>
             </div>
             <dl>
               {scopeFactors.map((factor) => (
@@ -158,31 +156,20 @@ export default function PricingPage(): ReactElement {
         <section aria-labelledby="fit-title" className={styles.section}>
           <div className={`editorial-rail ${styles.sectionGrid}`}>
             <h2 id="fit-title" className={styles.sectionHeading}>
-              What we do not sell.
+              What we don’t sell.
             </h2>
             <p className="text-muted-foreground text-base leading-8">
-              No generic software tier, no per-seat training program, and no promise that every
-              workflow belongs in AI. If the process is not stable enough to define or valuable
-              enough to operate, we will say so.
+              No generic software plan, no per-person training program, and no promise that AI
+              belongs in everything. If a job changes too much to pin down, or isn’t worth the cost,
+              we’ll say so.
             </p>
           </div>
         </section>
 
-        <section className={`${styles.section} bg-muted/40`} aria-labelledby="next-step-title">
-          <div className={`editorial-rail ${styles.closing}`}>
-            <div>
-              <h2 id="next-step-title" className={styles.sectionHeading}>
-                Bring the workflow.
-              </h2>
-              <p className={styles.sectionIntro}>We will scope the work.</p>
-            </div>
-            <Button size="lg" asChild>
-              <Link href="/book-demo">
-                Book a workflow demo <ArrowUpRight aria-hidden="true" />
-              </Link>
-            </Button>
-          </div>
-        </section>
+        <ClosingCall
+          title="Tell us about the job. We’ll tell you what it takes."
+          ctaId="page-end:pricing"
+        />
       </main>
     </EditorialShell>
   );

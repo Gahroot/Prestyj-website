@@ -4,26 +4,26 @@ import { ArrowRight, CheckCircle2, Database, FileOutput, UserCheck } from "lucid
 const steps = [
   {
     label: "Source",
-    detail: "The system of record stays in charge.",
-    examples: "Ledger, VDR, property system, LPA, CRM",
+    detail: "We read what you already keep. Your systems stay in charge.",
+    examples: "Accounting, property system, client records, agreements, shared files",
     icon: Database,
   },
   {
-    label: "Agent",
-    detail: "Prestyj completes the defined work.",
-    examples: "Retrieve, reconcile, calculate, draft, route",
+    label: "Work",
+    detail: "Prestyj does the repeat part.",
+    examples: "Look up, compare, calculate, draft, remind",
     icon: ArrowRight,
   },
   {
     label: "Review",
-    detail: "A named person owns the release.",
-    examples: "Fund accounting, deal lead, IR, broker",
+    detail: "A person you name checks it and approves it.",
+    examples: "Accountant, property manager, relationship lead, partner",
     icon: UserCheck,
   },
   {
-    label: "Work product",
-    detail: "The output arrives ready to use.",
-    examples: "NAV package, IC memo, LP response, meeting",
+    label: "Result",
+    detail: "Finished work, ready to send or file.",
+    examples: "Owner report, client statement, investor reply, updated record",
     icon: FileOutput,
   },
 ] as const;
@@ -34,22 +34,22 @@ export function ControlledWork(): ReactElement {
       <div className="editorial-rail">
         <div className="grid gap-10 lg:grid-cols-[0.7fr_1.3fr]">
           <div>
-            <p className="text-primary text-sm font-semibold">Controlled work</p>
             <h2
               id="controlled-work-title"
-              className="font-heading mt-4 text-3xl font-bold tracking-tight sm:text-4xl"
+              className="font-heading text-3xl font-bold tracking-tight sm:text-4xl"
             >
-              The answer is only useful if the record survives it.
+              How a job gets done.
             </h2>
             <p className="text-muted-foreground mt-5 max-w-xl leading-7">
-              Prestyj sits above your existing systems. It does not hide source conflicts, invent
-              missing facts, or publish past the person who owns the decision.
+              Prestyj works on top of the systems you have. When records disagree, it tells you.
+              When something’s missing, it says so. It doesn’t send anything past the person in
+              charge.
             </p>
             <ul className="mt-8 space-y-3 text-sm">
               {[
-                "Every figure retains its source and effective date.",
-                "Every material conflict enters a review queue.",
-                "Every external release has a named owner.",
+                "Every figure shows where it came from and its date.",
+                "Every conflict that matters goes to a person.",
+                "Everything that leaves the firm has a name behind it.",
               ].map((item) => (
                 <li key={item} className="flex gap-3">
                   <CheckCircle2

@@ -1,10 +1,10 @@
-import { EditorialFinalCta } from "@/components/sections/institutional/editorial-close";
 import type { Metadata } from "next";
 
 import { pageMetadata } from "@/components/seo/page-metadata";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
+import { ClosingCall } from "@/components/sections/closing-call";
 import { EditorialShell } from "@/components/layout/editorial-shell";
 import { EditorialPageHeader } from "@/components/layout/editorial-page-header";
 import { researchArticles } from "@/lib/institutional/research";
@@ -13,7 +13,7 @@ import { getArticleDates } from "@/lib/institutional/article-metadata";
 import { blogSource } from "@/lib/source";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Institutional Real Estate AI Research",
+  title: "AI Research for Real Estate and Client Firms",
   description:
     "Field notes on AI agents for real estate fund operations, diligence, investor reporting, portfolio intelligence, and commercial brokerage.",
   path: "/research",
@@ -31,13 +31,14 @@ const newestFirst = sortNewestFirst(
 export default function ResearchPage() {
   return (
     <EditorialShell>
-      <main id="main-content" className="editorial-inner">
+      <main id="main-content" className="editorial-inner pb-0!">
         <section className="border-b">
           <div className="editorial-rail">
-            <EditorialPageHeader title="Field notes from the work behind the agent.">
+            <EditorialPageHeader title="What we’ve learned doing this work.">
               <p>
-                No generic AI forecasts. These notes cover workflow boundaries, evidence, review,
-                and deployment decisions inside institutional real estate.
+                No predictions about AI. These notes cover which record to trust, who checks the
+                work and what to settle before you start. Most come from real estate. The problems
+                don’t stop there.
               </p>
             </EditorialPageHeader>
           </div>
@@ -57,7 +58,7 @@ export default function ResearchPage() {
                   >
                     <span className="text-muted-foreground text-sm">{article.category}</span>
                     <span>
-                      <strong className="block font-[Georgia] text-2xl font-normal">
+                      <strong className="font-heading block text-2xl font-extrabold tracking-tight">
                         {article.title}
                       </strong>
                       <span className="text-muted-foreground mt-2 block text-sm leading-6">
@@ -96,7 +97,7 @@ export default function ResearchPage() {
             </ul>
           </div>
         </section>
-        <EditorialFinalCta ctaId="page-end:research" />
+        <ClosingCall title="What’s your team still doing by hand?" ctaId="page-end:research" />
       </main>
     </EditorialShell>
   );

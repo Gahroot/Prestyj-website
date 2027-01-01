@@ -1,7 +1,7 @@
-import { EditorialFinalCta } from "@/components/sections/institutional/editorial-close";
 import type { Metadata } from "next";
 
 import { CommercialCommissionCalculator } from "@/components/calculator/commercial-commission-calculator";
+import { ClosingCall } from "@/components/sections/closing-call";
 import { EditorialShell } from "@/components/layout/editorial-shell";
 import { EditorialPageHeader } from "@/components/layout/editorial-page-header";
 import { siteConfig } from "@/lib/site-config";
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function CommercialCommissionCalculatorPage() {
   return (
     <EditorialShell>
-      <main id="main-content" className="editorial-inner">
+      <main id="main-content" className="editorial-inner pb-0!">
         <section className="border-b">
           <div className="editorial-rail">
             <EditorialPageHeader title="Model your brokerage inbound.">
@@ -32,7 +32,10 @@ export default function CommercialCommissionCalculatorPage() {
             <CommercialCommissionCalculator />
           </div>
         </section>
-        <EditorialFinalCta ctaId="page-end:cre-commission-calculator" />
+        <ClosingCall
+          title="What happens when a call comes in after hours?"
+          ctaId="page-end:cre-commission-calculator"
+        />
       </main>
     </EditorialShell>
   );

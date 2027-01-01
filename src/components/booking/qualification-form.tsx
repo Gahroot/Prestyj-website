@@ -10,6 +10,7 @@ import {
   AUM_BANDS,
   COMPANY_SIZES,
   FIRM_TYPES,
+  asksCompanySize,
   type FirmType,
 } from "@/lib/attribution/qualification";
 import { capabilities } from "@/lib/institutional/capabilities";
@@ -20,8 +21,16 @@ import {
 
 export type QualificationData = QualificationFormData;
 
-type FieldName = "firstName" | "email" | "firmType" | "aumBand" | "companySize" | "workflow";
+type FieldName =
+  | "question"
+  | "firstName"
+  | "email"
+  | "firmType"
+  | "aumBand"
+  | "companySize"
+  | "workflow";
 const FIELD_ORDER: readonly FieldName[] = [
+  "question",
   "firstName",
   "email",
   "firmType",
@@ -43,6 +52,7 @@ const inputClass =
   "bg-card focus-visible:ring-ring w-full rounded border px-4 py-3 transition-colors focus-visible:ring-2 focus-visible:outline-none";
 
 type Draft = {
+  question: string;
   firstName: string;
   email: string;
   firmType: string;
@@ -59,6 +69,7 @@ export function QualificationForm({
 }: QualificationFormProps): ReactElement {
   const formRef = useRef<HTMLFormElement>(null);
   const [draft, setDraft] = useState<Draft>({
+    question: "",
     firstName: "",
     email: "",
     firmType: initialFirmType,
@@ -83,7 +94,8 @@ export function QualificationForm({
     const result = qualificationFormSchema.safeParse({
       ...draft,
       aumBand: draft.firmType === "fund" && draft.aumBand ? draft.aumBand : undefined,
-      companySize: draft.firmType === "other" && draft.companySize ? draft.companySize : undefined,
+      companySize:
+        asksCompanySize(draft.firmType) && draft.companySize ? draft.companySize : undefined,
     });
     if (!result.success) {
       const next: Partial<Record<FieldName, string>> = {};
@@ -118,7 +130,29 @@ export function QualificationForm({
           .filter(Boolean)
           .join(". ")}
       </p>
-      <div className="space-y-4">
+      <div className="space-y-5">
+        <div>
+          <label htmlFor="question" className="mb-1.5 block text-sm font-medium">
+            What does your team keep doing by hand?{" "}
+            <span className="text-muted-foreground font-normal">(optional)</span>
+          </label>
+          <p id="question-hint" className="text-muted-foreground mb-2 text-sm leading-6">
+            One or two sentences is plenty. Leave out client names, account numbers and passwords.
+          </p>
+          <textarea
+            id="question"
+            name="question"
+            rows={4}
+            maxLength={1000}
+            placeholder="Every month we compare the rent records with the accounts, and they never match."
+            value={draft.question}
+            aria-invalid={Boolean(errors.question)}
+            aria-describedby={["question-hint", describedBy("question")].filter(Boolean).join(" ")}
+            onChange={(event) => update("question", event.target.value)}
+            className={cn(inputClass, borderFor("question"))}
+          />
+          {errorText("question")}
+        </div>
         <div>
           <label htmlFor="firstName" className="mb-1.5 block text-sm font-medium">
             Name
@@ -209,7 +243,7 @@ export function QualificationForm({
             {errorText("aumBand")}
           </div>
         ) : null}
-        {draft.firmType === "other" ? (
+        {asksCompanySize(draft.firmType) ? (
           <div>
             <label htmlFor="companySize" className="mb-1.5 block text-sm font-medium">
               Company size
@@ -239,7 +273,7 @@ export function QualificationForm({
         {showWorkflow ? (
           <div>
             <label htmlFor="workflow" className="mb-1.5 block text-sm font-medium">
-              Workflow to discuss{" "}
+              Real estate topic{" "}
               <span className="text-muted-foreground font-normal">(optional)</span>
             </label>
             <select

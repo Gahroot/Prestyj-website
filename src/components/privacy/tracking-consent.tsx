@@ -197,7 +197,7 @@ export function PrivacyChoicesButton(): React.ReactElement {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event(OPEN_PRIVACY_CHOICES_EVENT))}
-      className="text-muted-foreground hover:text-foreground focus-visible:ring-ring text-sm transition-colors focus-visible:ring-2 focus-visible:outline-none"
+      className="text-muted-foreground hover:text-foreground focus-visible:ring-ring min-h-6 text-sm transition-colors focus-visible:ring-2 focus-visible:outline-none"
     >
       Privacy choices
     </button>

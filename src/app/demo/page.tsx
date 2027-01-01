@@ -25,7 +25,7 @@ export default function DemoPage() {
               </p>
             </EditorialPageHeader>
             <Link href="/book-demo" className="editorial-text-link underline">
-              Book a workflow demo with the team
+              Or book a time with a person
             </Link>
           </div>
           <div className="w-full max-w-xl">

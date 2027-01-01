@@ -9,9 +9,9 @@ import { getCapability } from "@/lib/institutional/capabilities";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Book a scoping call",
+  title: "Bring Us a Question",
   description:
-    "Book a scoping call with Prestyj: AI agents for institutional real estate, custom Claude connectors and MCP servers, or a custom AI build for your business.",
+    "Tell Prestyj what your team still does by hand and pick a time to talk. For real estate, family office and client work, custom AI agents, connectors and software.",
   alternates: { canonical: `${siteConfig.url}/book-demo` },
 };
 
@@ -44,13 +44,9 @@ export default async function BookDemoPage({
           <div className="editorial-rail">
             <div className="editorial-booking-intro">
               <p className="editorial-eyebrow">
-                {service ? `Book a call: ${service.label}` : "Book a workflow demo"}
+                {service ? `Book a call: ${service.label}` : "Book a call"}
               </p>
-              <h1 className="editorial-display">
-                Your work.
-                <br />
-                <em>Our starting point.</em>
-              </h1>
+              <h1 className="editorial-title">Bring us a question.</h1>
               {service?.lane === "connectors" ? (
                 <p>
                   Tell us which tools and data your team wants Claude or ChatGPT to reach. We’ll
@@ -63,13 +59,13 @@ export default async function BookDemoPage({
                 </p>
               ) : capability ? (
                 <p>
-                  Bring your {capability.navLabel.toLowerCase()} workflow. We’ll walk through the
-                  sources, the review rules, and the finished work product it should return.
+                  Let’s talk about {capability.navLabel.toLowerCase()}. Tell us how it’s done today,
+                  who checks it and where it gets stuck.
                 </p>
               ) : (
                 <p>
-                  Bring one recurring process. We’ll explore the sources, the review rules, and the
-                  smallest proof that could make a real difference.
+                  What does your team keep doing by hand? Tell us in plain words. We’ll talk through
+                  how it works today and whether we can take it on.
                 </p>
               )}
             </div>

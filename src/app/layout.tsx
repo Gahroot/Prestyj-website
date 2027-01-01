@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Manrope } from "next/font/google";
+import { Archivo, Inter } from "next/font/google";
 
 import "./globals.css";
 import { AttributionTracker } from "@/components/attribution/attribution-tracker";
@@ -8,13 +8,13 @@ import { OrganizationJsonLd, WebSiteJsonLd } from "@/components/seo/json-ld";
 import { siteConfig } from "@/lib/site-config";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
-const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"] });
+const archivo = Archivo({ variable: "--font-archivo", subsets: ["latin"] });
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
-  themeColor: "#faf9f6",
+  themeColor: "#000000",
 };
 
 export const metadata: Metadata = {
@@ -22,13 +22,13 @@ export const metadata: Metadata = {
   title: { default: siteConfig.title, template: "%s | Prestyj" },
   description: siteConfig.description,
   keywords: [
+    "custom software for property operators",
+    "custom software for family offices",
+    "stop manual data entry",
+    "reconcile conflicting records",
     "AI agents for real estate investment funds",
-    "institutional real estate AI",
-    "fund operations AI",
-    "real estate due diligence AI",
-    "LP reporting automation",
-    "portfolio intelligence",
-    "commercial brokerage AI agents",
+    "custom AI agents",
+    "custom AI connectors",
   ],
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
@@ -76,7 +76,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body
-        className={`${inter.variable} ${manrope.variable} bg-background min-h-screen font-sans`}
+        className={`${inter.variable} ${archivo.variable} bg-background min-h-screen font-sans`}
       >
         <OrganizationJsonLd />
         <WebSiteJsonLd />

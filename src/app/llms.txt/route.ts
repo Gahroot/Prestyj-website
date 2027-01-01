@@ -1,3 +1,4 @@
+import { examplePath, examples } from "@/lib/examples";
 import { connectorGuidePath, connectorGuides } from "@/lib/connectors/guides";
 import { connectorServicePath, connectorServices } from "@/lib/connectors/services";
 import { connectorSystemPath, connectorSystems } from "@/lib/connectors/systems";
@@ -21,7 +22,13 @@ export function GET(): Response {
       (audience) => `- ${audience.navLabel}: ${siteConfig.url}/for/${audience.slug}`,
     ),
     "",
-    "## Capabilities",
+    "## Sample answers (fictional)",
+    ...examples.map(
+      (example) =>
+        `- ${example.question} ${example.verdict} ${siteConfig.url}${examplePath(example.slug)}`,
+    ),
+    "",
+    "## Real estate capabilities",
     ...capabilities.map(
       (capability) =>
         `- ${capability.navLabel}: ${capability.description} ${siteConfig.url}/capabilities/${capability.slug}`,
@@ -64,7 +71,7 @@ export function GET(): Response {
     `- FAQ: ${siteConfig.url}/faq`,
     `- About: ${siteConfig.url}/about`,
     `- Research: ${siteConfig.url}/research`,
-    `- Get access: ${siteConfig.url}/book-demo`,
+    `- Bring us a question (book a call): ${siteConfig.url}/book-demo`,
     "",
     "## Claim boundaries",
     "- Vendor names describe potential source systems, not partnerships or prebuilt connectors.",

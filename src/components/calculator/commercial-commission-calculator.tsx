@@ -67,7 +67,7 @@ export function CommercialCommissionCalculator(): React.ReactElement {
       <div aria-live="polite" className="bg-card rounded-md border p-5 sm:p-8">
         <h2 className="font-heading text-2xl font-bold">Planning estimate</h2>
         <p className="text-muted-foreground mt-6 text-sm">Annual gross fee opportunity</p>
-        <p className="mt-2 font-[Georgia] text-4xl break-words tabular-nums sm:text-5xl">
+        <p className="font-heading mt-2 text-4xl font-extrabold tracking-tight break-words tabular-nums sm:text-5xl">
           {result.annualGrossFees.toLocaleString("en-US", {
             style: "currency",
             currency: "USD",

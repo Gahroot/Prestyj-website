@@ -55,7 +55,7 @@ export default async function AudienceRoute({ params }: { params: Promise<{ slug
         data={{
           "@context": "https://schema.org",
           "@type": "Service",
-          name: `AI agents for ${audience.navLabel}`,
+          name: audience.searchTitle,
           description: audience.description,
           url: `${siteConfig.url}/for/${audience.slug}`,
           provider: { "@id": `${siteConfig.url}/#organization` },

@@ -1,44 +1,58 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { Check } from "lucide-react";
 
+import { ClosingCall } from "@/components/sections/closing-call";
 import { EditorialShell } from "@/components/layout/editorial-shell";
 import { EditorialPageHeader } from "@/components/layout/editorial-page-header";
 import { BreadcrumbJsonLd } from "@/components/seo/breadcrumb-json-ld";
 import { SafeJsonLd } from "@/components/seo/safe-json-ld";
 import { ControlledWork } from "@/components/sections/institutional/controlled-work";
 import { ProofRecords } from "@/components/sections/institutional/proof-records";
-import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Custom AI Agents for Institutional Real Estate",
+  title: "How Prestyj Builds and Runs Custom Software",
   description:
-    "Prestyj builds and runs custom AI agents for real estate funds, commercial brokerages, and owner-operators. Source-linked work, with your team in control.",
+    "How Prestyj takes manual work off your team: your systems stay, your rules decide, sources are shown and a named person approves what goes out.",
   alternates: { canonical: `${siteConfig.url}/platform` },
   openGraph: {
     type: "website",
     url: `${siteConfig.url}/platform`,
-    title: "Custom AI Agents for Institutional Real Estate",
-    description:
-      "Defined deal, fund, investor, portfolio, and origination workflows above your existing systems of record.",
+    title: "How Prestyj Builds and Runs Custom Software",
+    description: "Your systems stay, your rules decide, and a named person approves what goes out.",
     images: [siteConfig.ogImage],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom AI Agents for Institutional Real Estate",
-    description:
-      "Defined deal, fund, investor, portfolio, and origination workflows above your existing systems of record.",
+    title: "How Prestyj Builds and Runs Custom Software",
+    description: "Your systems stay, your rules decide, and a named person approves what goes out.",
     images: [siteConfig.ogImage],
   },
 };
 
 const controls = [
-  ["Tenant boundary", "Fund, client, and investor scope is enforced below the interface."],
-  ["Source lineage", "Every material answer retains the source and effective date behind it."],
-  ["Conflict handling", "Contradictions enter a review queue instead of being averaged away."],
-  ["Human release", "A named owner approves external and decision-critical work product."],
-  ["Audit record", "The system preserves what changed, who approved it, and what it was based on."],
+  [
+    "Which record is right",
+    "You tell us which system or document wins when two disagree. If nothing says, a person decides.",
+  ],
+  [
+    "Who can see what",
+    "Access is limited by role, client or fund, and checked where the data is read, not just hidden on screen.",
+  ],
+  [
+    "Who handles exceptions",
+    "Each kind of problem goes to a person you name, with the evidence attached.",
+  ],
+  [
+    "When a person must check",
+    "You choose what needs approval. Anything that leaves the firm has a named person behind it.",
+  ],
+  ["What gets written down", "What changed, who approved it and what it was based on."],
+  [
+    "Who looks after it",
+    "We run and maintain what we build. Your records and your decisions stay yours.",
+  ],
 ] as const;
 
 export default function PlatformPage() {
@@ -48,7 +62,7 @@ export default function PlatformPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "Service",
-          name: "Prestyj institutional real estate AI agents",
+          name: "Prestyj custom software and AI agents",
           description: metadata.description,
           url: `${siteConfig.url}/platform`,
           provider: { "@id": siteConfig.organizationId },
@@ -61,18 +75,18 @@ export default function PlatformPage() {
         ]}
       />
       <EditorialShell>
-        <main id="main-content" className="editorial-inner">
+        <main id="main-content" className="editorial-inner pb-0!">
           <section className="border-b">
             <div className="editorial-rail">
-              <EditorialPageHeader title="Your systems stay in charge. The work stops waiting.">
+              <EditorialPageHeader title="We take on the work. You keep control.">
                 <p>
-                  Prestyj builds and runs custom AI agents for institutional real estate. Each agent
-                  connects the records your firm already trusts to one defined workflow, routes
-                  exceptions to the right person, and delivers work product for your team’s
-                  approval.
+                  Prestyj builds and runs custom software, including AI agents, for firms trusted
+                  with other people’s money, property or private information. It reads the records
+                  you already keep, does one job your team repeats, and hands the result to a person
+                  to approve.
                 </p>
                 <p>
-                  Comparing approaches? Read our guides to{" "}
+                  In real estate and comparing approaches? Read our guides to{" "}
                   <Link href="/blog/custom-ai-agents-real-estate" className="underline">
                     custom AI agents for real estate
                   </Link>{" "}
@@ -92,7 +106,7 @@ export default function PlatformPage() {
             <div className="editorial-rail grid gap-10 lg:grid-cols-[0.65fr_1.35fr]">
               <div>
                 <h2 id="controls-title" className="font-heading text-3xl font-bold tracking-tight">
-                  Controls before convenience
+                  What we settle before we build
                 </h2>
               </div>
               <dl className="border-t">
@@ -109,13 +123,13 @@ export default function PlatformPage() {
           <section aria-labelledby="deployment-title" className="border-b py-12 sm:py-16">
             <div className="editorial-rail">
               <h2 id="deployment-title" className="font-heading text-3xl font-bold tracking-tight">
-                Start above the system of record
+                How you find out if it works
               </h2>
               <ul className="bg-border mt-10 grid gap-px border md:grid-cols-3">
                 {[
-                  "Prove the workflow on representative records.",
-                  "Run beside the current process and reconcile every difference.",
-                  "Expand only after the output and review gate hold up.",
+                  "We try it on examples where you already know the right answer.",
+                  "We run it next to your current process and go through every difference.",
+                  "It takes on more only after you trust the first job.",
                 ].map((item) => (
                   <li key={item} className="bg-background flex gap-3 p-6">
                     <Check aria-hidden="true" className="text-primary mt-1 h-4 w-4 shrink-0" />
@@ -128,23 +142,7 @@ export default function PlatformPage() {
 
           <ProofRecords compact />
 
-          <section className="py-12 sm:py-16">
-            <div className="editorial-rail flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-              <div>
-                <h2 className="font-heading text-3xl font-bold tracking-tight sm:text-4xl">
-                  Bring one workflow and its review owner.
-                </h2>
-                <p className="text-muted-foreground mt-4">
-                  We will scope the smallest proof that can earn trust.
-                </p>
-              </div>
-              <Button size="lg" asChild>
-                <Link href="/book-demo">
-                  Book a workflow demo <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
-            </div>
-          </section>
+          <ClosingCall title="What should we start with?" ctaId="page-end:platform" />
         </main>
       </EditorialShell>
     </>

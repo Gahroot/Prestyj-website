@@ -4,41 +4,41 @@ export const homepageFaqs: FAQItem[] = [
   {
     question: "What does Prestyj actually do?",
     answer:
-      "Prestyj builds and runs AI agents that complete defined work inside an institutional real estate firm: diligence, quarter-end support, waterfall explanation, investor reporting, portfolio questions, origination coverage, and listing materials. You receive the reviewed work product, not a generic chatbot or seat license.",
+      "We build custom software, including AI agents, that takes on work your team does by hand: collecting numbers, checking records against each other, preparing reports and following up. Then we run it and maintain it. Your people review the result and make the decisions.",
   },
   {
     question: "Who is this for?",
     answer:
-      "Real estate investment funds from roughly $500M AUM, commercial brokerages, and CRE owner-operators. The common trait is operating complexity large enough that recurring work now spans multiple systems, teams, and review gates.",
+      "Established firms that answer for other people’s money, property or private information: property operators, investment firms, family offices, commercial brokerages and firms that handle sensitive work for clients. We also build AI agents, connectors and software for other businesses.",
   },
   {
-    question: "Does Prestyj replace our system of record?",
+    question: "Do we have to replace our current systems?",
     answer:
-      "No. Your ledger, property platform, VDR, CRM, and document systems remain authoritative. Prestyj sits above them, performs the defined work, preserves source lineage, and routes material conflicts to the person responsible for resolving them.",
+      "No. Your accounting, property, document and client systems stay in charge. Prestyj works alongside them, keeps track of where each figure came from, and sends conflicts to the person responsible for settling them.",
   },
   {
-    question: "Where does the data live, and who can see it?",
+    question: "Where does our data live, and who can see it?",
     answer:
-      "Deployment boundaries are scoped per engagement. The systems we build enforce tenant, fund, client, and investor access below the interface, with access denied by default. We document the data flow and hosting model before any production record moves.",
+      "We agree that with you before any real record moves, and write down where data goes and where it’s hosted. Access starts closed and is opened by role, client or matter, following the permissions you set.",
   },
   {
-    question: "How do you keep the AI from inventing an answer?",
+    question: "What if the AI doesn’t know?",
     answer:
-      "Material answers retain the source and effective date behind them. When sources disagree, the conflict enters a review queue rather than being silently averaged. Anything released to an investor, committee, or market has a named human owner.",
+      "It should say so. Answers that matter show the source and its date. When two records disagree and no rule says which one wins, the question goes to a person. Anything sent to a client, investor or tenant has a named person approving it.",
   },
   {
-    question: "Do you integrate with Yardi, MRI, Argus, or DealCloud?",
+    question: "Will it work with the software we already use?",
     answer:
-      "Prestyj is built to work with the systems an engagement requires, but a vendor name on this site does not mean a partnership or a prebuilt live connector. We verify access, API limits, export quality, and implementation scope before promising an integration.",
+      "Usually, but we check before we promise. We look at what access your systems allow, how good the exports are and what the connection involves. When we name a product on this site, it doesn’t mean a partnership or a ready-made connection.",
   },
   {
-    question: "What does an engagement look like?",
+    question: "What does starting look like?",
     answer:
-      "We begin with one recurring workflow, its source systems, current work product, and review owner. The first proof runs beside the existing process and reconciles differences before anything replaces or publishes from it.",
+      "We start with one job your team repeats. The first version runs next to your current process so you can compare the two. Nothing is replaced until you’re satisfied with the differences.",
   },
   {
     question: "What does it cost?",
     answer:
-      "Engagements are scoped around the workflow, source systems, volume, and controls required. Pricing follows the analyst work and operational risk retired, not the number of users. We give you the number after we see the process.",
+      "It depends on the job, the systems involved, the volume and the checks you need. It isn’t priced per user. We give you the number after we’ve seen how the work is done today.",
   },
 ];

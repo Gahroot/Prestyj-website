@@ -47,7 +47,7 @@ export function CalcomInlineEmbed({
         hideEventTypeDetails: false,
         layout: "month_view",
         styles: {
-          branding: { brandColor: theme === "light" ? "#292a24" : "#7058e3" },
+          branding: { brandColor: theme === "light" ? "#0a0a0a" : "#7058e3" },
         },
       });
       cal("on", { action: "bookingSuccessfulV2", callback: onBooked });

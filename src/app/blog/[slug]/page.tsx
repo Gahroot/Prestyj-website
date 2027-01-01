@@ -223,7 +223,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <p className="mt-6 text-sm">By Nolan Grout</p>
             </header>
 
-            <div className="prose prose-lg prose-headings:font-[Georgia] prose-headings:text-foreground prose-p:text-muted-foreground prose-a:text-primary prose-strong:text-foreground mt-10 max-w-none">
+            <div className="prose prose-lg prose-pre:bg-foreground prose-pre:text-background prose-headings:font-heading prose-headings:font-extrabold prose-headings:tracking-tight prose-headings:text-foreground prose-p:text-muted-foreground prose-a:text-primary prose-strong:text-foreground mt-10 max-w-none">
               <MDXContent components={{ table: ArticleTable, h2: H2 }} />
             </div>
 

@@ -10,7 +10,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Prestyj about an institutional real estate workflow or existing engagement.",
+    "Tell Prestyj what your team still does by hand, ask about an existing project or send a question before you book a call.",
   alternates: { canonical: `${siteConfig.url}/contact` },
 };
 
@@ -21,7 +21,10 @@ export default function ContactPage(): React.ReactElement {
         <section className="editorial-split py-10 sm:py-16">
           <div>
             <EditorialPageHeader title="Tell us where the work gets stuck.">
-              <p>Name the workflow, the systems behind it, and the output your team needs back.</p>
+              <p>
+                Describe it in plain words. Please leave out client names, account numbers and
+                passwords. We’ll ask for what we need later.
+              </p>
             </EditorialPageHeader>
             <a
               href={`mailto:${siteConfig.email}`}
@@ -31,7 +34,7 @@ export default function ContactPage(): React.ReactElement {
             </a>
             <div className="mt-8">
               <Link href="/book-demo" className="editorial-text-link underline">
-                Book a workflow demo
+                Or book a time to talk
               </Link>
             </div>
           </div>

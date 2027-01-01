@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "Prestyj",
-  title: "Prestyj | AI Agents for Institutional Real Estate",
+  title: "Prestyj | Custom Software That Takes Manual Work Off Your Team",
   description:
-    "Prestyj builds and runs AI agents for real estate investment funds, commercial brokerages, and CRE owner-operators. Deal work, fund operations, investor reporting, portfolio intelligence, and origination, delivered as reviewed work product.",
+    "Prestyj builds and runs custom software and AI agents for firms trusted with other people's money, property or private information. Less chasing, checking, retyping and following up, on the systems they already have and by their own rules.",
   url: "https://prestyj.com",
   organizationId: "https://prestyj.com/#organization",
   websiteId: "https://prestyj.com/#website",
@@ -14,6 +14,10 @@ export const siteConfig = {
   foundingDate: "2026",
   sameAs: ["https://www.linkedin.com/company/prestyj/"],
   offerClusters: [
+    "Custom software for firms handling client money, property and private information",
+    "Custom AI agents",
+    "Custom AI connectors and MCP servers",
+    "Record reconciliation",
     "AI agents for real estate investment funds",
     "Institutional real estate AI",
     "Fund operations",

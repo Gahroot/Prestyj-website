@@ -93,10 +93,9 @@ export function AgentCallbackForm(): ReactElement {
         const messages = {
           invalid: "Check your phone number and consent, then try again.",
           "rate-limited": "Too many call requests. Please wait before trying again.",
-          unavailable:
-            "Phone calls are unavailable right now. Book a workflow demo with the team instead.",
+          unavailable: "Phone calls are unavailable right now. Book a call with the team instead.",
           uncertain:
-            "We could not confirm your request. It may still result in a call. Wait before trying again, or book a workflow demo.",
+            "We could not confirm your request. It may still result in a call. Wait before trying again, or book a call.",
         };
         setError(messages[response.reason]);
       }
@@ -104,7 +103,7 @@ export function AgentCallbackForm(): ReactElement {
       if (controller.signal.aborted) return;
       setSubmission("error");
       setError(
-        "We could not confirm your request. It may still result in a call. Wait before trying again, or book a workflow demo.",
+        "We could not confirm your request. It may still result in a call. Wait before trying again, or book a call.",
       );
     } finally {
       inFlight.current = false;
@@ -166,7 +165,7 @@ export function AgentCallbackForm(): ReactElement {
       <div aria-live="polite" role="status" className="text-muted-foreground text-sm leading-6">
         {availability === "loading" && "Checking call availability…"}
         {availability === "unavailable" &&
-          "Phone calls are unavailable right now. You can book a workflow demo with the team."}
+          "Phone calls are unavailable right now. You can book a call with the team."}
         {availability === "error" && "Call availability could not be checked. Please try again."}
         {submission === "submitting" && "Requesting your call…"}
         {submission === "accepted" &&

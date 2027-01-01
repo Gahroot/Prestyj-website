@@ -1,0 +1,161 @@
+.sample {
+  border: 2px solid var(--foreground);
+  background: var(--card);
+  color: var(--card-foreground);
+}
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 0.85rem clamp(1.25rem, 3vw, 2.5rem);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+.roles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem clamp(1.25rem, 3vw, 2.5rem);
+  border-bottom: 1px solid var(--border);
+  background: var(--muted);
+  color: var(--foreground);
+  font-size: 0.9375rem;
+}
+.roles > span {
+  margin-right: 0.5rem;
+}
+.roles button {
+  min-height: 44px;
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--foreground);
+  background: var(--background);
+  color: var(--foreground);
+  font-weight: 600;
+  cursor: pointer;
+}
+.roles button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.roles button[aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.answer {
+  display: grid;
+  gap: 1.5rem 4rem;
+  padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 3vw, 2.5rem);
+}
+.question {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.verdict {
+  margin-top: 0.75rem;
+  font-family: var(--font-archivo), sans-serif;
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.reason {
+  max-width: 36rem;
+  margin-top: 1rem;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+.fact {
+  align-self: end;
+}
+.fact h3,
+.follow h3 {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.fact p,
+.follow p {
+  margin-top: 0.35rem;
+  line-height: 1.55;
+}
+.sources {
+  display: grid;
+  border-block: 1px solid var(--border);
+  background: var(--muted);
+  color: var(--foreground);
+  padding: clamp(1rem, 3vw, 2.5rem);
+  gap: 1rem;
+}
+.source {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--card-foreground);
+  scroll-margin-top: 1rem;
+}
+.deciding {
+  border-color: var(--foreground);
+}
+.part {
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.source h3 {
+  margin-top: 0.25rem;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.meta {
+  margin-top: 0.25rem;
+  color: var(--muted-foreground);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+.source blockquote {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-document);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+.source mark {
+  padding-block: 0.1em;
+  background: var(--highlight);
+  color: var(--highlight-foreground);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.follow {
+  display: grid;
+  gap: 1.5rem 4rem;
+  padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 3vw, 2.5rem);
+}
+@media (min-width: 768px) {
+  .answer {
+    grid-template-columns: 1.5fr 1fr;
+  }
+  .sources {
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  }
+  .follow {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (forced-colors: active) {
+  .source mark {
+    background: Mark;
+    color: MarkText;
+  }
+}

@@ -1,5 +1,6 @@
 import { connectorRoutes } from "@/lib/connectors/site-map";
 import { customBuildRoutes } from "@/lib/custom-builds/site-map";
+import { examples, examplePath } from "@/lib/examples";
 import { audiences } from "@/lib/institutional/audiences";
 import { capabilities } from "@/lib/institutional/capabilities";
 import { researchArticles } from "@/lib/institutional/research";
@@ -7,6 +8,7 @@ import { researchArticles } from "@/lib/institutional/research";
 export const canonicalStaticRoutes = [
   "/",
   "/platform",
+  "/examples",
   "/results",
   "/pricing",
   "/about",
@@ -35,6 +37,7 @@ export const canonicalPublicRoutes = [
   ...canonicalStaticRoutes,
   ...canonicalCapabilityRoutes,
   ...canonicalAudienceRoutes,
+  ...examples.map((example) => examplePath(example.slug)),
   // Second offer: custom Claude connectors, MCP servers, and ChatGPT plugins for any business.
   ...connectorRoutes,
   // Third offer: custom AI agents, automation, and software for any business.

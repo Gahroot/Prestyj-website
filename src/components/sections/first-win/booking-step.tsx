@@ -47,7 +47,7 @@ export function BookingStep({ view, busy, act }: StepProps): ReactElement {
         theme: "light",
         hideEventTypeDetails: false,
         layout: "month_view",
-        styles: { branding: { brandColor: "#292a24" } },
+        styles: { branding: { brandColor: "#0a0a0a" } },
       });
       cal("on", { action: "bookingSuccessfulV2", callback: onBooked });
       return cal;

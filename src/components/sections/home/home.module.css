@@ -1,0 +1,273 @@
+.hero {
+  padding-block: clamp(2.5rem, 6vw, 5.5rem) clamp(3rem, 6vw, 5rem);
+}
+.hero h1 span {
+  display: block;
+}
+.heroGrid {
+  display: grid;
+  gap: 2.5rem;
+  margin-top: clamp(1.5rem, 3.5vw, 3rem);
+}
+.heroText p {
+  max-width: 34rem;
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+  line-height: 1.5;
+}
+.heroText p + p {
+  margin-top: 0.75rem;
+  color: var(--muted-foreground);
+}
+.said {
+  border-top: 1px solid var(--border);
+}
+.said a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 60px;
+  padding-block: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  font-size: clamp(1.0625rem, 1.6vw, 1.375rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+.said a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.said svg {
+  flex-shrink: 0;
+}
+
+.jobs {
+  display: grid;
+  gap: 1.5rem;
+}
+.jobList {
+  display: grid;
+  align-content: start;
+  border-top: 2px solid var(--foreground);
+}
+.jobList button {
+  display: block;
+  min-height: 56px;
+  padding: 0.9rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  cursor: pointer;
+}
+.jobList button:hover {
+  background: var(--muted);
+  color: var(--foreground);
+}
+.jobList button[aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.jobList strong {
+  display: block;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.jobPanel {
+  border: 2px solid var(--foreground);
+}
+.jobCompare {
+  display: grid;
+}
+.jobColumn {
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+}
+.jobColumn + .jobColumn {
+  border-top: 1px solid var(--border);
+}
+.jobColumn li {
+  padding-block: 0.8rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.jobColumn li:last-child {
+  border-bottom: 0;
+}
+.byHand li {
+  color: var(--muted-foreground);
+}
+.owner {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+}
+.person {
+  font-weight: 600;
+}
+.person .owner {
+  color: var(--foreground);
+}
+.result {
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  border-top: 2px solid var(--foreground);
+  background: var(--muted);
+  color: var(--foreground);
+}
+.result dl {
+  margin-block: 1rem;
+  border-top: 1px solid var(--foreground);
+}
+.result dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.15rem 1.5rem;
+  padding-block: 0.65rem;
+  border-bottom: 1px solid var(--border);
+}
+.result dd {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.flag dt,
+.flag dd {
+  font-weight: 700;
+}
+.relief {
+  margin-top: 1.25rem;
+  font-family: var(--font-archivo), sans-serif;
+  font-size: clamp(1.375rem, 2.4vw, 2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.rules {
+  display: grid;
+  gap: 0;
+  border-top: 2px solid var(--foreground);
+}
+.rules > * {
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.rules h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.rules p {
+  margin-top: 0.5rem;
+  color: var(--muted-foreground);
+  line-height: 1.6;
+}
+.rowLink {
+  display: grid;
+  gap: 0.35rem 2rem;
+  align-items: center;
+  padding-block: 1.4rem;
+  border-bottom: 1px solid var(--border);
+}
+.rowLink strong {
+  font-family: var(--font-archivo), sans-serif;
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.rowLink > span {
+  color: var(--muted-foreground);
+  line-height: 1.5;
+}
+.rowLink:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.rowLink svg {
+  display: none;
+}
+
+.faq details {
+  border-bottom: 1px solid var(--border);
+}
+.faq details:first-child {
+  border-top: 2px solid var(--foreground);
+}
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 60px;
+  padding-block: 1rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.35;
+  list-style: none;
+  cursor: pointer;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.faq summary svg {
+  flex-shrink: 0;
+  transition: transform 160ms;
+}
+.faq details[open] summary svg {
+  transform: rotate(45deg);
+}
+.faq details > p {
+  max-width: 44rem;
+  padding-bottom: 1.5rem;
+  color: var(--muted-foreground);
+  line-height: 1.65;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq summary svg {
+    transition: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .jobCompare {
+    grid-template-columns: 1fr 1fr;
+  }
+  .jobColumn + .jobColumn {
+    border-top: 0;
+    border-left: 1px solid var(--border);
+  }
+  .rowLink {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) auto;
+  }
+  .rowLink svg {
+    display: block;
+  }
+  .rules {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+  .rules > * {
+    border-bottom: 0;
+  }
+}
+@media (min-width: 1024px) {
+  .heroGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+  }
+  .jobs {
+    grid-template-columns: 19rem minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+  .twoUp {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 5rem;
+  }
+}

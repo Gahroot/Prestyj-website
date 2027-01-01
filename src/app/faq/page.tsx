@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 
 import { pageMetadata } from "@/components/seo/page-metadata";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 
+import { ClosingCall } from "@/components/sections/closing-call";
 import { EditorialShell } from "@/components/layout/editorial-shell";
 import { EditorialPageHeader } from "@/components/layout/editorial-page-header";
 import { FAQJsonLd } from "@/components/seo/json-ld";
@@ -13,13 +12,12 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Button } from "@/components/ui/button";
 import { homepageFaqs } from "@/lib/homepage-faq-data";
 
 export const metadata: Metadata = pageMetadata({
-  title: "AI Agents for Real Estate: Frequently Asked Questions",
+  title: "Frequently Asked Questions",
   description:
-    "Answers about Prestyj's institutional real estate AI agents, data boundaries, source evidence, review gates, integrations, deployment, and engagement scope.",
+    "What Prestyj does, who it helps, where your data lives, what happens when the AI doesn't know, how it works with your software and what it costs.",
   path: "/faq",
 });
 
@@ -28,9 +26,9 @@ export default function FAQPage() {
     <>
       <FAQJsonLd faqs={homepageFaqs} />
       <EditorialShell>
-        <main id="main-content" className="editorial-inner">
+        <main id="main-content" className="editorial-inner pb-0!">
           <div className="editorial-rail">
-            <EditorialPageHeader title="The questions that matter before a workflow moves." />
+            <EditorialPageHeader title="Fair questions before you trust us with the work." />
           </div>
 
           <section className="border-b pb-12">
@@ -50,18 +48,7 @@ export default function FAQPage() {
             </div>
           </section>
 
-          <section className="py-12 sm:py-16">
-            <div className="editorial-rail flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-              <h2 className="font-heading max-w-3xl text-3xl font-bold tracking-tight sm:text-4xl">
-                Bring the question and the workflow behind it.
-              </h2>
-              <Button size="lg" asChild>
-                <Link href="/book-demo">
-                  Book a workflow demo <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
-            </div>
-          </section>
+          <ClosingCall title="Still have a question?" ctaId="page-end:faq" />
         </main>
       </EditorialShell>
     </>

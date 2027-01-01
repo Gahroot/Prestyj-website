@@ -43,6 +43,7 @@ export function bookingNotes(data: QualificationData, service: string | null): s
   const svc = getBookableService(service);
   const lines = [
     svc ? `Service: ${svc.label}` : null,
+    data.question ? `Question: ${data.question}` : null,
     data.workflow ? `Workflow: ${getCapability(data.workflow)?.navLabel ?? data.workflow}` : null,
   ];
   return lines.filter(Boolean).join("\n");
@@ -63,11 +64,11 @@ const CalcomInlineEmbed = dynamic(
   },
 );
 
-const BRING_REAL_ESTATE = [
-  "One recurring workflow your team carries by hand",
-  "The systems and files the answer comes from",
-  "The person who reviews the finished work",
-  "What goes wrong, waits, or gets rebuilt today",
+const BRING_QUESTION = [
+  "One job your team repeats, or one question that takes too long to answer",
+  "Where the answer lives today: which systems, files or people",
+  "Who checks the result before it goes out",
+  "An example with the names taken out, if you have one",
 ];
 const BRING_BUILD = [
   "The task or process you want the AI to handle",
@@ -113,18 +114,23 @@ export function BookDemoClient({
         notes: bookingNotes(submission.data, serviceSlug),
       }
     : {};
-  const bring = svc ? BRING_BUILD : BRING_REAL_ESTATE;
+  // Analytics can record clicked link addresses, so this link leaves the visitor's question out.
+  // The team already has it from the demo request.
+  const fallbackPrefill = submission
+    ? { ...prefill, notes: bookingNotes({ ...submission.data, question: undefined }, serviceSlug) }
+    : {};
+  const bring = svc ? BRING_BUILD : BRING_QUESTION;
 
   return (
     <div className="grid items-start gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
       <div className="booking-details order-2 lg:order-1">
-        <h2 className="font-heading text-2xl font-bold">A useful first conversation</h2>
+        <h2 className="font-heading text-2xl font-bold">What to expect</h2>
         <p className="text-muted-foreground mt-4 max-w-md text-sm leading-7">
           {svc
             ? "Together, we’ll pin down what the build should do, which systems it connects to, and who signs off on the result."
-            : "Together, we’ll identify the work to complete, what a good result looks like, and where human review belongs."}
+            : "We talk through how the work gets done today and where it gets stuck. You leave knowing whether we can help, and what a first version would look like."}
         </p>
-        <h3 className="mt-8 text-sm font-medium">What to bring</h3>
+        <h3 className="mt-8 text-sm font-medium">Helpful to have</h3>
         <ul className="mt-6 space-y-4 text-sm">
           {bring.map((item) => (
             <li key={item} className="flex gap-3">
@@ -134,8 +140,8 @@ export function BookDemoClient({
           ))}
         </ul>
         <p className="text-muted-foreground mt-8 text-sm leading-6">
-          We will not force an AI use case. If the work is not ready or valuable enough to automate
-          safely, we will say so.
+          Please don’t send private records or passwords. If this isn’t something we should build,
+          we’ll tell you.
         </p>
       </div>
 
@@ -160,7 +166,7 @@ export function BookDemoClient({
             <p className="text-muted-foreground mt-5 text-sm leading-6">
               Calendar not loading?{" "}
               <a
-                href={calBookingUrl(prefill, submission?.params ?? {})}
+                href={calBookingUrl(fallbackPrefill, submission?.params ?? {})}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline underline-offset-4"
@@ -176,10 +182,10 @@ export function BookDemoClient({
           </>
         ) : (
           <>
-            <h2 className="font-heading text-2xl font-bold">Let’s find a time.</h2>
+            <h2 className="font-heading text-2xl font-bold">Tell us a little, then pick a time.</h2>
             <p className="text-muted-foreground mt-2 mb-6 text-sm leading-6">
-              A few quick answers route your request to the right person. The calendar opens as soon
-              as you continue. No automated call or marketing text is triggered.
+              The calendar opens as soon as you continue. You won’t get an automated call or a
+              marketing text.
             </p>
             <QualificationForm
               onComplete={handleComplete}

@@ -1,8 +1,8 @@
-import { EditorialFinalCta } from "@/components/sections/institutional/editorial-close";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
+import { ClosingCall } from "@/components/sections/closing-call";
 import { EditorialShell } from "@/components/layout/editorial-shell";
 import { EditorialPageHeader } from "@/components/layout/editorial-page-header";
 import { SafeJsonLd } from "@/components/seo/safe-json-ld";
@@ -59,13 +59,13 @@ export default function BlogPage(): React.ReactElement {
         }}
       />
       <EditorialShell>
-        <main id="main-content" className="editorial-inner">
+        <main id="main-content" className="editorial-inner pb-0!">
           <section className="border-b">
             <div className="editorial-rail">
-              <EditorialPageHeader title="The operating details behind institutional agents.">
+              <EditorialPageHeader title="How the work actually gets done.">
                 <p>
-                  Source authority, exception queues, review ownership, data boundaries, and the
-                  work product that comes out the other side.
+                  Practical guides for real estate firms, and for any business connecting AI to its
+                  own systems. Which record to trust, who checks the work, and what can go wrong.
                 </p>
               </EditorialPageHeader>
             </div>
@@ -82,7 +82,7 @@ export default function BlogPage(): React.ReactElement {
                     >
                       <span className="text-muted-foreground text-sm">{article.category}</span>
                       <span>
-                        <strong className="block font-[Georgia] text-2xl font-normal">
+                        <strong className="font-heading block text-2xl font-extrabold tracking-tight">
                           {article.title}
                         </strong>
                         <span className="text-muted-foreground mt-2 block text-sm leading-6">
@@ -96,7 +96,7 @@ export default function BlogPage(): React.ReactElement {
               </ul>
             </div>
           </section>
-          <EditorialFinalCta ctaId="page-end:blog" />
+          <ClosingCall title="What’s your team still doing by hand?" ctaId="page-end:blog" />
         </main>
       </EditorialShell>
     </>

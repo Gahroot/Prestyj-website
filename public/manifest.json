@@ -1,11 +1,11 @@
 {
-  "name": "Prestyj Institutional Real Estate AI Agents",
+  "name": "Prestyj",
   "short_name": "Prestyj",
-  "description": "AI agents for real estate investment funds, commercial brokerages, and CRE owner-operators.",
+  "description": "Custom software that takes the chasing, checking and retyping off firms trusted with other people's money, property or private information.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0a0a",
-  "theme_color": "#0a0a0a",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "orientation": "portrait-primary",
   "icons": [
     {
@@ -25,7 +25,10 @@
       "purpose": "maskable"
     }
   ],
-  "categories": ["business", "productivity"],
+  "categories": [
+    "business",
+    "productivity"
+  ],
   "lang": "en",
   "dir": "ltr"
 }

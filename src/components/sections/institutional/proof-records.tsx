@@ -1,5 +1,6 @@
+import Link from "next/link";
 import type { ReactElement } from "react";
-import { Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 
 import { proofRecords } from "@/lib/institutional/proof";
 import { cn } from "@/lib/utils";
@@ -8,17 +9,15 @@ export function ProofRecords({ compact = false }: { compact?: boolean }): ReactE
   const records = compact ? proofRecords.slice(0, 3) : proofRecords;
 
   return (
-    <section aria-labelledby="proof-title" className="border-b py-12 sm:py-16">
+    <section aria-labelledby="proof-title" className="editorial-section">
       <div className="editorial-rail">
         <div className="grid gap-8 border-b pb-10 lg:grid-cols-[0.75fr_1.25fr]">
-          <h2
-            id="proof-title"
-            className="font-heading text-3xl font-bold tracking-tight sm:text-4xl"
-          >
-            Work records
+          <h2 id="proof-title" className="editorial-title">
+            {compact ? "Work we’ve built." : "Four systems, four kinds of work."}
           </h2>
           <p className="text-muted-foreground max-w-2xl text-lg leading-8">
-            Each record is anonymized and labeled by its actual stage.
+            Real projects. Client names are removed, and each one is labeled by whether it’s running
+            today.
           </p>
         </div>
 
@@ -55,6 +54,11 @@ export function ProofRecords({ compact = false }: { compact?: boolean }): ReactE
             </li>
           ))}
         </ul>
+        {compact ? (
+          <Link href="/results" className="editorial-text-link mt-4">
+            See all our work <ArrowRight size={18} aria-hidden="true" />
+          </Link>
+        ) : null}
       </div>
     </section>
   );

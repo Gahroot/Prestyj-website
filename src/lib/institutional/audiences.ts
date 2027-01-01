@@ -1,6 +1,11 @@
 import type { CapabilitySlug } from "@/lib/institutional/capabilities";
 
-export type AudienceSlug = "investment-funds" | "commercial-brokerages" | "owner-operators";
+export type AudienceSlug =
+  | "investment-funds"
+  | "commercial-brokerages"
+  | "owner-operators"
+  | "family-offices"
+  | "client-operations";
 
 export type Audience = {
   slug: AudienceSlug;
@@ -12,6 +17,10 @@ export type Audience = {
   outcomes: readonly string[];
   capabilities: readonly CapabilitySlug[];
   systems: readonly string[];
+  /** Builds outside real estate that fit this audience. */
+  builds?: readonly Readonly<{ href: string; label: string; description: string }>[];
+  /** Sample answer shown on the page. */
+  exampleSlug: string;
   cta: string;
 };
 
@@ -49,7 +58,8 @@ export const audiences: readonly Audience[] = [
       "Investor portal",
       "Bank feeds",
     ],
-    cta: "Bring us the workflow that breaks every quarter.",
+    exampleSlug: "statement-to-adviser",
+    cta: "Bring us the question that slows down every quarter.",
   },
   {
     slug: "commercial-brokerages",
@@ -79,15 +89,16 @@ export const audiences: readonly Audience[] = [
       "Email",
       "Approved property materials",
     ],
-    cta: "Bring us one listing's inbound and handoff process.",
+    exampleSlug: "release-client-report",
+    cta: "Bring us one listing and what happens when someone calls about it.",
   },
   {
     slug: "owner-operators",
-    navLabel: "Owner-operators",
+    navLabel: "Property operators",
     searchTitle: "AI Agents for CRE Owner-Operators",
-    title: "Your portfolio should answer like one business.",
+    title: "One property question shouldn’t take three people to answer.",
     description:
-      "For CRE owner-operators whose property, lease, debt, operating, and investor data has outgrown the spreadsheet joining it together.",
+      "For commercial real estate owners and operators whose property, lease, debt and owner records have outgrown the spreadsheet joining them together.",
     recognized: [
       "The model and the property system disagree at the worst possible moment.",
       "Lease and debt questions start with a request to three departments.",
@@ -114,7 +125,97 @@ export const audiences: readonly Audience[] = [
       "Bank feeds",
       "Owner reports",
     ],
-    cta: "Bring us the portfolio question nobody can answer quickly.",
+    exampleSlug: "roof-replacement",
+    cta: "Bring us the property question nobody can answer quickly.",
+  },
+  {
+    slug: "family-offices",
+    navLabel: "Family offices",
+    searchTitle: "Custom Software for Family Offices",
+    title: "The family trusts you to get it right. Your files don’t make it easy.",
+    description:
+      "For family offices that answer for a family’s money, property and privacy across banks, advisers, entities and years of paperwork.",
+    recognized: [
+      "One person knows which adviser is allowed to see what.",
+      "The quarterly picture means logging in to every bank and retyping the balances.",
+      "A permission expired, and nobody noticed until someone asked.",
+      "The family asks a simple question. The answer takes three days of searching.",
+    ],
+    outcomes: [
+      "Know who may see a document before it’s sent.",
+      "See every account in one place, with the date each balance was taken.",
+      "Hear about an expiring permission while there’s still time to renew it.",
+      "Answer the family with the document behind the answer.",
+    ],
+    capabilities: [],
+    systems: [
+      "Bank and custodian statements",
+      "Accounting",
+      "Entity and trust documents",
+      "Adviser permissions",
+      "Email",
+    ],
+    builds: [
+      {
+        href: "/custom-software-development",
+        label: "Custom software",
+        description: "One place to ask, check and approve, built around how your office works.",
+      },
+      {
+        href: "/custom-ai-agents",
+        label: "Custom AI agents",
+        description: "Recurring work prepared for a named person to review.",
+      },
+      {
+        href: "/custom-mcp-servers",
+        label: "Secure connections to your records",
+        description: "Let approved AI tools read your systems with each person’s own permissions.",
+      },
+    ],
+    exampleSlug: "statement-to-adviser",
+    cta: "Bring us a question your office answers from memory.",
+  },
+  {
+    slug: "client-operations",
+    navLabel: "Client operations",
+    searchTitle: "Custom Software for Client Operations Teams",
+    title: "Every client has different rules. Your team keeps them in their heads.",
+    description:
+      "For firms that handle sensitive work for clients, where sending the wrong thing, to the wrong person, at the wrong time has consequences.",
+    recognized: [
+      "The exception is in an email from last year. One colleague remembers it.",
+      "The same client details go into three systems.",
+      "A finished report waits because nobody knows whose approval is missing.",
+      "You check everything twice, because once it went out wrong.",
+    ],
+    outcomes: [
+      "See each client’s rules when the work is being done, not afterward.",
+      "Enter a client’s details once.",
+      "Know exactly whose approval is missing.",
+      "Show what was released, who approved it and why.",
+    ],
+    capabilities: [],
+    systems: ["Client records", "Document storage", "Email", "Billing", "Project tracking"],
+    builds: [
+      {
+        href: "/ai-operations-agents",
+        label: "AI operations agents",
+        description: "Intake, checking and follow-up, with exceptions sent to a person.",
+      },
+      {
+        href: "/custom-software-development",
+        label: "Custom software",
+        description: "Client-specific rules and approvals built into the work itself.",
+      },
+      {
+        href: "/connectors",
+        label: "AI connectors",
+        description:
+          "Connect Claude or ChatGPT to the systems you already use, with access controls.",
+      },
+    ],
+    exampleSlug: "release-client-report",
+    cta: "Bring us the client rule everyone is afraid to forget.",
   },
 ] as const;
 

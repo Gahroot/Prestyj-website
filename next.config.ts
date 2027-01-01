@@ -115,6 +115,8 @@ const nextConfig: NextConfig = {
 
     return [
       ...archivedArticleRedirects,
+      // Lease billing offer: withdrawn before launch, but links to it may have been shared.
+      { source: "/three-tenants", destination: "/for/owner-operators", permanent: false },
       ...legacyRedirects.map(([source, destination]) => ({
         source,
         destination,

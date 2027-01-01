@@ -14,8 +14,11 @@ describe("institutional search targets", () => {
     const titles = [...capabilities, ...audiences].map((item) => item.searchTitle);
     expect(new Set(titles).size).toBe(titles.length);
     for (const title of titles) {
-      expect(title).toMatch(/AI/);
-      expect(title).toMatch(/Real Estate|CRE/);
+      // Family office and client operations pages deliberately reach beyond real estate.
+      if (!/Family Offices|Client Operations/.test(title)) {
+        expect(title).toMatch(/AI/);
+        expect(title).toMatch(/Real Estate|CRE/);
+      }
       // The root layout appends the brand once; children must not append it again.
       expect(title).not.toContain("Prestyj");
     }

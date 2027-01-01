@@ -1,20 +1,22 @@
 # Prestyj
 
-AI agents built and run for institutional real estate. The public site serves real estate investment funds from $500M AUM, commercial brokerages, and CRE owner-operators.
+Custom software, including AI agents, that takes unnecessary manual work off established firms. The public site speaks to firms trusted with other people's money, property or private information: property operators, investment firms, family offices, client operations teams and commercial brokerages.
 
-## Positioning
+## Positioning (approved January 2027)
 
-**One lane:** Reviewed deal, fund, investor, portfolio, and origination work from the systems a real estate firm already runs.
+**Lead with the manual work, not the technology:** chasing numbers, reconciling records that disagree, entering data twice, following up on unfinished work. The homepage line is "You bought the software. Your team still does the work by hand."
 
-**What we say:** "AI agents for institutional real estate" / "finished work product" / "source attached" / "controlled by your review rules"
+**Then prove it:** complete made-up examples that show the short answer, the rule behind it, the dated source passage, what is unsure and who acts next. Data in `src/lib/manual-work.ts` and `src/lib/examples.ts`.
 
-**What we don't say:** "service businesses" / "realtors" / "custom AI" / "AI automation" / "internal tools" / "coding agents" / "desktop AI" / commodity monthly SaaS pricing
+**What we say:** plain words an operator would use with a colleague. Your systems stay. Your rules decide. A named person approves. Main button: "Bring us a question" (`/book-demo`).
 
-**Core offer:** Prestyj builds and operates defined AI workflows above the system of record. Engagements are scoped per workflow, source systems, volume, and control requirements.
+**What we don't say:** hiring or headcount replacement, seat-based SaaS pricing, invented clients, results or prices, or anything implying only institutional real estate qualifies. Technical terms belong on the connector and custom-build pages.
+
+**Real estate depth stays:** `/capabilities/*`, the real estate `/for/*` pages and the articles keep their specific vocabulary and search intent.
 
 **Second offer: AI connectors for any business (approved October 2026).** Prestyj also builds, hosts, and maintains custom Claude connectors, custom MCP servers, and custom ChatGPT plugins for businesses in any industry. This lane lives only on `/connectors`, `/connectors/[slug]` guides, and the four service pages (`/custom-claude-connectors`, `/done-for-you-claude-connectors`, `/custom-mcp-servers`, `/custom-chatgpt-plugins`). Data in `src/lib/connectors/`, components in `src/components/sections/connectors/`. The institutional vocabulary rules above apply to the real estate pages, not to this lane. Proof here comes from Prestyj's own MCP builds, client names withheld; never invent clients, metrics, prices, or timelines. CTA is `/book-demo`.
 
-**Third offer: custom AI builds for any business (approved October 2026).** Prestyj also builds and runs custom AI agents for sales, marketing, and operations, enterprise AI automation, and custom software around AI workflows, for businesses in any industry. This lane lives only on `/custom-ai-agents` (hub), `/ai-sales-agents`, `/ai-marketing-agents`, `/ai-operations-agents`, `/enterprise-ai-automation`, and `/custom-software-development`. Data in `src/lib/custom-builds/`, components in `src/components/sections/custom-builds/`. The institutional vocabulary rules apply to the real estate pages, not to this lane; the homepage stays institutional real estate. Proof comes only from `src/lib/connectors/reference-builds.ts` and the open-source `mcp-connector-check`, labelled "Built and tested by Prestyj. Client names withheld."; examples are labelled as what can be built, never case studies. Never invent clients, metrics, prices, or timelines. CTA is `/book-demo?service=<slug>`.
+**Third offer: custom AI builds for any business (approved October 2026).** Prestyj also builds and runs custom AI agents for sales, marketing, and operations, enterprise AI automation, and custom software around AI workflows, for businesses in any industry. This lane lives only on `/custom-ai-agents` (hub), `/ai-sales-agents`, `/ai-marketing-agents`, `/ai-operations-agents`, `/enterprise-ai-automation`, and `/custom-software-development`. Data in `src/lib/custom-builds/`, components in `src/components/sections/custom-builds/`. The institutional vocabulary rules apply to the real estate pages, not to this lane; the homepage leads with everyday manual work and links here. Proof comes only from `src/lib/connectors/reference-builds.ts` and the open-source `mcp-connector-check`, labelled "Built and tested by Prestyj. Client names withheld."; examples are labelled as what can be built, never case studies. Never invent clients, metrics, prices, or timelines. CTA is `/book-demo?service=<slug>`.
 
 **See:** `src/lib/positioning.ts`, `src/lib/institutional/`, and `DESIGN.md` for canonical vocabulary and design rules. See `roadmap.md` for milestones, proof standards, and release gates.
 

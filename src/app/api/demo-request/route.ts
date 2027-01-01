@@ -30,6 +30,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
   const { data, attribution } = parsed.data;
   const notes = [
     "Demo request (/book-demo)",
+    data.question ? `Question: ${data.question}` : null,
     data.workflow ? `Workflow: ${data.workflow}` : null,
     ...Object.entries(attribution).map(([key, value]) => `${key}: ${value}`),
   ]

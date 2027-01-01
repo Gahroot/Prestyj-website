@@ -2,50 +2,31 @@
 
 ## Product direction
 
-Prestyj is an institutional B2B marketing and research site for real estate investment funds from $500M AUM, commercial brokerages, and CRE owner-operators.
+Approved January 2027. Visitors should recognize their own manual work within five seconds, inspect a complete example without signing up, then bring one question to a conversation. Positioning rules live in `CLAUDE.md`. Dated sections further down record earlier work and do not override this one.
 
-The site sells finished work products, not AI features or software seats. The primary conversion is **Book a workflow demo** with one recurring workflow, its source systems, and its review owner.
+## Identity
 
-## Design read
+- **Logo:** the 230 + 77 masters in `public/brand`. Use `Wordmark` or `BrandMark` from `src/components/brand/logo.tsx`. Never redraw, stretch, recolor beyond black or white, or set body text in Gothic lettering. Use the P alone only for compact placements. Write "Prestyj" in prose.
+- **Color:** black and white. Header, hero, closing call and footer are black bands using the `.on-black` class, which remaps the semantic tokens. Green, amber and red are for status and errors only.
+- **Highlighter:** `--highlight` marks only the sentence in a document that decides an answer. Never use it as decoration.
+- **Type:** Archivo for headings, Inter for reading and controls, Georgia (`--font-document`) only inside sample documents.
+- **Shape:** hairline rules, 2px corners, no shadows, gradients, glass or hover lift.
 
-- **Audience:** Partners, COOs, CFOs, fund accounting, investor relations, deal teams, asset managers, and brokerage leaders.
-- **Single job:** Make a senior operator recognize work they already carry, understand its controls, and request a scoped proof.
-- **Decision risk:** High. Claims must be attributable, staged honestly, and explicit about human review.
-- **Content:** Outcome first, then source, action, review gate, and delivered work product.
-- **Platform:** Next.js App Router, responsive web, keyboard and touch, WCAG 2.2 AA as the engineering floor.
+## Rules
 
-## Evidence
-
-- The user supplied Hebbia Max as the positioning reference. The relevant pattern is work-language such as building models and shipping decks, not imitation of its visual treatment.
-- The approved light homepage is the visual source of truth. Retain shadcn/Radix primitives and Lucide icons.
-- Sanity-style platform hierarchy supports capability, system detail, and proof without becoming a feature catalog.
-- Apple-style restraint supports one claim, one artifact, and one next action per section.
-
-## Thesis
-
-The shared visual device is an **evidence ledger**. Every capability can be read as:
-
-1. source system;
-2. agent action;
-3. human review;
-4. finished work product.
-
-The layout resembles a controlled work record rather than a generic AI landing page. Borders, spacing, and typography carry hierarchy. Ink-filled primary actions lead; violet is reserved for evidence and interactive cues.
-
-## Tokens and craft
-
-- Reuse `background`, `foreground`, `card`, `border`, `muted-foreground`, `primary`, `ring`, and existing status tokens from `globals.css`.
-- Use the existing Georgia display stack for editorial headings and Inter for UI/body copy. No new fonts.
-- Warm paper `#faf9f6`, ink `#292a24`, white controls, quiet rules, and visible focus define the public default. Semantic tokens also cover portals and overscroll.
-- Reuse `EditorialShell` once per page and its 76rem content rail and responsive gutters. Narrow reading measures sit inside that rail.
-- Prefer square or lightly rounded bordered records over glass, glow, pills, and floating cards.
-- No autoplay content. Motion is user-triggered and short, with reduced-motion behavior.
-- No generated em dashes in interface copy.
-- No emoji UI, mixed icon sets, fake terminals, invented metrics, or generic hover lift.
+- Use semantic tokens from `globals.css`. No literal colors in components, except where an image renderer or third-party embed needs them.
+- Use `EditorialShell` once per page, `editorial-rail` for width and `ClosingCall` to end a page.
+- Label every sample as made up. Label real work by status, with client names removed.
+- A withheld view must not contain the protected facts, excerpts or file names.
+- The booking question goes to the booking and the team. Keep it out of analytics and out of clickable URLs.
+- Motion is user-triggered, short and off under reduced motion. WCAG 2.2 AA is the floor.
+- No emoji, mixed icon sets, fake terminals, invented metrics or generated em dashes.
 
 ## Canonical components
 
-- `DealHero`: left-aligned institutional position and qualification facts.
+- `Hero`, `ManualWork`: homepage recognition and the four everyday jobs. Each job has a shareable `#hash`.
+- `SampleAnswer`, `ExampleList`: complete sample answers, also at `/examples/[slug]`.
+- `ClosingCall`: the closing invitation on every page.
 - `EvidenceLedger`: capability index in the buyer's vocabulary.
 - `ControlledWork`: source to agent to review to work-product sequence.
 - `ProofRecords`: anonymized, stage-labeled project evidence.

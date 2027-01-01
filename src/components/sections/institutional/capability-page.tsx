@@ -36,7 +36,7 @@ export function CapabilityPage({ capability }: { capability: Capability }): Reac
                       href={bookDemoHref(capability.slug)}
                       {...ctaDataProps(`capability-hero:${capability.slug}`)}
                     >
-                      Book a workflow demo <ArrowUpRight aria-hidden="true" />
+                      Bring us a question <ArrowUpRight aria-hidden="true" />
                     </Link>
                   </Button>
                   <a href="#workflow" className="editorial-text-link">
@@ -160,10 +160,10 @@ export function CapabilityPage({ capability }: { capability: Capability }): Reac
           <div className={`editorial-rail ${styles.closing}`}>
             <div>
               <h2 id="next-step-title" className={styles.sectionHeading}>
-                Bring us this workflow.
+                Does your team still do this by hand?
               </h2>
               <p className={styles.sectionIntro}>
-                Show us the source systems, the current work product, and the person who reviews it.
+                Tell us where it gets stuck. An example with the names taken out is enough to start.
               </p>
             </div>
             <Button size="lg" asChild>
@@ -171,7 +171,7 @@ export function CapabilityPage({ capability }: { capability: Capability }): Reac
                 href={bookDemoHref(capability.slug)}
                 {...ctaDataProps(`page-end:capability:${capability.slug}`)}
               >
-                Book a workflow demo <ArrowUpRight aria-hidden="true" />
+                Bring us a question <ArrowUpRight aria-hidden="true" />
               </Link>
             </Button>
           </div>

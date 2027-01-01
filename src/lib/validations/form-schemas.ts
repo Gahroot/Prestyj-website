@@ -1,6 +1,11 @@
 import z from "zod";
 
-import { AUM_BANDS, COMPANY_SIZES, FIRM_TYPES } from "@/lib/attribution/qualification";
+import {
+  AUM_BANDS,
+  COMPANY_SIZES,
+  FIRM_TYPES,
+  asksCompanySize,
+} from "@/lib/attribution/qualification";
 import { capabilities } from "@/lib/institutional/capabilities";
 
 const firmTypeValues = FIRM_TYPES.map((type) => type.value) as [
@@ -35,13 +40,15 @@ export const qualificationFormSchema = z
     firmType: z.enum(firmTypeValues, { message: "Choose your firm type" }),
     aumBand: z.enum(aumBandValues).optional(),
     companySize: z.enum(companySizeValues).optional(),
+    /** Plain-language question. Goes to the booking and the team, never to analytics. */
+    question: z.string().trim().max(1000, "Keep it under 1,000 characters").optional(),
     workflow: z.string().refine((val) => val === "" || capabilities.some((c) => c.slug === val)),
   })
   .refine((data) => data.firmType !== "fund" || Boolean(data.aumBand), {
     message: "Choose assets under management",
     path: ["aumBand"],
   })
-  .refine((data) => data.firmType !== "other" || Boolean(data.companySize), {
+  .refine((data) => !asksCompanySize(data.firmType) || Boolean(data.companySize), {
     message: "Choose company size",
     path: ["companySize"],
   });

@@ -239,7 +239,7 @@ export function ServiceJsonLd() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Prestyj AI Agents for Real Estate Funds & Brokerages",
+    name: "Prestyj Custom Software and AI Agents",
     description: siteConfig.description,
     provider: {
       "@type": "Organization",
@@ -250,12 +250,16 @@ export function ServiceJsonLd() {
     areaServed: "United States",
     audience: {
       "@type": "Audience",
-      audienceType: "Real estate investment funds, commercial brokerages, and CRE operators",
+      audienceType:
+        "Investment firms, property operators, family offices, commercial brokerages, and client operations teams",
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "AI Agent Services",
       itemListElement: [
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom Software" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom AI Agents" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom AI Connectors" } },
         { "@type": "Offer", itemOffered: { "@type": "Service", name: "Fund Operations Agents" } },
         {
           "@type": "Offer",
