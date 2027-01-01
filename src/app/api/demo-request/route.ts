@@ -14,7 +14,8 @@ const bodySchema = z.object({
 
 /**
  * Records a /book-demo qualification as a CRM lead, so visitors who qualify but
- * do not finish booking are not lost. Never triggers an automated call or text.
+ * do not finish booking are not lost. Uses the contact path, which alerts the team and
+ * never calls or texts. Not /demo/leads: that one needs a phone number and calls new leads.
  */
 export async function POST(request: NextRequest): Promise<NextResponse> {
   let raw: unknown;
@@ -36,17 +37,15 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     .join("\n");
 
   try {
-    const response = await fetch(`${API_BASE_URL}/api/v1/p/demo/leads`, {
+    const response = await fetch(`${API_BASE_URL}/api/v1/p/demo/contact`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        first_name: data.firstName.split(" ")[0] ?? data.firstName,
-        last_name: data.firstName.split(" ").slice(1).join(" ") || undefined,
+        name: data.firstName.slice(0, 200),
         email: data.email,
-        notes,
-        source: "institutional-book-demo",
-        trigger_call: false,
-        trigger_text: false,
+        phone_number: null,
+        message: notes.slice(0, 4000),
+        page: "prestyj.com/book-demo",
       }),
       signal: AbortSignal.timeout(10_000),
     });
