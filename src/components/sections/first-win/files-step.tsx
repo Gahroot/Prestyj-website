@@ -1,7 +1,14 @@
 "use client";
 
-import { useRef, useState, type FormEvent, type ReactElement } from "react";
-import { Plus, X } from "lucide-react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type DragEvent,
+  type FormEvent,
+  type ReactElement,
+} from "react";
+import { FileText, Plus, Upload, X } from "lucide-react";
 
 import {
   Muted,
@@ -10,7 +17,8 @@ import {
   TextField,
   type StepProps,
 } from "@/components/sections/first-win/parts";
-import { Button } from "@/components/ui/button";
+import styles from "@/components/sections/first-win/first-win.module.css";
+import { Button, buttonVariants } from "@/components/ui/button";
 import type { Brief } from "@/lib/first-win/brief-schema";
 import {
   FILE_ACCEPT,
@@ -19,6 +27,7 @@ import {
   MAX_FILE_BYTES,
   MAX_FILES,
 } from "@/lib/first-win/file-rules";
+import { cn } from "@/lib/utils";
 
 const EXPORTS = ["Excel or CSV", "PDF only", "Excel, CSV and PDF", "Not sure"] as const;
 const ROLES = [
@@ -140,151 +149,239 @@ function fileSize(bytes: number): string {
     : `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
 }
 
-function UploadPart({ view, busy, act, onBack }: StepProps & { onBack: () => void }): ReactElement {
-  const [consent, setConsent] = useState(view.files.length > 0);
-  const [error, setError] = useState("");
-  const full = view.files.length >= MAX_FILES;
+function problemWith(file: File): string | null {
+  if (!fileExtension(file.name)) return `${file.name}: ${FILE_TYPE_ERROR}`;
+  if (file.size > MAX_FILE_BYTES) {
+    return `${file.name} is over 4 MB. Try a shorter date range or one client.`;
+  }
+  return file.size === 0 ? `${file.name} is empty.` : null;
+}
 
-  const upload = async (event: FormEvent<HTMLFormElement>): Promise<void> => {
+function FileRow({
+  name,
+  note,
+  busy,
+  onRemove,
+}: {
+  name: string;
+  note: string;
+  busy: boolean;
+  onRemove: () => void;
+}): ReactElement {
+  return (
+    <li className="bg-card flex items-center gap-3 rounded-lg border py-1.5 pr-1.5 pl-4">
+      <FileText aria-hidden="true" className="text-muted-foreground size-5 shrink-0" />
+      <span className="min-w-0 flex-1 text-sm leading-6 break-words">
+        {name}
+        <span className="text-muted-foreground block">{note}</span>
+      </span>
+      <Button
+        type="button"
+        variant="ghost"
+        className="size-11"
+        aria-label={`Remove ${name}`}
+        disabled={busy}
+        onClick={onRemove}
+      >
+        <X aria-hidden="true" />
+      </Button>
+    </li>
+  );
+}
+
+function UploadPart({ view, busy, act, onBack }: StepProps & { onBack: () => void }): ReactElement {
+  const [chosen, setChosen] = useState<File[]>([]);
+  const [about, setAbout] = useState("");
+  const [consent, setConsent] = useState(false);
+  const [dragging, setDragging] = useState(false);
+  const [error, setError] = useState("");
+  const room = MAX_FILES - view.files.length - chosen.length;
+  const hasFiles = view.files.length + chosen.length > 0;
+
+  // A file dropped just outside the box would otherwise open in the browser and lose the page.
+  useEffect(() => {
+    const ignore = (event: globalThis.DragEvent) => event.preventDefault();
+    window.addEventListener("dragover", ignore);
+    window.addEventListener("drop", ignore);
+    return () => {
+      window.removeEventListener("dragover", ignore);
+      window.removeEventListener("drop", ignore);
+    };
+  }, []);
+
+  const choose = (picked: FileList | null): void => {
+    const files = [...(picked ?? [])];
+    if (files.length === 0 || busy) return;
+    const good = files.filter((file) => !problemWith(file));
+    const problem = files.map(problemWith).find(Boolean);
+    setChosen((current) => [...current, ...good.slice(0, Math.max(0, room))]);
+    setError(problem ?? (good.length > room ? `You can send up to ${MAX_FILES} files.` : ""));
+  };
+  const drop = (event: DragEvent<HTMLElement>): void => {
     event.preventDefault();
-    const form = event.currentTarget;
-    const file = new FormData(form).get("file");
-    if (!(file instanceof File) || !file.name) return setError("Choose a file first.");
-    if (!fileExtension(file.name)) {
-      return setError(FILE_TYPE_ERROR);
+    setDragging(false);
+    choose(event.dataTransfer.files);
+  };
+
+  const submit = async (event: FormEvent): Promise<void> => {
+    event.preventDefault();
+    if (chosen.length > 0 && !consent) {
+      setError("Tick the box to say you're allowed to share these.");
+      document.getElementById("fw-consent")?.focus();
+      return;
     }
-    if (file.size > MAX_FILE_BYTES) {
-      return setError("That file is over 4 MB. Try a shorter date range or one client.");
-    }
-    if (!consent) return setError("Tick the box to say you're allowed to share it.");
     setError("");
-    const body = new FormData();
-    body.set("file", file);
-    body.set("about", String(new FormData(form).get("about") ?? ""));
-    body.set("consent", "yes");
-    if ((await act("files", body)).ok) form.reset();
+    for (const file of chosen) {
+      const body = new FormData();
+      body.set("file", file);
+      body.set("about", about);
+      body.set("consent", "yes");
+      if (!(await act("files", body)).ok) return;
+      setChosen((current) => current.filter((item) => item !== file));
+    }
+    await act("files-ready");
   };
 
   return (
-    <>
+    <form onSubmit={submit} noValidate>
       <StepTitle>Want to see it with your own numbers?</StepTitle>
       <Muted className="mt-2">
-        Send up to {MAX_FILES} reports or spreadsheets you&apos;d use to do this by hand. No files
-        handy? Skip this and we&apos;ll use made-up sample data.
+        Add a report or spreadsheet you use for this now. No file handy? Skip it and we&apos;ll use
+        made-up sample data.
       </Muted>
 
-      <div className="mt-5 space-y-3 border-t pt-5 text-sm leading-6">
-        <h3 className="text-base">How to get them</h3>
-        <ol className="list-decimal space-y-1.5 pl-5">
-          <li>Open the program and run the report you already use.</li>
-          <li>Look for Export, Download or Save as. Pick Excel or CSV if you can.</li>
-          <li>If it won&apos;t export, print the report to a PDF.</li>
-        </ol>
-        <h3 className="pt-2 text-base">What to take out first</h3>
-        <p>
-          Social security, bank and card numbers, passwords, health details and anything else you
-          wouldn&apos;t email. Swap real names for made-up ones if you like. Leave the column names
-          and the layout as they are.
-        </p>
-      </div>
+      {room > 0 ? (
+        <label
+          htmlFor="fw-file"
+          onDragEnter={() => setDragging(true)}
+          onDragOver={(event) => {
+            event.preventDefault();
+            setDragging(true);
+          }}
+          onDragLeave={(event) => {
+            if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+              setDragging(false);
+            }
+          }}
+          onDrop={drop}
+          className={cn(
+            styles.drop,
+            "bg-card text-foreground hover:bg-muted mt-6",
+            dragging && styles.dropping,
+          )}
+        >
+          <input
+            id="fw-file"
+            type="file"
+            multiple
+            accept={FILE_ACCEPT}
+            disabled={busy}
+            aria-describedby="fw-file-help"
+            className="sr-only"
+            onChange={(event) => {
+              choose(event.target.files);
+              event.target.value = "";
+            }}
+          />
+          <Upload aria-hidden="true" className="size-8" />
+          <span className="text-lg font-semibold">
+            {dragging ? "Drop it here" : hasFiles ? "Drag another file here" : "Drag a file here"}
+          </span>
+          <span className={cn(buttonVariants({ size: "lg" }), "h-12 px-6 text-base")}>
+            Choose a file
+          </span>
+          <span id="fw-file-help" className="text-muted-foreground text-sm leading-6">
+            Excel, CSV, PDF, Word or a screenshot. Up to {MAX_FILES} files, 4 MB each.
+          </span>
+        </label>
+      ) : null}
 
-      {view.files.length > 0 ? (
-        <ul className="mt-6 border-b" aria-label="Files added">
+      {hasFiles ? (
+        <ul className="mt-4 space-y-2" aria-label="Your files">
           {view.files.map((file) => (
-            <li key={file.id} className="flex items-center justify-between gap-3 border-t py-2">
-              <span className="min-w-0 text-sm leading-6 break-words">
-                {file.name}
-                <span className="text-muted-foreground block">
-                  {file.about ? `${file.about}, ` : ""}
-                  {fileSize(file.bytes)}
-                </span>
-              </span>
-              <Button
-                type="button"
-                variant="ghost"
-                className="size-11"
-                aria-label={`Remove ${file.name}`}
-                disabled={busy}
-                onClick={() => void act(`files/${file.id}`, undefined, "DELETE")}
-              >
-                <X aria-hidden="true" />
-              </Button>
-            </li>
+            <FileRow
+              key={file.id}
+              name={file.name}
+              note={`Added, ${fileSize(file.bytes)}`}
+              busy={busy}
+              onRemove={() => void act(`files/${file.id}`, undefined, "DELETE")}
+            />
+          ))}
+          {chosen.map((file, index) => (
+            <FileRow
+              key={`${index}-${file.name}`}
+              name={file.name}
+              note={fileSize(file.size)}
+              busy={busy}
+              onRemove={() => setChosen((current) => current.filter((item) => item !== file))}
+            />
           ))}
         </ul>
       ) : null}
 
-      {full ? null : (
-        <form onSubmit={upload} noValidate className="mt-6 space-y-4">
-          <TextField
-            id="fw-file"
-            name="file"
-            type="file"
-            accept={FILE_ACCEPT}
-            label={view.files.length > 0 ? "Add another file (optional)" : "File"}
-            help="Excel, CSV, PDF, Word or almost any export. A screenshot works too. Up to 4 MB each."
-          />
+      <p role="alert" className="text-destructive mt-3 text-sm leading-6 empty:hidden">
+        {error}
+      </p>
+
+      {chosen.length > 0 ? (
+        <div className="mt-5 space-y-4">
           <TextField
             id="fw-about"
-            name="about"
-            label="What is it? (optional)"
+            label="What should we look at in there? (optional)"
             placeholder="For example: open invoices for November"
             maxLength={200}
+            value={about}
+            onChange={(event) => setAbout(event.target.value)}
           />
           <label className="flex items-start gap-3 py-1 text-sm leading-6">
             <input
+              id="fw-consent"
               type="checkbox"
               checked={consent}
               onChange={(event) => setConsent(event.target.checked)}
               className="accent-primary mt-1 size-5 shrink-0"
             />
-            <span>I&apos;m allowed to share these, and I&apos;ve taken out sensitive details.</span>
+            <span>
+              I&apos;m allowed to share these, and I&apos;ve taken out bank details, passwords,
+              health details and anything else I wouldn&apos;t email.
+            </span>
           </label>
-          <p role="alert" className="text-destructive text-sm empty:hidden">
-            {error}
-          </p>
-          <Button
-            type="submit"
-            size="lg"
-            variant={view.files.length > 0 ? "outline" : "default"}
-            className="h-12 w-full"
-            disabled={busy}
-          >
-            {busy ? "Adding…" : "Add this file"}
-          </Button>
-        </form>
-      )}
+        </div>
+      ) : null}
 
-      {view.files.length > 0 ? (
-        <Button
-          type="button"
-          size="lg"
-          className="mt-3 h-12 w-full"
-          disabled={busy}
-          onClick={() => void act("files-ready")}
-        >
-          That&apos;s everything. Pick a time
-        </Button>
-      ) : (
-        <Button
-          type="button"
-          variant="outline"
-          size="lg"
-          className="mt-3 h-12 w-full"
-          disabled={busy}
-          onClick={() => void act("files-ready")}
-        >
-          Skip this and use sample data
-        </Button>
-      )}
-      <Button type="button" variant="ghost" className="mt-2 h-11 w-full" onClick={onBack}>
-        Change this list
+      <Button
+        type="submit"
+        size="lg"
+        variant={hasFiles ? "default" : "outline"}
+        className="mt-4 h-12 w-full"
+        disabled={busy}
+      >
+        {busy ? "Saving…" : hasFiles ? "Next: pick a time" : "Skip this and use sample data"}
+      </Button>
+
+      <details className="mt-5 border-t pt-2 text-sm leading-6">
+        <summary className="flex min-h-11 cursor-pointer items-center font-medium">
+          How do I get a file, and what should I take out?
+        </summary>
+        <ol className="list-decimal space-y-1.5 pl-5">
+          <li>Open the program and run the report you already use.</li>
+          <li>Look for Export, Download or Save as. Pick Excel or CSV if you can.</li>
+          <li>If it won&apos;t export, print the report to a PDF.</li>
+        </ol>
+        <p className="mt-3">
+          Take out social security, bank and card numbers, passwords, health details and anything
+          else you wouldn&apos;t email. Swap real names for made-up ones if you like. Leave the
+          column names and the layout as they are.
+        </p>
+      </details>
+      <Button type="button" variant="ghost" className="mt-1 h-11 w-full" onClick={onBack}>
+        Change the programs you listed
       </Button>
       <Muted className="text-xs leading-5">
         We use these files only for this build. They&apos;re deleted within 30 days, or sooner if
         you ask.
       </Muted>
-    </>
+    </form>
   );
 }
 

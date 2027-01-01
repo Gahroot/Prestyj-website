@@ -2,7 +2,7 @@ import { z } from "zod";
 
 import { ATTRIBUTION_KEYS } from "@/lib/attribution/keys";
 import { TEAM_SIZES, optionLabel } from "@/lib/first-win/contact";
-import { answerLabel, answersFor } from "@/lib/first-win/interview";
+import { answerLabel, answersFor, firstJob } from "@/lib/first-win/interview";
 import { listParts } from "@/lib/first-win/library";
 import { briefOf, contactOf, json, turnsOf } from "@/lib/first-win/record";
 import { cleanAnswer } from "@/lib/first-win/text";
@@ -197,7 +197,7 @@ export async function business(days: number, now = new Date()) {
           .filter(Boolean)
           .join(" / "),
         wants: answersFor(turns, "wins"),
-        first: brief?.firstWin.title ?? answersFor(turns, "priority"),
+        first: brief?.firstWin.title ?? firstJob(turns),
         today: brief?.firstWin.today ?? answersFor(turns, "today"),
         software: brief?.software.map((item) => item.name) ?? [],
         later: brief?.laterWins.map((win) => win.title) ?? [],

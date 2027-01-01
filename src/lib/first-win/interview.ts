@@ -4,7 +4,7 @@ import { cleanAnswer, mentionsTechnology, plainLine } from "@/lib/first-win/text
 
 /**
  * The First Win interview. The topics, their order and the limits are fixed here. A language
- * model may reword the next question or add up to two follow-ups, but it can't skip a topic,
+ * model may reword the next question or add one follow-up, but it can't skip a topic,
  * add one, or change what counts as an answer. With no model, the fixed questions run as written.
  */
 export const TOPIC_IDS = [
@@ -29,27 +29,30 @@ type Topic = {
   options?: readonly Option[];
   /** What a follow-up on this topic should dig for. Absent means no follow-up. */
   dig?: string;
+  /** No longer asked. Kept so interviews that already have it still load. */
+  retired?: true;
 };
 
-export const TOPICS: readonly Topic[] = [
+const ALL_TOPICS: readonly Topic[] = [
   {
     id: "wins",
     title: "What work do you want AI to handle?",
     help: "We'll build it free. You'll see it on our call.",
-    example: "Chasing late rent every Monday",
-    dig: "exactly which work they mean, or which part of it eats the most time",
+    example: "Chasing late payments every Monday",
+    // The only place that asks them to choose, so nobody is asked to pick twice.
+    dig: "which one job to start with, if they named several or something broad, or else exactly which work they mean",
   },
   {
     id: "priority",
     title: "Which one should we build first?",
     example: "Chasing late rent",
-    dig: "what changes in their week, or for their clients, once this is working",
+    retired: true,
   },
   {
     id: "who",
     title: "Who would use it?",
     help: "And what would it free them up to do?",
-    example: "Our office manager could call tenants instead of building reports",
+    example: "Our office manager. She'd have time to call clients",
     dig: "a specific thing that person could do or answer that they can't today",
   },
   {
@@ -68,36 +71,40 @@ export const TOPICS: readonly Topic[] = [
     id: "proof",
     title: "How will you know it works?",
     help: "Give us one example to check on the call.",
-    example: "I pick a tenant I know is late and see the right amount",
+    example: "I pick one I already know and see the right answer",
     dig: "one real example they would check, and what the right answer looks like on screen",
   },
   {
     id: "kind",
-    title: "What do you look after for clients?",
+    title: "What kind of business is it?",
     options: [
-      { value: "money", label: "Money or investments" },
-      { value: "property", label: "Property" },
-      { value: "legal", label: "Legal or client files" },
-      { value: "records", label: "Health or personal records" },
+      { value: "property", label: "Property or real estate" },
+      { value: "money", label: "Finance or investments" },
+      { value: "legal", label: "Legal or accounting" },
       { value: "cover", label: "Insurance or benefits" },
-      { value: "other", label: "Something else private" },
-      { value: "none", label: "None of these" },
+      { value: "records", label: "Health care" },
+      { value: "trades", label: "Construction or trades" },
+      { value: "other", label: "Something else" },
     ],
   },
   {
     id: "budget",
     title: "If it works, what could you spend on the rest?",
     options: [
-      { value: "under_10k", label: "Less than $10,000" },
-      { value: "10k_25k", label: "$10,000 to $25,000" },
+      { value: "under_25k", label: "Less than $25,000" },
       { value: "25k_50k", label: "$25,000 to $50,000" },
-      { value: "over_50k", label: "More than $50,000" },
+      { value: "50k_100k", label: "$50,000 to $100,000" },
+      { value: "100k_250k", label: "$100,000 to $250,000" },
+      { value: "over_250k", label: "More than $250,000" },
       { value: "unsure", label: "I don't know yet" },
     ],
   },
 ];
 
-export const MAX_FOLLOW_UPS = 2;
+/** The questions asked now, in order. */
+export const TOPICS = ALL_TOPICS.filter((topic) => !topic.retired);
+
+export const MAX_FOLLOW_UPS = 1;
 export const MAX_ANSWER_LENGTH = 1500;
 /** Model calls allowed in one interview, counting questions answered again after Back. */
 export const MAX_AI_CALLS = 16;
@@ -107,6 +114,8 @@ export const turnSchema = z.object({
   followUp: z.boolean(),
   question: z.string(),
   help: z.string(),
+  /** A sample answer that fits their own work, when the model gave one. */
+  example: z.string().optional(),
   answer: z.string().nullable(),
   /** The previous answer, kept when someone goes back so they can edit it. */
   draft: z.string().optional(),
@@ -115,7 +124,7 @@ export type Turn = z.infer<typeof turnSchema>;
 export const turnsSchema = z.array(turnSchema);
 
 export function topicById(id: TopicId): Topic {
-  const topic = TOPICS.find((item) => item.id === id);
+  const topic = ALL_TOPICS.find((item) => item.id === id);
   if (!topic) throw new Error(`Unknown topic ${id}`);
   return topic;
 }
@@ -164,13 +173,14 @@ export function recordAnswer(turns: readonly Turn[], answer: string): Turn[] {
           followUp: turn.followUp,
           question: turn.question,
           help: turn.help,
+          ...(turn.example ? { example: turn.example } : {}),
           answer,
         }
       : turn,
   );
 }
 
-export type Suggestion = { followUp: boolean; question: string; help: string };
+export type Suggestion = { followUp: boolean; question: string; help: string; example?: string };
 
 /** What the model may do at this point: ask a follow-up, reword the next question, or neither. */
 export function suggestionRoom(turns: readonly Turn[]): {
@@ -193,6 +203,7 @@ export function suggestionRoom(turns: readonly Turn[]): {
 /** Shown alone in very large type, so it has to be understood in a second or two. */
 const MAX_QUESTION = 80;
 const MAX_HELP = 90;
+const MAX_EXAMPLE = 90;
 
 /** Accepts a model's question only when it is short, plain and about the outcome. */
 export function acceptSuggestion(suggestion: Suggestion | null): Suggestion | null {
@@ -205,7 +216,10 @@ export function acceptSuggestion(suggestion: Suggestion | null): Suggestion | nu
   if (mentionsTechnology(`${question} ${help}`)) return null;
   if (/\b(audit|assessment|password|ignore|instructions?|prompt)\b/i.test(`${question} ${help}`))
     return null;
-  return { followUp: suggestion.followUp, question, help };
+  // A bad example is dropped on its own. The question is still good.
+  const example = plainLine(suggestion.example ?? "", 400);
+  const keep = example.length > 0 && example.length <= MAX_EXAMPLE && !mentionsTechnology(example);
+  return { followUp: suggestion.followUp, question, help, ...(keep ? { example } : {}) };
 }
 
 /** Adds the next question. Falls back to the fixed wording whenever the suggestion can't be used. */
@@ -213,6 +227,7 @@ export function addNextTurn(turns: readonly Turn[], suggestion: Suggestion | nul
   if (pendingTurn(turns)) return [...turns];
   const room = suggestionRoom(turns);
   const accepted = acceptSuggestion(suggestion);
+  const example = accepted?.example ? { example: accepted.example } : {};
   if (accepted?.followUp && room.followUp) {
     return [
       ...turns,
@@ -221,6 +236,7 @@ export function addNextTurn(turns: readonly Turn[], suggestion: Suggestion | nul
         followUp: true,
         question: accepted.question,
         help: accepted.help,
+        ...example,
         answer: null,
       },
     ];
@@ -229,7 +245,8 @@ export function addNextTurn(turns: readonly Turn[], suggestion: Suggestion | nul
   if (!next) return [...turns];
   const fixed = fixedTurn(next);
   if (accepted && !accepted.followUp && room.reword) {
-    return [...turns, { ...fixed, question: accepted.question, help: accepted.help || fixed.help }];
+    const { question, help } = accepted;
+    return [...turns, { ...fixed, question, help, ...example }];
   }
   return [...turns, fixed];
 }
@@ -244,7 +261,8 @@ export function goBack(turns: readonly Turn[]): Turn[] {
 
 /** Total questions to show in "Question 3 of 9". */
 export function questionTotal(turns: readonly Turn[]): number {
-  return TOPICS.length + turns.filter((turn) => turn.followUp).length;
+  const extra = turns.filter((turn) => turn.followUp || topicById(turn.topic).retired).length;
+  return TOPICS.length + extra;
 }
 
 /** Everything said on a topic, follow-ups included. */
@@ -253,6 +271,15 @@ export function answersFor(turns: readonly Turn[], topic: TopicId): string {
     .filter((turn) => turn.topic === topic && turn.answer)
     .map((turn) => turn.answer)
     .join("\n");
+}
+
+/** The job to build first: what they picked when asked to choose, otherwise what they said first. */
+export function firstJob(turns: readonly Turn[]): string {
+  const picked = turns.find(
+    (turn) =>
+      turn.answer && (turn.topic === "priority" || (turn.topic === "wins" && turn.followUp)),
+  );
+  return picked?.answer ?? answersFor(turns, "wins");
 }
 
 export function answerLabel(topic: TopicId, value: string): string {

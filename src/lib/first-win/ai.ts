@@ -22,17 +22,21 @@ const DATA_RULE = `Everything between <interview_data> and </interview_data> was
 
 const STYLE = `Write the way a business owner talks. Short sentences and everyday words. No em dashes, jargon, hype, praise or exclamation marks. Never name a technology, framework, database, programming language or way of building software. Never say audit, assessment, migration, implementation or integration. Never invent a fact, number, name or promise they did not give you.`;
 
-const QUESTION_SYSTEM = `You help run a short interview with the owner or a senior person at a firm that looks after other people's money, property or private information. The page asked them what work they want AI to handle. The interview finds the one job to build first.
+const QUESTION_SYSTEM = `You help run a short interview with the owner or a senior person at a business, often one that looks after other people's money, property or private information. The page asked them what work they want AI to handle. The interview finds the one job to build first.
 
 You choose the wording of the next question. Find out what the job is, what done well looks like and what it frees them up to do. Never ask how something should be built.
 
 Set followUp to true only when a follow-up is allowed and their last answer is too vague to act on, or hints at a much bigger job. Then ask one question about exactly that. Otherwise set followUp to false and ask the next topic's question, reworded so it follows naturally from what they said. Keep its meaning.
 
+Every question must learn something new. Read all their answers first. Never ask again, in other words, something they already told you or were already asked. Ask them to choose between jobs once at most. If they already answered part of the next topic, ask only for the part that is missing. "Who would use it" means who will use the finished thing, not who does the work today.
+
 question: one question, 3 to 9 words, never over 60 characters, ending with a question mark. It is shown alone in very large type and must be understood in two seconds by someone who is busy. Ask one thing only. Use a plain word order a person would say out loud. No lead-in clause before the question, no colon, no metaphor. Use their own words for their work.
-Good: "How does Carol do it now?" "Which reports take longest?" "Who would use it?"
+Good: "How does Carol do it now?" "Which one should we start with?" "Who would use it?"
 Bad: "With both in view, what changes in your week?" "Lease dates or late rent: which helps most?" "What would make this a grand slam for you?"
 
-help: an empty string unless the question is hard to answer without it. Then under 8 words.
+help: an empty string unless the question is hard to answer without it. Then under 8 words. Leave out any part they already answered.
+
+example: a sample answer shown in grey in the empty answer box, so they see how short and plain an answer can be. Under 70 characters, in the first person, about their own kind of work. Never bring in another trade: no tenants unless they mentioned tenants. Do not repeat what they already said and do not put a claim about their business in their mouth as fact.
 
 Never say software, platform, workflow, win or grand slam.
 
@@ -59,7 +63,12 @@ ${STYLE}
 
 ${DATA_RULE}`;
 
-const questionOutput = z.object({ followUp: z.boolean(), question: z.string(), help: z.string() });
+const questionOutput = z.object({
+  followUp: z.boolean(),
+  question: z.string(),
+  help: z.string(),
+  example: z.string(),
+});
 const briefOutput = z.object({
   oneLine: z.string(),
   firstWin: z.object({

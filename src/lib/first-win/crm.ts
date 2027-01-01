@@ -19,7 +19,7 @@ export async function sendToCrm(input: {
     "First Win (/first-win)",
     `Company: ${contact.company}`,
     `Role: ${contact.role}`,
-    `Looks after: ${answerLabel("kind", answersFor(turns, "kind"))}`,
+    `Kind of business: ${answerLabel("kind", answersFor(turns, "kind"))}`,
     `Team: ${optionLabel(TEAM_SIZES, contact.teamSize)}`,
     `Who decides: ${optionLabel(DECIDERS, contact.decider)}`,
     `Timing: ${optionLabel(TIMINGS, contact.timing)}`,

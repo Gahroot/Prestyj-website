@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const details = [
   {
     title: "Who it's for",
-    body: "Firms that look after other people's money, property or private information.",
+    body: "Any business with work it wants off its team's plate. It suits firms that look after other people's money, property or private information especially well.",
   },
   {
     title: "What you send",

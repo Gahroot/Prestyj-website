@@ -73,7 +73,7 @@ export function questionView(turns: readonly Turn[]) {
     draft: turn.draft ?? "",
     number: turns.length,
     total: questionTotal(turns),
-    example: turn.followUp ? "" : (topicById(turn.topic).example ?? ""),
+    example: turn.example ?? (turn.followUp ? "" : (topicById(turn.topic).example ?? "")),
   };
 }
 

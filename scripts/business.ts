@@ -67,7 +67,7 @@ function problem(item: Learned, names: boolean): string {
   return [
     `${item.first || item.wants}  [${item.at.slice(0, 10)}, id ${item.id}]`,
     ...(names ? line("Company", item.company) : []),
-    ...line("Looks after", [item.looksAfter, item.teamSize].filter(Boolean).join(", ")),
+    ...line("Kind of business", [item.looksAfter, item.teamSize].filter(Boolean).join(", ")),
     ...line("They asked for", item.wants),
     ...line("How it's done today", item.today),
     ...line("Uses", item.software.join(", ")),
@@ -98,7 +98,7 @@ function market(learned: Learned[]): string {
   };
   return [
     `${learned.length} interviews${learned.length < ENOUGH ? ". Too few to call anything a pattern." : ""}`,
-    count("What they look after", (item) => [item.looksAfter]),
+    count("Kind of business", (item) => [item.looksAfter]),
     count("Budget", (item) => [item.budget]),
     count("Software they use", (item) => item.software),
     count("Where they came from", (item) => [item.source || "unknown"]),

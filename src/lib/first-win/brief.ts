@@ -1,6 +1,6 @@
 import { briefSchema, MIN_PASS_CHECKS, type Brief } from "@/lib/first-win/brief-schema";
 import type { Contact } from "@/lib/first-win/contact";
-import { answersFor, type Turn } from "@/lib/first-win/interview";
+import { answersFor, firstJob, type Turn } from "@/lib/first-win/interview";
 import { plainLine, withoutTechnology } from "@/lib/first-win/text";
 
 /** Splits an answer into separate points: lines first, then sentences. */
@@ -39,8 +39,7 @@ const STANDARD_CHECKS = [
 
 /** A complete brief from the answers alone. Used when no model is available or its brief fails. */
 export function fallbackBrief(turns: readonly Turn[], contact: Pick<Contact, "company">): Brief {
-  const priority = points(answersFor(turns, "priority"), 110);
-  const title = priority[0] ?? "Your first win";
+  const title = points(firstJob(turns), 110)[0] ?? "Your first win";
   const { who, canDo } = splitWho(answersFor(turns, "who"));
   const proof = points(answersFor(turns, "proof")).slice(0, 3);
   const laterWins = points(answersFor(turns, "wins"), 140)

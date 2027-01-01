@@ -12,14 +12,13 @@ export const FIT_REASON_TEXT: Record<FitReason, string> = {
 };
 
 /**
- * Who gets a free build: a firm that looks after something for other people, could pay for more
- * if it works, and hasn't had one. Team size, timing and who decides are shown to Nolan but
- * never turn anyone away.
+ * Who gets a free build: a business that could pay for the rest if it works and hasn't had one.
+ * Kind of business, team size, timing and who decides are shown to Nolan but never turn anyone
+ * away. "not_our_kind" is only on older records.
  */
 export function fitReasons(turns: readonly Turn[], alreadyUsed: boolean): FitReason[] {
   const reasons: FitReason[] = [];
-  if (answersFor(turns, "kind") === "none") reasons.push("not_our_kind");
-  if (answersFor(turns, "budget") === "under_10k") reasons.push("budget");
+  if (answersFor(turns, "budget") === "under_25k") reasons.push("budget");
   if (alreadyUsed) reasons.push("already_used");
   return reasons;
 }

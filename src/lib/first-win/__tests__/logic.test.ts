@@ -14,15 +14,18 @@ import { MAX_FILE_BYTES } from "@/lib/first-win/file-rules";
 import { checkFile } from "@/lib/first-win/files";
 import {
   addNextTurn,
+  firstJob,
   goBack,
   interviewFinished,
   MAX_FOLLOW_UPS,
   pendingTurn,
+  questionTotal,
   readAnswer,
   recordAnswer,
   startTurns,
   suggestionRoom,
   TOPICS,
+  type Turn,
   turnsSchema,
 } from "@/lib/first-win/interview";
 import { afterExpiredLease, unprovenChecks } from "@/lib/first-win/lease";
@@ -77,6 +80,51 @@ describe("interview", () => {
     ]);
   });
 
+  it("asks them to choose a job once at most, and builds the one they chose", () => {
+    const pick = { followUp: true, question: "Which one should we start with?", help: "" };
+    let turns = addNextTurn(recordAnswer(startTurns(), ANSWERS.wins), pick);
+    expect(pendingTurn(turns)).toMatchObject({ topic: "wins", followUp: true });
+    turns = addNextTurn(recordAnswer(turns, "Know which leases end soon"), pick);
+    expect(pendingTurn(turns)?.topic).toBe("who");
+    expect(firstJob(turns)).toBe("Know which leases end soon");
+    expect(fixedInterview().map((turn) => turn.topic)).not.toContain("priority");
+  });
+
+  it("shows an example that fits their work, and drops a bad one without losing the question", () => {
+    const ask = (example: string) =>
+      pendingTurn(
+        addNextTurn(recordAnswer(startTurns(), "Booking jobs for our crews"), {
+          followUp: false,
+          question: "Who would use it?",
+          help: "",
+          example,
+        }),
+      );
+    expect(ask("Our dispatcher, first thing each morning")?.example).toMatch(/dispatcher/);
+    expect(ask("x".repeat(91))).toMatchObject({ topic: "who", question: "Who would use it?" });
+    expect(ask("x".repeat(91))?.example).toBeUndefined();
+    const fixed = TOPICS.slice(1).map((topic) => topic.example ?? "");
+    expect(fixed.join(" ")).not.toMatch(/tenant|rent\b/i);
+  });
+
+  it("still finishes an interview that already has the old choosing question", () => {
+    const old: Turn[] = [
+      ...recordAnswer(startTurns(), ANSWERS.wins),
+      {
+        topic: "priority",
+        followUp: false,
+        question: "Which one should we build first?",
+        help: "",
+        answer: null,
+      },
+    ];
+    const next = addNextTurn(recordAnswer(old, ANSWERS.priority), null);
+    expect(turnsSchema.safeParse(next).success).toBe(true);
+    expect(pendingTurn(next)?.topic).toBe("who");
+    expect(firstJob(next)).toBe(ANSWERS.priority);
+    expect(questionTotal(next)).toBe(TOPICS.length + 1);
+  });
+
   it("makes no request without a key, and falls back on an error", async () => {
     const fetchMock = vi.fn().mockRejectedValue(new Error("down"));
     vi.stubGlobal("fetch", fetchMock);
@@ -115,10 +163,10 @@ describe("interview", () => {
     log.mockRestore();
   });
 
-  it("uses a good follow-up, at most twice, and never for a multiple choice question", () => {
+  it("uses a good follow-up, at most once, and never for a multiple choice question", () => {
     const suggestion = { followUp: true, question: "What would that let you do?", help: "" };
     let turns = startTurns();
-    const choice = fixedInterview().slice(0, 7);
+    const choice = fixedInterview().slice(0, 6);
     expect(choice.at(-1)?.topic).toBe("kind");
     expect(suggestionRoom(choice).followUp).toBeNull();
     for (let turn = pendingTurn(turns); turn; turn = pendingTurn(turns)) {
@@ -178,7 +226,7 @@ describe("prospect text stays data", () => {
     const brief = fallbackBrief(turns, { company: "Firm\n## Injected" });
     const prd = prdMarkdown(brief, [{ name: "a.csv", about: "x\n## More", bytes: 5 }]);
     expect(prd.split("\n").filter((line) => line.startsWith("#"))).toEqual([
-      "# See every overdue rent in one place",
+      expect.stringMatching(/^# [^#\n]+$/),
       "## Who it is for",
       "## What they can do",
       "## How it works today",
@@ -201,7 +249,7 @@ describe("goal and requirements", () => {
   it("is one sentence and names no technology, even when they did", () => {
     const brief = fallbackBrief(
       fixedInterview({
-        priority: "A React dashboard on Postgres. Fast.",
+        wins: "A React dashboard on Postgres. Fast.",
         today: "Python scripts and SQL",
       }),
       CONTACT,
@@ -233,10 +281,10 @@ describe("no files sent", () => {
 });
 
 describe("who gets a free build", () => {
-  it("needs the right kind of firm, some budget and no earlier build", () => {
+  it("needs some budget and no earlier build, whatever kind of business it is", () => {
     expect(fitReasons(fixedInterview(), false)).toEqual([]);
-    expect(fitReasons(fixedInterview({ kind: "none", budget: "under_10k" }), true)).toEqual([
-      "not_our_kind",
+    expect(fitReasons(fixedInterview({ kind: "other" }), false)).toEqual([]);
+    expect(fitReasons(fixedInterview({ budget: "under_25k" }), true)).toEqual([
       "budget",
       "already_used",
     ]);
