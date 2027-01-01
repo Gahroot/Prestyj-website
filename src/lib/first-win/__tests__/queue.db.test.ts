@@ -55,7 +55,7 @@ describe.runIf(local)("first win against Postgres", async () => {
     vi.stubEnv("FIRST_WIN_BUILDS_ENABLED", "true");
     vi.stubEnv("FIRST_WIN_MAX_BUILDS_PER_DAY", "3");
     vi.stubGlobal("fetch", async (target: string, init?: RequestInit) => {
-      if (target.includes("/leads")) {
+      if (target.endsWith("/demo/contact")) {
         crm(JSON.parse(String(init?.body)));
         return Response.json({});
       }
@@ -124,7 +124,10 @@ describe.runIf(local)("first win against Postgres", async () => {
     expect(again.newlyBooked).toBe(false);
     expect(emails).toHaveBeenCalledTimes(1);
     expect(crm).toHaveBeenCalledTimes(1);
-    expect(crm.mock.calls[0]![0]).toMatchObject({ trigger_call: false, trigger_text: false });
+    expect(crm.mock.calls[0]![0]).toMatchObject({
+      page: "prestyj.com/first-win",
+      phone_number: null,
+    });
   });
 
   it("never queues an unverified booking, and tells Nolan", async () => {

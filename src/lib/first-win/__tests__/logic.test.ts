@@ -384,7 +384,7 @@ describe("lease, results and reveal", () => {
 
 describe("the CRM", () => {
   it("uses the contact path, which never calls or texts, and sends no phone number", async () => {
-    const send = vi.fn(async (_url: string, _init: RequestInit) => new Response("{}"));
+    const send = vi.fn<typeof fetch>(async () => new Response("{}"));
     vi.stubGlobal("fetch", send);
     const turns = fixedInterview();
     const contact = contactSchema.parse(CONTACT);
@@ -392,7 +392,7 @@ describe("the CRM", () => {
     expect(await sendToCrm({ contact, brief, turns, attribution: {} })).toBe(true);
     const [url, init] = send.mock.calls[0]!;
     expect(url).toMatch(/\/demo\/contact$/);
-    expect(JSON.parse(String(init.body))).toMatchObject({
+    expect(JSON.parse(String(init?.body))).toMatchObject({
       email: CONTACT.email,
       phone_number: null,
     });

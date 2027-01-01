@@ -8,6 +8,7 @@ import {
 } from "@/lib/conversion/workflow-proof";
 import { referenceBuildStage, referenceBuilds } from "@/lib/connectors/reference-builds";
 import { articleLane, researchArticles } from "@/lib/institutional/research";
+import { customBuilds } from "@/lib/custom-builds/services";
 
 describe("getWorkflowProof", () => {
   it("returns 1-3 stage-labeled items for every registered article", () => {
@@ -42,6 +43,29 @@ describe("getWorkflowProof", () => {
     });
     expect(getWorkflowProof([])).toEqual([]);
     expect(getArticleProof({ ...article, service: "unknown" })).toEqual([]);
+  });
+
+  it("uses governed tool authorization evidence for the shared authorization article", () => {
+    const article = researchArticles.find(
+      (entry) => entry.slug === "ai-agent-shared-authorization-audit-layer",
+    )!;
+    expect(getArticleProof(article, 3)).toEqual([
+      expect.objectContaining({
+        title: "Governed context server for a research platform",
+        stage: referenceBuildStage,
+        href: "/enterprise-ai-automation",
+      }),
+    ]);
+  });
+
+  it("gives a generated article for any custom-build service its service page's lead proof", () => {
+    const template = researchArticles.find((entry) => entry.lane === "custom-builds")!;
+    for (const build of customBuilds) {
+      const article = { ...template, slug: `generated-${build.slug}`, service: build.slug };
+      expect(getArticleProof(article, 3), build.slug).toEqual([
+        expect.objectContaining({ title: build.proof[0], href: `/${build.slug}` }),
+      ]);
+    }
   });
 
   it("labels synthetic samples as fixtures, never as results", () => {
