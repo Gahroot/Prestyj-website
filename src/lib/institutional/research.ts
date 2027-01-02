@@ -239,6 +239,15 @@ export const researchArticles: readonly ResearchArticle[] = [
     description:
       "A buyer’s framework for sharing AI agent authorization and audit controls without replacing application-level permissions.",
   },
+  {
+    slug: "property-intelligence-platform-cre-investors",
+    capabilities: ["portfolio-intelligence", "origination", "deal-diligence"],
+    topics: ["workflow-selection", "review-controls", "source-lineage"],
+    category: "Portfolio intelligence",
+    title: "Test property intelligence against the investment mandate",
+    description:
+      "A decision-led framework for evaluating property intelligence coverage, geographic fit, data rights, and acceptable investment uses.",
+  },
 ] as const;
 
 export function articleLane(article: Pick<ResearchArticle, "lane">): ArticleLane {

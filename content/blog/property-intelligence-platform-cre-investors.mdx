@@ -1,0 +1,206 @@
+---
+title: "Property Intelligence Platform for CRE Investors: What to Test"
+description: "Evaluate a property intelligence platform for CRE investors by coverage, geographic fit, data rights, and the decisions its evidence can support."
+date: "2027-01-02"
+author: "Nolan Grout"
+keywords:
+  - "property intelligence platform for cre investors"
+  - "CRE property intelligence"
+  - "commercial real estate data platform"
+  - "property intelligence evaluation"
+---
+
+A property intelligence platform for CRE investors should be evaluated against the investment decisions it must support, not the size of its database. Require relevant property coverage, clearly defined geography, dated evidence, and explicit limits on how findings enter underwriting.
+
+## What should a property intelligence platform help you decide?
+
+Start with a decision mandate. Before reviewing a platform, write down the investment question, the required evidence, and the person authorized to act on the answer.
+
+Separate the intended uses:
+
+| Intended use | Require this output | Set this decision boundary |
+|---|---|---|
+| Origination | A property shortlist with inclusion and exclusion reasons | Approve research priorities, not investment terms |
+| Market screening | A comparison using approved geographic boundaries and definitions | Identify markets for further investigation |
+| Acquisition screening | A property brief separating observations from assumptions | Decide whether to advance to underwriting |
+| Portfolio review | A comparison of approved indicators across owned assets | Identify assets requiring management review |
+| Investment committee preparation | A dated summary with supporting evidence and unresolved questions | Submit only conclusions approved by the responsible reviewer |
+
+Treat this as a purchasing specification, not a feature inventory.
+
+Ask the investment lead to finish this sentence: “We will use the output to decide whether to…” Reject answers that stop at “understand the market” or “get better insights.” Require an action, an owner, and a boundary.
+
+Keep the evaluation focused on property and location intelligence. For the broader allocation of responsibilities, use [where AI agents belong inside an investment fund](/blog/ai-agents-real-estate-investment-funds).
+
+## How should you test coverage against your investment mandate?
+
+Request a coverage assessment for your approved geography and asset criteria. Do not accept a national record count as the acceptance test.
+
+Define the required fields before examining results:
+
+- Property identity and the identifiers used to match records.
+- Asset classification and any mixed-use treatment.
+- Relevant physical characteristics, with measurement definitions.
+- Ownership or transaction evidence required for the intended decision.
+- Location indicators relevant to the investment thesis.
+- Observation dates, publication dates, and missing-data treatment.
+- Rights to retain and use the resulting work product.
+
+For each required field, record **available**, **unavailable**, **not applicable**, or **requires verification**. Keep those statuses distinct. Do not allow an empty field to pass as a negative finding.
+
+Assess coverage by the parts of the mandate that matter to the investment team. Require separate acceptance decisions for each approved asset class and geography rather than a single blended score.
+
+**Decision rule:** reject a scope if a decision-critical field is unavailable and no acceptable verification route has been agreed. Mark it conditional if the field requires a defined follow-up before use.
+
+Ask for evidence supporting the coverage assessment itself. Have the reviewer distinguish records actually examined from coverage described in documentation.
+
+## How do you distinguish property facts from neighborhood context?
+
+Require every indicator to declare its unit of observation: property, building, tax lot, census tract, block group, or another defined area.
+
+The Census Bureau’s ACS Data Profiles summarize social, economic, housing, and demographic information for an individual geographic area. Treat those profiles as area context in your evaluation; require separate support for conclusions about a particular property or its tenants.
+
+New York City’s PLUTO dataset provides land-use and geographic information at the tax-lot level, drawing its fields from city-agency data. When evaluating tax-lot information, ask how the proposed property grouping relates to the underlying lot records.
+
+EPA’s Smart Location Database includes indicators covering development density, land-use mix, destination access, transit, employment, and demographics. For any proposed use of those indicators, ask which geographic unit and variable definition the analysis will retain.
+
+Use a geographic-fit checklist:
+
+- Check that the property identifier and mapped location refer to the intended asset.
+- Require the boundary used for every surrounding-area measure.
+- Ask whether the comparison uses administrative boundaries or a separately defined catchment.
+- Keep area-level observations separate from property-specific operating evidence.
+- Require an explanation before combining differently defined geographies.
+- Label any analyst-defined boundary and preserve its selection rationale.
+
+**Decision rule:** do not promote a neighborhood indicator into a property underwriting assumption without an explicit analytical step and reviewer approval.
+
+## What makes a property comparison acceptable for investment use?
+
+Set comparison rules before accepting a ranking.
+
+Require consistent definitions for the characteristic being compared, the geographic scope, the observation period, and the population included. Ask the reviewer to approve exclusions as well as inclusions.
+
+EPA states that its Smart Location Calculator scores are relative to their region and should not be compared across regions. Apply that limitation when evaluating any proposed use of those scores; do not accept a cross-region ranking based on them.
+
+For other measures, ask:
+
+- Is this a raw observation, estimate, modeled value, or relative score?
+- What does the denominator include?
+- Which assets or locations are excluded?
+- Does a higher value have a defined interpretation?
+- Are missing observations omitted, estimated, or assigned a default?
+- Would changing the comparison boundary change the investment recommendation?
+- Can the reviewer inspect the inputs behind a combined score?
+
+Prefer a transparent comparison with unresolved fields over an unexplained overall grade. Require any weighting to reflect an approved investment objective.
+
+For underwriting, separate the comparison from the assumption it might inform. Ask the analyst to state what additional evidence is required before changing rent, absorption, capital expenditure, or exit assumptions.
+
+## How should you evaluate dates, data rights, and permitted use?
+
+Treat freshness as a field-level requirement. Ask for the underlying observation date, source publication date, retrieval date, and analytical cutoff. Set acceptable age limits according to the decision, rather than applying a single freshness label to the entire platform.
+
+FEMA identifies its Map Service Center as the official public source for flood-hazard information supporting the National Flood Insurance Program. FEMA also warns that information obtained there can be superseded by later maps. For flood-related screening, require the reviewer to check the applicable information again at the relevant decision gate.
+
+Have counsel or the designated data-rights reviewer assess the actual terms governing each proposed use. Ask specifically about:
+
+- Retaining source extracts and completed analyses.
+- Including evidence in investment committee materials.
+- Sharing findings with advisers, lenders, or operating partners.
+- Using the material in an AI-assisted workflow.
+- Preserving approved work product after access ends.
+- Correcting or withdrawing previously circulated findings.
+
+Do not infer permission from the presence of an export button. Require an affirmative determination for the intended audience and retention period.
+
+Keep the system of record authoritative for approved investment assumptions and operating records. Treat external intelligence as proposed evidence until an authorized reviewer accepts its use. For that operating boundary, see [keep the system of record](/blog/keep-the-system-of-record).
+
+## How should you run an acceptance review?
+
+Ask the investment team to select a test set from its own mandate. Include straightforward records and records that challenge identification, coverage, geography, or interpretation. Document the selection rationale before testing.
+
+Require a finished work product rather than a guided search session. Specify:
+
+- The investment question and permitted use.
+- The property universe examined.
+- Inclusion and exclusion rules.
+- Accepted observations with the source attached.
+- Missing evidence and unsupported assumptions.
+- A proposed disposition for each property.
+- The reviewer responsible for accepting that disposition.
+
+Use **pass**, **conditional**, and **fail** rather than an aggregate score that can obscure a disqualifying issue.
+
+| Review area | Pass condition | Fail condition |
+|---|---|---|
+| Mandate fit | Required evidence supports the specified screening decision | Critical evidence has no acceptable verification route |
+| Geographic fit | Observation units and comparison boundaries are approved | Area context is presented as a property fact |
+| Interpretability | Definitions and analytical transformations are inspectable | A ranking depends on an unexplained measure |
+| Permitted use | Intended audience and retention are approved | Rights for the intended use remain unresolved |
+| Handoff | An owner, disposition, and next action are recorded | An unresolved issue has no assigned reviewer |
+
+Route conditional items to an exception queue with a named owner and release condition. Do not silently treat them as passed.
+
+Prestyj builds and operates AI agents for institutional real estate that deliver reviewed, finished work product with the source attached, controlled by your review rules and review gates, while the system of record stays authoritative.
+
+## Illustrative example (synthetic)
+
+**Illustrative (fixture).** The following scenario, properties, findings, and dispositions are synthetic. It is not a Prestyj customer engagement or a statement of product capabilities.
+
+A synthetic investment team is evaluating a property intelligence platform for an industrial acquisition-screening mandate. Its requested output is a shortlist for further research, not approved underwriting.
+
+In the synthetic fixture:
+
+- **Property A:** the supplied address and parcel evidence support the intended property match.
+- **Property B:** the candidate record does not establish whether an adjacent building belongs in the proposed acquisition grouping.
+- **Property C:** an employment indicator describes the surrounding area, while the proposed screening narrative treats it as evidence about tenant demand.
+
+The synthetic review dispositions are:
+
+- Advance Property A to the next screening step, subject to the remaining mandate requirements.
+- Hold Property B in the exception queue until the acquisition grouping is verified.
+- Return Property C’s narrative for revision and request separate support for the demand conclusion.
+
+For this illustrative fixture, accept the property-identification evidence only within its approved scope. Do not accept the unresolved grouping or unsupported demand inference.
+
+Use the same acceptance discipline in your own evaluation: ask whether each conclusion is eligible for the decision being made, rather than whether the overall brief appears complete.
+
+## Frequently asked questions
+
+### Which property intelligence platform is best for CRE investors?
+
+Choose against a written mandate, not a universal ranking. Require acceptable coverage, geographic fit, interpretability, data rights, and a reviewable handoff for the intended investment decision. Reject a candidate when a decision-critical requirement fails, even if other parts of the presentation are strong.
+
+### Should public data be part of the evaluation?
+
+Include public sources where they fit the decision. Require the same checks for definition, geography, date, and permitted use that you apply elsewhere. Do not lower the acceptance standard because access is public, or assume that a paid source resolves those questions.
+
+### Should a property intelligence score enter the underwriting model?
+
+Require the investment lead to approve the relationship between the score and the proposed assumption. Preserve the score’s definition and limitations. If the reviewer cannot explain that relationship, keep the score in the screening brief rather than the approved model.
+
+### What should AI agents be allowed to conclude?
+
+Define permitted conclusions in the review rules. Require a distinction between sourced observations, analytical interpretations, and proposed actions. Reserve approval of investment assumptions and recommendations for the designated reviewers, with unresolved issues held at the review gate.
+
+## Review and limitations
+
+Use the following review assignments before adopting this framework:
+
+- **Investment lead:** approve the mandate, comparison rules, and acceptable screening conclusions.
+- **Research or data reviewer:** check property identity, coverage, definitions, geography, dates, and source support.
+- **Underwriting lead:** approve any proposed change to model assumptions.
+- **Counsel or data-rights reviewer:** assess licensing, sharing, retention, and permitted analytical use.
+- **Authorized decision-maker:** approve advancement, rejection, or further investigation.
+
+Treat this article as an evaluation framework, not a platform ranking, investment recommendation, valuation, legal opinion, engineering assessment, or property-specific hazard determination. Obtain the relevant specialist review before relying on conclusions outside the approved screening scope.
+
+## Sources
+
+- [U.S. Census Bureau — Data Profiles](https://www.census.gov/acs/www/data/data-tables-and-tools/data-profiles/): Supports the description of ACS profiles as social, economic, housing, and demographic summaries for an individual geographic area.
+- [City of New York — PLUTO catalog entry on Data.gov](https://catalog.data.gov/dataset/primary-land-use-tax-lot-output-pluto): Supports the description of PLUTO as tax-lot-level land-use and geographic data derived from city-agency information.
+- [U.S. Environmental Protection Agency — Smart Location Mapping](https://www.epa.gov/smartgrowth/smart-location-mapping): Supports the listed Smart Location Database indicator categories and the restriction against comparing Smart Location Calculator scores across regions.
+- [FEMA — Flood Insurance Rate Maps training](https://emilms.fema.gov/is_0273/groups/254.html): Supports the Map Service Center’s official-source status for NFIP flood-hazard information and the warning that retrieved map information may be superseded.
+
+Bring your investment mandate, required property fields, and acceptance rules to the [matching portfolio-intelligence workflow demo](/book-demo). Use those requirements to frame the discussion around reviewed work product and the decisions it should be permitted to support.

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T12:10:57.490Z",
+  "generatedAt": "2027-01-02T12:03:51.241Z",
   "window": {
-    "start": "2026-11-30",
-    "end": "2026-12-27"
+    "start": "2026-12-05",
+    "end": "2027-01-01"
   },
   "sources": {
     "gsc": "ok",
@@ -15,30 +15,30 @@
   "totals": {
     "organicSessions": null,
     "aiReferralSessions": null,
-    "demosBooked": 0,
+    "demosBooked": 2,
     "qualifiedDemos": 0,
     "qualifiedDemosFromOrganicOrAi": 0
   },
   "pages": [
     {
       "path": "/",
-      "gscClicks": 4,
-      "gscImpressions": 64,
-      "gscCtr": 0.0625,
-      "gscPosition": 15.97,
+      "gscClicks": 3,
+      "gscImpressions": 57,
+      "gscCtr": 0.0526,
+      "gscPosition": 13.26,
       "bingClicks": 0,
-      "bingImpressions": 6,
+      "bingImpressions": 2,
       "organicSessions": null,
       "aiReferralSessions": null,
-      "demosBooked": 0,
+      "demosBooked": 1,
       "qualifiedDemos": 0
     },
     {
       "path": "/about",
       "gscClicks": 0,
-      "gscImpressions": 16,
+      "gscImpressions": 14,
       "gscCtr": 0,
-      "gscPosition": 3.25,
+      "gscPosition": 3.21,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -88,9 +88,9 @@
     {
       "path": "/ai-sales-agents",
       "gscClicks": 0,
-      "gscImpressions": 12,
+      "gscImpressions": 9,
       "gscCtr": 0,
-      "gscPosition": 10,
+      "gscPosition": 11,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -101,9 +101,9 @@
     {
       "path": "/blog",
       "gscClicks": 0,
-      "gscImpressions": 19,
+      "gscImpressions": 25,
       "gscCtr": 0,
-      "gscPosition": 5.05,
+      "gscPosition": 5.88,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -127,9 +127,9 @@
     {
       "path": "/blog/ai-agents-real-estate-investment-funds",
       "gscClicks": 0,
-      "gscImpressions": 2,
+      "gscImpressions": 0,
       "gscCtr": 0,
-      "gscPosition": 9,
+      "gscPosition": null,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -153,9 +153,9 @@
     {
       "path": "/blog/ai-commercial-leasing-approval-packages",
       "gscClicks": 0,
-      "gscImpressions": 2,
+      "gscImpressions": 1,
       "gscCtr": 0,
-      "gscPosition": 3.5,
+      "gscPosition": 6,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -192,11 +192,11 @@
     {
       "path": "/blog/ai-operating-systems-real-estate",
       "gscClicks": 0,
-      "gscImpressions": 35,
+      "gscImpressions": 44,
       "gscCtr": 0,
-      "gscPosition": 9.26,
+      "gscPosition": 9.3,
       "bingClicks": 0,
-      "bingImpressions": 1,
+      "bingImpressions": 0,
       "organicSessions": null,
       "aiReferralSessions": null,
       "demosBooked": 0,
@@ -257,9 +257,9 @@
     {
       "path": "/blog/custom-ai-agents-real-estate",
       "gscClicks": 0,
-      "gscImpressions": 3,
+      "gscImpressions": 2,
       "gscCtr": 0,
-      "gscPosition": 10.33,
+      "gscPosition": 6.5,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -270,9 +270,9 @@
     {
       "path": "/blog/evidence-led-real-estate-diligence",
       "gscClicks": 0,
-      "gscImpressions": 1,
+      "gscImpressions": 0,
       "gscCtr": 0,
-      "gscPosition": 6,
+      "gscPosition": null,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -413,9 +413,9 @@
     {
       "path": "/capabilities/deal-diligence",
       "gscClicks": 0,
-      "gscImpressions": 872,
+      "gscImpressions": 1157,
       "gscCtr": 0,
-      "gscPosition": 65.24,
+      "gscPosition": 65.61,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -426,9 +426,9 @@
     {
       "path": "/capabilities/fund-operations",
       "gscClicks": 0,
-      "gscImpressions": 21,
+      "gscImpressions": 24,
       "gscCtr": 0,
-      "gscPosition": 41.67,
+      "gscPosition": 51.58,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -439,9 +439,9 @@
     {
       "path": "/capabilities/investor-reporting",
       "gscClicks": 0,
-      "gscImpressions": 16,
+      "gscImpressions": 21,
       "gscCtr": 0,
-      "gscPosition": 46.44,
+      "gscPosition": 52.14,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -465,9 +465,9 @@
     {
       "path": "/capabilities/origination",
       "gscClicks": 0,
-      "gscImpressions": 107,
+      "gscImpressions": 108,
       "gscCtr": 0,
-      "gscPosition": 73.99,
+      "gscPosition": 76.64,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -478,9 +478,9 @@
     {
       "path": "/capabilities/portfolio-intelligence",
       "gscClicks": 0,
-      "gscImpressions": 376,
+      "gscImpressions": 429,
       "gscCtr": 0,
-      "gscPosition": 60.79,
+      "gscPosition": 60.93,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -516,10 +516,10 @@
     },
     {
       "path": "/connectors/add-custom-connector-claude-team-enterprise",
-      "gscClicks": 1,
-      "gscImpressions": 518,
-      "gscCtr": 0.0019,
-      "gscPosition": 12.38,
+      "gscClicks": 0,
+      "gscImpressions": 492,
+      "gscCtr": 0,
+      "gscPosition": 13.56,
       "bingClicks": 0,
       "bingImpressions": 1,
       "organicSessions": null,
@@ -530,9 +530,9 @@
     {
       "path": "/connectors/build-custom-chatgpt-plugin",
       "gscClicks": 0,
-      "gscImpressions": 24,
+      "gscImpressions": 23,
       "gscCtr": 0,
-      "gscPosition": 17.17,
+      "gscPosition": 16.65,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -568,10 +568,10 @@
     },
     {
       "path": "/connectors/claude-custom-connector-not-working",
-      "gscClicks": 1,
-      "gscImpressions": 219,
-      "gscCtr": 0.0046,
-      "gscPosition": 10.18,
+      "gscClicks": 0,
+      "gscImpressions": 210,
+      "gscCtr": 0,
+      "gscPosition": 10.3,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -595,9 +595,9 @@
     {
       "path": "/connectors/custom-mcp-server-cost",
       "gscClicks": 0,
-      "gscImpressions": 9,
+      "gscImpressions": 8,
       "gscCtr": 0,
-      "gscPosition": 21.11,
+      "gscPosition": 23.13,
       "bingClicks": 0,
       "bingImpressions": 1,
       "organicSessions": null,
@@ -608,9 +608,9 @@
     {
       "path": "/connectors/for/airtable",
       "gscClicks": 0,
-      "gscImpressions": 3,
+      "gscImpressions": 2,
       "gscCtr": 0,
-      "gscPosition": 5,
+      "gscPosition": 5.5,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -621,9 +621,9 @@
     {
       "path": "/connectors/for/dynamics-365",
       "gscClicks": 0,
-      "gscImpressions": 30,
+      "gscImpressions": 20,
       "gscCtr": 0,
-      "gscPosition": 21,
+      "gscPosition": 16.95,
       "bingClicks": 0,
       "bingImpressions": 1,
       "organicSessions": null,
@@ -660,9 +660,9 @@
     {
       "path": "/connectors/for/postgresql",
       "gscClicks": 0,
-      "gscImpressions": 3,
+      "gscImpressions": 1,
       "gscCtr": 0,
-      "gscPosition": 45.33,
+      "gscPosition": 9,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -673,9 +673,9 @@
     {
       "path": "/connectors/for/quickbooks-online",
       "gscClicks": 0,
-      "gscImpressions": 450,
+      "gscImpressions": 349,
       "gscCtr": 0,
-      "gscPosition": 15.22,
+      "gscPosition": 14.68,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -712,9 +712,9 @@
     {
       "path": "/connectors/for/sharepoint",
       "gscClicks": 0,
-      "gscImpressions": 4,
+      "gscImpressions": 1,
       "gscCtr": 0,
-      "gscPosition": 4.75,
+      "gscPosition": 10,
       "bingClicks": 0,
       "bingImpressions": 2,
       "organicSessions": null,
@@ -725,9 +725,9 @@
     {
       "path": "/connectors/for/snowflake",
       "gscClicks": 0,
-      "gscImpressions": 45,
+      "gscImpressions": 34,
       "gscCtr": 0,
-      "gscPosition": 20.58,
+      "gscPosition": 14.35,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -777,9 +777,9 @@
     {
       "path": "/connectors/mcp-vs-api-vs-zapier",
       "gscClicks": 0,
-      "gscImpressions": 18,
+      "gscImpressions": 19,
       "gscCtr": 0,
-      "gscPosition": 12.22,
+      "gscPosition": 12.95,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -790,9 +790,9 @@
     {
       "path": "/connectors/oauth-for-mcp-servers",
       "gscClicks": 0,
-      "gscImpressions": 254,
+      "gscImpressions": 236,
       "gscCtr": 0,
-      "gscPosition": 9.66,
+      "gscPosition": 8.01,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -803,9 +803,9 @@
     {
       "path": "/connectors/remote-vs-local-mcp-servers",
       "gscClicks": 0,
-      "gscImpressions": 176,
+      "gscImpressions": 170,
       "gscCtr": 0,
-      "gscPosition": 15.13,
+      "gscPosition": 14.86,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -816,9 +816,9 @@
     {
       "path": "/connectors/safe-write-actions-ai-connectors",
       "gscClicks": 0,
-      "gscImpressions": 2,
+      "gscImpressions": 1,
       "gscCtr": 0,
-      "gscPosition": 10.5,
+      "gscPosition": 11,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -829,9 +829,9 @@
     {
       "path": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
       "gscClicks": 1,
-      "gscImpressions": 45,
-      "gscCtr": 0.0222,
-      "gscPosition": 11.71,
+      "gscImpressions": 42,
+      "gscCtr": 0.0238,
+      "gscPosition": 11.62,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -842,9 +842,9 @@
     {
       "path": "/contact",
       "gscClicks": 0,
-      "gscImpressions": 7,
+      "gscImpressions": 6,
       "gscCtr": 0,
-      "gscPosition": 10.29,
+      "gscPosition": 11.83,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -855,9 +855,9 @@
     {
       "path": "/custom-ai-agents",
       "gscClicks": 0,
-      "gscImpressions": 19,
+      "gscImpressions": 15,
       "gscCtr": 0,
-      "gscPosition": 5.84,
+      "gscPosition": 6.2,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -868,9 +868,9 @@
     {
       "path": "/custom-chatgpt-plugins",
       "gscClicks": 0,
-      "gscImpressions": 63,
+      "gscImpressions": 47,
       "gscCtr": 0,
-      "gscPosition": 22.03,
+      "gscPosition": 19.55,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -957,7 +957,85 @@
       "qualifiedDemos": 0
     },
     {
+      "path": "/examples",
+      "gscClicks": 0,
+      "gscImpressions": 0,
+      "gscCtr": 0,
+      "gscPosition": null,
+      "bingClicks": 0,
+      "bingImpressions": 0,
+      "organicSessions": null,
+      "aiReferralSessions": null,
+      "demosBooked": 0,
+      "qualifiedDemos": 0
+    },
+    {
+      "path": "/examples/records-disagree",
+      "gscClicks": 0,
+      "gscImpressions": 0,
+      "gscCtr": 0,
+      "gscPosition": null,
+      "bingClicks": 0,
+      "bingImpressions": 0,
+      "organicSessions": null,
+      "aiReferralSessions": null,
+      "demosBooked": 0,
+      "qualifiedDemos": 0
+    },
+    {
+      "path": "/examples/release-client-report",
+      "gscClicks": 0,
+      "gscImpressions": 0,
+      "gscCtr": 0,
+      "gscPosition": null,
+      "bingClicks": 0,
+      "bingImpressions": 0,
+      "organicSessions": null,
+      "aiReferralSessions": null,
+      "demosBooked": 0,
+      "qualifiedDemos": 0
+    },
+    {
+      "path": "/examples/roof-replacement",
+      "gscClicks": 0,
+      "gscImpressions": 0,
+      "gscCtr": 0,
+      "gscPosition": null,
+      "bingClicks": 0,
+      "bingImpressions": 0,
+      "organicSessions": null,
+      "aiReferralSessions": null,
+      "demosBooked": 0,
+      "qualifiedDemos": 0
+    },
+    {
+      "path": "/examples/statement-to-adviser",
+      "gscClicks": 0,
+      "gscImpressions": 0,
+      "gscCtr": 0,
+      "gscPosition": null,
+      "bingClicks": 0,
+      "bingImpressions": 0,
+      "organicSessions": null,
+      "aiReferralSessions": null,
+      "demosBooked": 0,
+      "qualifiedDemos": 0
+    },
+    {
       "path": "/faq",
+      "gscClicks": 0,
+      "gscImpressions": 0,
+      "gscCtr": 0,
+      "gscPosition": null,
+      "bingClicks": 0,
+      "bingImpressions": 0,
+      "organicSessions": null,
+      "aiReferralSessions": null,
+      "demosBooked": 0,
+      "qualifiedDemos": 0
+    },
+    {
+      "path": "/for/client-operations",
       "gscClicks": 0,
       "gscImpressions": 0,
       "gscCtr": 0,
@@ -983,11 +1061,24 @@
       "qualifiedDemos": 0
     },
     {
+      "path": "/for/family-offices",
+      "gscClicks": 0,
+      "gscImpressions": 0,
+      "gscCtr": 0,
+      "gscPosition": null,
+      "bingClicks": 0,
+      "bingImpressions": 0,
+      "organicSessions": null,
+      "aiReferralSessions": null,
+      "demosBooked": 0,
+      "qualifiedDemos": 0
+    },
+    {
       "path": "/for/investment-funds",
       "gscClicks": 0,
-      "gscImpressions": 5,
+      "gscImpressions": 4,
       "gscCtr": 0,
-      "gscPosition": 20.2,
+      "gscPosition": 22.5,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -998,9 +1089,9 @@
     {
       "path": "/for/owner-operators",
       "gscClicks": 0,
-      "gscImpressions": 151,
+      "gscImpressions": 187,
       "gscCtr": 0,
-      "gscPosition": 77.44,
+      "gscPosition": 77.5,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -1024,11 +1115,11 @@
     {
       "path": "/platform",
       "gscClicks": 0,
-      "gscImpressions": 16,
+      "gscImpressions": 13,
       "gscCtr": 0,
-      "gscPosition": 3.06,
+      "gscPosition": 3.54,
       "bingClicks": 0,
-      "bingImpressions": 2,
+      "bingImpressions": 0,
       "organicSessions": null,
       "aiReferralSessions": null,
       "demosBooked": 0,
@@ -1037,7 +1128,7 @@
     {
       "path": "/pricing",
       "gscClicks": 0,
-      "gscImpressions": 3,
+      "gscImpressions": 4,
       "gscCtr": 0,
       "gscPosition": 4,
       "bingClicks": 0,
@@ -1063,9 +1154,9 @@
     {
       "path": "/research",
       "gscClicks": 0,
-      "gscImpressions": 13,
+      "gscImpressions": 5,
       "gscCtr": 0,
-      "gscPosition": 27.62,
+      "gscPosition": 15,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -1089,9 +1180,9 @@
     {
       "path": "/terms",
       "gscClicks": 0,
-      "gscImpressions": 4,
+      "gscImpressions": 3,
       "gscCtr": 0,
-      "gscPosition": 5.75,
+      "gscPosition": 7,
       "bingClicks": 0,
       "bingImpressions": 0,
       "organicSessions": null,
@@ -1103,7 +1194,7 @@
   "lanes": [
     {
       "lane": "real-estate",
-      "demosBooked": 0,
+      "demosBooked": 2,
       "qualifiedDemos": 0,
       "qualifiedDemosFromOrganicOrAi": 0
     },
@@ -1125,189 +1216,216 @@
       "query": "property intelligence platform for cre investors",
       "page": "/capabilities/portfolio-intelligence",
       "clicks": 0,
-      "impressions": 269,
+      "impressions": 365,
       "ctr": 0,
-      "position": 61.38,
+      "position": 61.33,
       "source": "gsc"
     },
     {
       "query": "cre due diligence technology",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
-      "impressions": 246,
+      "impressions": 318,
       "ctr": 0,
-      "position": 73.33,
-      "source": "gsc"
-    },
-    {
-      "query": "commercial real estate due diligence platform for lenders",
-      "page": "/capabilities/deal-diligence",
-      "clicks": 0,
-      "impressions": 224,
-      "ctr": 0,
-      "position": 65.19,
+      "position": 73.39,
       "source": "gsc"
     },
     {
       "query": "cre due diligence platform",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
-      "impressions": 212,
+      "impressions": 295,
       "ctr": 0,
-      "position": 70.44,
+      "position": 70.5,
+      "source": "gsc"
+    },
+    {
+      "query": "commercial real estate due diligence platform for lenders",
+      "page": "/capabilities/deal-diligence",
+      "clicks": 0,
+      "impressions": 289,
+      "ctr": 0,
+      "position": 65.76,
       "source": "gsc"
     },
     {
       "query": "property intelligence platform for cre investors",
       "page": "/for/owner-operators",
       "clicks": 0,
-      "impressions": 146,
+      "impressions": 182,
       "ctr": 0,
-      "position": 79.88,
+      "position": 79.45,
       "source": "gsc"
     },
     {
       "query": "commercial real estate due diligence software",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
-      "impressions": 59,
+      "impressions": 84,
       "ctr": 0,
-      "position": 46.44,
-      "source": "gsc"
-    },
-    {
-      "query": "quickbooks mcp",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 50,
-      "ctr": 0,
-      "position": 19.96,
+      "position": 47.5,
       "source": "gsc"
     },
     {
       "query": "ai real estate due diligence",
       "page": "/capabilities/deal-diligence",
       "clicks": 0,
-      "impressions": 47,
+      "impressions": 57,
       "ctr": 0,
-      "position": 47.96,
+      "position": 50.09,
       "source": "gsc"
     },
     {
-      "query": "quickbooks claude connector",
+      "query": "quickbooks mcp",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 35,
       "ctr": 0,
-      "position": 26.36,
-      "source": "gsc"
-    },
-    {
-      "query": "portfolio intelligence",
-      "page": "/capabilities/portfolio-intelligence",
-      "clicks": 0,
-      "impressions": 29,
-      "ctr": 0,
-      "position": 58.14,
-      "source": "gsc"
-    },
-    {
-      "query": "remote mcp server",
-      "page": "/connectors/remote-vs-local-mcp-servers",
-      "clicks": 0,
-      "impressions": 23,
-      "ctr": 0,
-      "position": 17.83,
-      "source": "gsc"
-    },
-    {
-      "query": "portfolio intelligence tool",
-      "page": "/capabilities/portfolio-intelligence",
-      "clicks": 0,
-      "impressions": 22,
-      "ctr": 0,
-      "position": 68.27,
-      "source": "gsc"
-    },
-    {
-      "query": "quickbooks mcp server",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 22,
-      "ctr": 0,
-      "position": 19.68,
-      "source": "gsc"
-    },
-    {
-      "query": "open source vs custom mcp server",
-      "page": "/connectors/remote-vs-local-mcp-servers",
-      "clicks": 0,
-      "impressions": 21,
-      "ctr": 0,
-      "position": 47.67,
+      "position": 20.89,
       "source": "gsc"
     },
     {
       "query": "claude connector development services",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 24,
       "ctr": 0,
-      "position": 50.37,
+      "position": 50.71,
+      "source": "gsc"
+    },
+    {
+      "query": "open source vs custom mcp server",
+      "page": "/connectors/remote-vs-local-mcp-servers",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 45.83,
       "source": "gsc"
     },
     {
       "query": "lead reactivation for builders",
       "page": "/capabilities/origination",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 22,
       "ctr": 0,
-      "position": 80.89,
+      "position": 83.55,
       "source": "gsc"
     },
     {
       "query": "mortgage database reactivation",
       "page": "/capabilities/origination",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 21,
       "ctr": 0,
-      "position": 94.18,
+      "position": 94,
       "source": "gsc"
     },
     {
-      "query": "enterprise portfolio intelligence",
-      "page": "/capabilities/portfolio-intelligence",
+      "query": "quickbooks claude connector",
+      "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 21,
       "ctr": 0,
-      "position": 71.13,
+      "position": 26.9,
       "source": "gsc"
     },
     {
       "query": "claude custom connector",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 20,
       "ctr": 0,
-      "position": 15.21,
+      "position": 19.4,
+      "source": "gsc"
+    },
+    {
+      "query": "what is the ai operating system for real estate finance?",
+      "page": "/blog/ai-operating-systems-real-estate",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 9.05,
+      "source": "gsc"
+    },
+    {
+      "query": "quickbooks mcp server",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 20.19,
+      "source": "gsc"
+    },
+    {
+      "query": "portfolio intelligence tool",
+      "page": "/capabilities/portfolio-intelligence",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 70.53,
+      "source": "gsc"
+    },
+    {
+      "query": "remote mcp server",
+      "page": "/connectors/remote-vs-local-mcp-servers",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 15.4,
       "source": "gsc"
     },
     {
       "query": "how can businesses leverage mcp tunnels for remote work?",
       "page": "/connectors/remote-vs-local-mcp-servers",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8.62,
+      "position": 8.5,
       "source": "gsc"
     },
     {
-      "query": "real estate database reactivation",
-      "page": "/capabilities/origination",
+      "query": "portfolio intelligence",
+      "page": "/capabilities/portfolio-intelligence",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 59.21,
+      "source": "gsc"
+    },
+    {
+      "query": "ai policy template for real estate brokerages",
+      "page": "/blog",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 7.15,
+      "source": "gsc"
+    },
+    {
+      "query": "how to add custom connector in claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 5.38,
+      "source": "gsc"
+    },
+    {
+      "query": "claude add custom connector",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
       "impressions": 12,
       "ctr": 0,
-      "position": 68.92,
+      "position": 25.5,
+      "source": "gsc"
+    },
+    {
+      "query": "claude custom connectors",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 29.92,
       "source": "gsc"
     },
     {
@@ -1320,174 +1438,66 @@
       "source": "gsc"
     },
     {
-      "query": "claude add custom connector",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 24.9,
-      "source": "gsc"
-    },
-    {
-      "query": "claude quickbooks",
+      "query": "qbo mcp",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 10,
-      "source": "gsc"
-    },
-    {
-      "query": "quickbooks mcp multi entity",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 2.8,
+      "position": 9.09,
       "source": "gsc"
     },
     {
       "query": "connect claude to quickbooks",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 10.78,
+      "position": 10.1,
+      "source": "gsc"
+    },
+    {
+      "query": "real estate database reactivation",
+      "page": "/capabilities/origination",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 69.3,
       "source": "gsc"
     },
     {
       "query": "claude connectors add button missing",
       "page": "/connectors/claude-custom-connector-not-working",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 4.38,
-      "source": "gsc"
-    },
-    {
-      "query": "connect quickbooks to claude",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 14.25,
-      "source": "gsc"
-    },
-    {
-      "query": "connectjunction for quickbooks",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 7.13,
-      "source": "gsc"
-    },
-    {
-      "query": "custom claude connectors",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 35.63,
-      "source": "gsc"
-    },
-    {
-      "query": "how to add a custom connector in claude",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 20.63,
-      "source": "gsc"
-    },
-    {
-      "query": "prestyj",
-      "page": "/",
-      "clicks": 3,
-      "impressions": 8,
-      "ctr": 0.375,
-      "position": 1,
-      "source": "gsc"
-    },
-    {
-      "query": "prestyj",
-      "page": "/about",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 1.13,
-      "source": "gsc"
-    },
-    {
-      "query": "prestyj",
-      "page": "/platform",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 1.13,
-      "source": "gsc"
-    },
-    {
-      "query": "property intelligence platform for cre investors",
-      "page": "/research",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 37.5,
-      "source": "gsc"
-    },
-    {
-      "query": "qbo mcp",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 9.88,
-      "source": "gsc"
-    },
-    {
-      "query": "what is the ai operating system for real estate finance?",
-      "page": "/blog/ai-operating-systems-real-estate",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 8.25,
+      "position": 8,
       "source": "gsc"
     },
     {
       "query": "add custom connector claude",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 31.14,
+      "position": 30.88,
       "source": "gsc"
     },
     {
-      "query": "ai policy template for real estate brokerages",
-      "page": "/blog",
+      "query": "mcp vs api vs zapier",
+      "page": "/connectors/mcp-vs-api-vs-zapier",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 6,
+      "position": 18.5,
       "source": "gsc"
     },
     {
-      "query": "claude custom connectors",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 23,
-      "source": "gsc"
-    },
-    {
-      "query": "claude quickbooks integration",
+      "query": "quickbooks mcp claude",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 15,
+      "position": 30.63,
       "source": "gsc"
     },
     {
@@ -1500,30 +1510,39 @@
       "source": "gsc"
     },
     {
-      "query": "how to add custom connector in claude",
+      "query": "custom claude connectors",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 3.14,
+      "position": 34.86,
       "source": "gsc"
     },
     {
-      "query": "prestyj",
-      "page": "/custom-ai-agents",
+      "query": "enterprise portfolio intelligence",
+      "page": "/capabilities/portfolio-intelligence",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 1.14,
+      "position": 69.29,
       "source": "gsc"
     },
     {
-      "query": "quickbooks mcp claude",
-      "page": "/connectors/for/quickbooks-online",
+      "query": "how do i add a custom connector to claude for marketing data?",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 29,
+      "position": 2.29,
+      "source": "gsc"
+    },
+    {
+      "query": "how to add a custom connector in claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 25.14,
       "source": "gsc"
     },
     {
@@ -1536,30 +1555,48 @@
       "source": "gsc"
     },
     {
-      "query": "connect snowflake to claude",
-      "page": "/connectors/for/snowflake",
+      "query": "quickbooks mcp multi entity",
+      "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 12.67,
+      "position": 2.71,
       "source": "gsc"
     },
     {
-      "query": "due diligence software for real estate",
-      "page": "/capabilities/deal-diligence",
+      "query": "quickbooks online mcp server",
+      "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 54.83,
+      "position": 14,
       "source": "gsc"
     },
     {
-      "query": "how do i add a custom connector to claude for marketing data?",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "query": "claude quickbooks",
+      "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 2.5,
+      "position": 10.33,
+      "source": "gsc"
+    },
+    {
+      "query": "connect quickbooks to claude",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 12.83,
+      "source": "gsc"
+    },
+    {
+      "query": "connectjunction for quickbooks",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 6.5,
       "source": "gsc"
     },
     {
@@ -1572,33 +1609,6 @@
       "source": "gsc"
     },
     {
-      "query": "mcp vs api vs zapier",
-      "page": "/connectors/mcp-vs-api-vs-zapier",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 18.17,
-      "source": "gsc"
-    },
-    {
-      "query": "prejtij",
-      "page": "/",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 57.17,
-      "source": "gsc"
-    },
-    {
-      "query": "property intelligence platform for multifamily investors",
-      "page": "/capabilities/portfolio-intelligence",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 83.83,
-      "source": "gsc"
-    },
-    {
       "query": "quickbooks cloud connector",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
@@ -1608,30 +1618,21 @@
       "source": "gsc"
     },
     {
-      "query": "quickbooks online mcp",
-      "page": "/connectors/for/quickbooks-online",
+      "query": "ai for lp reporting",
+      "page": "/capabilities/investor-reporting",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 13,
+      "position": 57.8,
       "source": "gsc"
     },
     {
-      "query": "quickbooks online mcp server",
-      "page": "/connectors/for/quickbooks-online",
+      "query": "ai-native fund administration software real estate funds",
+      "page": "/capabilities/fund-operations",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 13.83,
-      "source": "gsc"
-    },
-    {
-      "query": "snowflake mcp",
-      "page": "/connectors/for/snowflake",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 17.83,
+      "position": 52.8,
       "source": "gsc"
     },
     {
@@ -1644,12 +1645,30 @@
       "source": "gsc"
     },
     {
-      "query": "connect quickbooks to claude code",
-      "page": "/connectors/for/quickbooks-online",
+      "query": "commercial property due diligence software",
+      "page": "/capabilities/deal-diligence",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 18,
+      "position": 47,
+      "source": "gsc"
+    },
+    {
+      "query": "composio vs zapier",
+      "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 25.6,
+      "source": "gsc"
+    },
+    {
+      "query": "due diligence software for real estate",
+      "page": "/capabilities/deal-diligence",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 54.6,
       "source": "gsc"
     },
     {
@@ -1662,12 +1681,21 @@
       "source": "gsc"
     },
     {
-      "query": "how to connect quickbooks to claude",
-      "page": "/connectors/for/quickbooks-online",
+      "query": "how do prebuilt versus custom mcp servers compare for support order lookups?",
+      "page": "/connectors/remote-vs-local-mcp-servers",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 20,
+      "position": 7.6,
+      "source": "gsc"
+    },
+    {
+      "query": "how to add connectors in claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 5.8,
       "source": "gsc"
     },
     {
@@ -1680,6 +1708,42 @@
       "source": "gsc"
     },
     {
+      "query": "prestyj",
+      "page": "/",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 1,
+      "source": "gsc"
+    },
+    {
+      "query": "prestyj",
+      "page": "/about",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 1.2,
+      "source": "gsc"
+    },
+    {
+      "query": "prestyj",
+      "page": "/custom-ai-agents",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 1.2,
+      "source": "gsc"
+    },
+    {
+      "query": "prestyj",
+      "page": "/platform",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 1.2,
+      "source": "gsc"
+    },
+    {
       "query": "remodeler lead reactivation",
       "page": "/capabilities/origination",
       "clicks": 0,
@@ -1689,39 +1753,12 @@
       "source": "gsc"
     },
     {
-      "query": "presty",
-      "page": null,
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 6.5,
-      "source": "bing"
-    },
-    {
-      "query": "prestyj ai",
-      "page": null,
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 2,
-      "source": "bing"
-    },
-    {
       "query": "ai for real estate lead reactivation",
       "page": "/capabilities/origination",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 45.25,
-      "source": "gsc"
-    },
-    {
-      "query": "builder lead reactivation",
-      "page": "/capabilities/origination",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 75,
+      "position": 48.25,
       "source": "gsc"
     },
     {
@@ -1743,12 +1780,30 @@
       "source": "gsc"
     },
     {
-      "query": "front office portfolio and investment reporting and analytics",
-      "page": "/capabilities/portfolio-intelligence",
+      "query": "connect snowflake to claude with governed access",
+      "page": "/connectors/for/snowflake",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 97,
+      "position": 7,
+      "source": "gsc"
+    },
+    {
+      "query": "cre due diligence platform sacramento ca",
+      "page": "/capabilities/deal-diligence",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 63,
+      "source": "gsc"
+    },
+    {
+      "query": "how to add custom connector to claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 28.25,
       "source": "gsc"
     },
     {
@@ -1761,12 +1816,12 @@
       "source": "gsc"
     },
     {
-      "query": "prestyj",
-      "page": "/capabilities/portfolio-intelligence",
+      "query": "intuit quickbooks mcp",
+      "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 1,
+      "position": 36.75,
       "source": "gsc"
     },
     {
@@ -1779,6 +1834,15 @@
       "source": "gsc"
     },
     {
+      "query": "quickbooks online mcp",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 14.25,
+      "source": "gsc"
+    },
+    {
       "query": "real estate investor reporting",
       "page": "/capabilities/investor-reporting",
       "clicks": 0,
@@ -1788,21 +1852,39 @@
       "source": "gsc"
     },
     {
-      "query": "stale lead reactivation",
-      "page": "/capabilities/origination",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 84.75,
-      "source": "gsc"
-    },
-    {
       "query": "zapier vs composio",
       "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 23.75,
+      "position": 25.5,
+      "source": "gsc"
+    },
+    {
+      "query": "add customer connector claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 28.33,
+      "source": "gsc"
+    },
+    {
+      "query": "ai lead reactivation",
+      "page": "/capabilities/origination",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 87,
+      "source": "gsc"
+    },
+    {
+      "query": "builder lead reactivation",
+      "page": "/capabilities/origination",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 67,
       "source": "gsc"
     },
     {
@@ -1812,6 +1894,15 @@
       "impressions": 3,
       "ctr": 0,
       "position": 71.67,
+      "source": "gsc"
+    },
+    {
+      "query": "capital call automation for real estate funds",
+      "page": "/capabilities/fund-operations",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 70,
       "source": "gsc"
     },
     {
@@ -1833,6 +1924,15 @@
       "source": "gsc"
     },
     {
+      "query": "claude quickbooks mcp",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 40,
+      "source": "gsc"
+    },
+    {
       "query": "commercial real estate property intelligence",
       "page": "/capabilities/portfolio-intelligence",
       "clicks": 0,
@@ -1842,21 +1942,21 @@
       "source": "gsc"
     },
     {
-      "query": "composio vs zapier",
-      "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 22.33,
-      "source": "gsc"
-    },
-    {
       "query": "connect claude to quickbooks online",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 16.33,
+      "source": "gsc"
+    },
+    {
+      "query": "connect quickbooks to claude code",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 11.67,
       "source": "gsc"
     },
     {
@@ -1878,30 +1978,12 @@
       "source": "gsc"
     },
     {
-      "query": "cre due diligence platform sacramento ca",
-      "page": "/capabilities/deal-diligence",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 64,
-      "source": "gsc"
-    },
-    {
       "query": "custom salesforce connector development",
       "page": "/connectors/for/salesforce",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 12.67,
-      "source": "gsc"
-    },
-    {
-      "query": "exact online to claude",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 11.67,
       "source": "gsc"
     },
     {
@@ -1914,39 +1996,12 @@
       "source": "gsc"
     },
     {
-      "query": "how do prebuilt versus custom mcp servers compare for support order lookups?",
-      "page": "/connectors/remote-vs-local-mcp-servers",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 6.67,
-      "source": "gsc"
-    },
-    {
-      "query": "how to add connectors in claude",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 4.67,
-      "source": "gsc"
-    },
-    {
-      "query": "how to add custom connector to claude",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 27,
-      "source": "gsc"
-    },
-    {
-      "query": "intuit quickbooks mcp",
+      "query": "how to connect quickbooks to claude",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 34.67,
+      "position": 15.33,
       "source": "gsc"
     },
     {
@@ -1955,7 +2010,16 @@
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 31.67,
+      "position": 44.67,
+      "source": "gsc"
+    },
+    {
+      "query": "managing third-party lead vendors and re-inquiries in your admissions crm",
+      "page": "/capabilities/origination",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 83.67,
       "source": "gsc"
     },
     {
@@ -1968,12 +2032,12 @@
       "source": "gsc"
     },
     {
-      "query": "meridian connector for quickbooks",
-      "page": "/connectors/for/quickbooks-online",
+      "query": "prej",
+      "page": "/",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 19.33,
+      "position": 58.67,
       "source": "gsc"
     },
     {
@@ -1987,15 +2051,6 @@
     },
     {
       "query": "prestyj",
-      "page": "/capabilities/fund-operations",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 1.33,
-      "source": "gsc"
-    },
-    {
-      "query": "prestyj",
       "page": "/results",
       "clicks": 0,
       "impressions": 3,
@@ -2004,30 +2059,12 @@
       "source": "gsc"
     },
     {
-      "query": "quickbook claude connector",
-      "page": "/connectors/for/quickbooks-online",
+      "query": "real estate fund lp communication platform",
+      "page": "/capabilities/investor-reporting",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 42.33,
-      "source": "gsc"
-    },
-    {
-      "query": "quickbooks claude",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 10,
-      "source": "gsc"
-    },
-    {
-      "query": "quickbooks to claude",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 11,
+      "position": 60.67,
       "source": "gsc"
     },
     {
@@ -2058,12 +2095,12 @@
       "source": "gsc"
     },
     {
-      "query": "snowflake mcp server",
-      "page": "/connectors/for/snowflake",
+      "query": "stale lead reactivation",
+      "page": "/capabilities/origination",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 24,
+      "position": 87.33,
       "source": "gsc"
     },
     {
@@ -2095,11 +2132,11 @@
     },
     {
       "query": "presty",
-      "page": "/",
+      "page": null,
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 8,
+      "position": 5,
       "source": "bing"
     },
     {
@@ -2112,12 +2149,12 @@
       "source": "gsc"
     },
     {
-      "query": "add customer connector claude",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "query": "ai commercial due diligence",
+      "page": "/capabilities/deal-diligence",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 27.5,
+      "position": 67,
       "source": "gsc"
     },
     {
@@ -2130,21 +2167,12 @@
       "source": "gsc"
     },
     {
-      "query": "ai for lp reporting",
-      "page": "/capabilities/investor-reporting",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 55.5,
-      "source": "gsc"
-    },
-    {
-      "query": "ai lead reactivation",
+      "query": "ai lead reactivation for dealers",
       "page": "/capabilities/origination",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 89,
+      "position": 88,
       "source": "gsc"
     },
     {
@@ -2162,7 +2190,7 @@
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 70,
+      "position": 69,
       "source": "gsc"
     },
     {
@@ -2175,12 +2203,12 @@
       "source": "gsc"
     },
     {
-      "query": "ai-native fund administration software real estate funds",
+      "query": "automated financial operations software for real estate funds",
       "page": "/capabilities/fund-operations",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 50.5,
+      "position": 71,
       "source": "gsc"
     },
     {
@@ -2193,6 +2221,24 @@
       "source": "gsc"
     },
     {
+      "query": "claude code snowflake",
+      "page": "/connectors/for/snowflake",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3.5,
+      "source": "gsc"
+    },
+    {
+      "query": "claude connectors not working",
+      "page": "/connectors/claude-custom-connector-not-working",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8,
+      "source": "gsc"
+    },
+    {
       "query": "claude customize connectors",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
@@ -2202,12 +2248,12 @@
       "source": "gsc"
     },
     {
-      "query": "claude quickbooks mcp",
+      "query": "claude quickbooks integration",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 38.5,
+      "position": 11,
       "source": "gsc"
     },
     {
@@ -2220,12 +2266,12 @@
       "source": "gsc"
     },
     {
-      "query": "connect claude to snowflake",
-      "page": "/connectors/for/snowflake",
+      "query": "commercial real estate acquisition due diligence software",
+      "page": "/capabilities/deal-diligence",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 8.5,
+      "position": 53.5,
       "source": "gsc"
     },
     {
@@ -2238,12 +2284,12 @@
       "source": "gsc"
     },
     {
-      "query": "connect snowflake to claude with governed access",
+      "query": "connect snowflake to claude",
       "page": "/connectors/for/snowflake",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 8.5,
+      "position": 13.5,
       "source": "gsc"
     },
     {
@@ -2265,6 +2311,15 @@
       "source": "gsc"
     },
     {
+      "query": "custom connector claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 26.5,
+      "source": "gsc"
+    },
+    {
       "query": "does quickbooks have mcp",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
@@ -2283,12 +2338,21 @@
       "source": "gsc"
     },
     {
-      "query": "dynamics 365 mcp claude",
-      "page": "/connectors/for/dynamics-365",
+      "query": "exact online to claude",
+      "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 32,
+      "position": 12.5,
+      "source": "gsc"
+    },
+    {
+      "query": "front office portfolio and investment reporting and analytics",
+      "page": "/capabilities/portfolio-intelligence",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 96.5,
       "source": "gsc"
     },
     {
@@ -2298,6 +2362,15 @@
       "impressions": 2,
       "ctr": 0,
       "position": 30.5,
+      "source": "gsc"
+    },
+    {
+      "query": "how do i get started with quickbooks online mcp?",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4,
       "source": "gsc"
     },
     {
@@ -2319,30 +2392,21 @@
       "source": "gsc"
     },
     {
-      "query": "how to evaluate pricing models for youtube media testing services?",
-      "page": "/youtube-media-testing-services",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 1.5,
-      "source": "gsc"
-    },
-    {
-      "query": "managing third-party lead vendors and re-inquiries in your admissions crm",
-      "page": "/capabilities/origination",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 78.5,
-      "source": "gsc"
-    },
-    {
-      "query": "mcp for quickbooks",
+      "query": "intuit mcp",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 23,
+      "position": 45,
+      "source": "gsc"
+    },
+    {
+      "query": "local vs remote mcp",
+      "page": "/connectors/remote-vs-local-mcp-servers",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 32,
       "source": "gsc"
     },
     {
@@ -2355,12 +2419,21 @@
       "source": "gsc"
     },
     {
-      "query": "prej",
+      "query": "meridian connector for quickbooks",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5,
+      "source": "gsc"
+    },
+    {
+      "query": "prestej",
       "page": "/",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 62.5,
+      "position": 5,
       "source": "gsc"
     },
     {
@@ -2379,6 +2452,15 @@
       "impressions": 2,
       "ctr": 0,
       "position": 1,
+      "source": "gsc"
+    },
+    {
+      "query": "prestyj",
+      "page": "/capabilities/fund-operations",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1.5,
       "source": "gsc"
     },
     {
@@ -2409,21 +2491,21 @@
       "source": "gsc"
     },
     {
-      "query": "quickbooks desktop mcp",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 10,
-      "source": "gsc"
-    },
-    {
       "query": "quickbooks mcp integration",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 17,
+      "source": "gsc"
+    },
+    {
+      "query": "real estate lead reactivation",
+      "page": "/capabilities/origination",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 70.5,
       "source": "gsc"
     },
     {
@@ -2436,12 +2518,12 @@
       "source": "gsc"
     },
     {
-      "query": "what is an ai operator system for a real estate business?",
-      "page": "/blog/ai-operating-systems-real-estate",
+      "query": "snowflake claude",
+      "page": "/connectors/for/snowflake",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 10.5,
+      "position": 3,
       "source": "gsc"
     },
     {
@@ -2454,21 +2536,21 @@
       "source": "gsc"
     },
     {
-      "query": "\"ai operating system\" \"real estate\" course",
-      "page": null,
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4,
-      "source": "bing"
-    },
-    {
       "query": "\"dynamics 365 erp mcp\" \"chatgpt\"",
       "page": null,
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 9,
+      "source": "bing"
+    },
+    {
+      "query": "are plugins on chatgpt the same as connectors on claude",
+      "page": null,
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
       "source": "bing"
     },
     {
@@ -2482,6 +2564,15 @@
     },
     {
       "query": "chatgpt \"sharepoint\" connector claude connector google drive enterprise search 2025",
+      "page": null,
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "source": "bing"
+    },
+    {
+      "query": "claude custom connector organization owner add organization settings connectors anthropic",
       "page": null,
       "clicks": 0,
       "impressions": 1,
@@ -2553,15 +2644,6 @@
       "source": "gsc"
     },
     {
-      "query": "add a custom connector in claude",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4,
-      "source": "gsc"
-    },
-    {
       "query": "add connector claude",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
@@ -2598,12 +2680,12 @@
       "source": "gsc"
     },
     {
-      "query": "ai for fund ops",
-      "page": "/capabilities/fund-operations",
+      "query": "ai cre due diligence",
+      "page": "/capabilities/deal-diligence",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 52,
+      "position": 54,
       "source": "gsc"
     },
     {
@@ -2616,39 +2698,12 @@
       "source": "gsc"
     },
     {
-      "query": "ai for institutional real estate investors",
-      "page": "/research",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 20,
-      "source": "gsc"
-    },
-    {
       "query": "ai fund reporting",
       "page": "/capabilities/investor-reporting",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 57,
-      "source": "gsc"
-    },
-    {
-      "query": "ai lead reactivation for dealers",
-      "page": "/capabilities/origination",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 88,
-      "source": "gsc"
-    },
-    {
-      "query": "ai placement agent",
-      "page": "/for/investment-funds",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11,
       "source": "gsc"
     },
     {
@@ -2667,15 +2722,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 15,
-      "source": "gsc"
-    },
-    {
-      "query": "best ai receptionist for a plumbing business",
-      "page": "/blog/best-ai-receptionist-for-plumbers-2026",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3,
       "source": "gsc"
     },
     {
@@ -2724,15 +2770,6 @@
       "source": "gsc"
     },
     {
-      "query": "claude code snowflake",
-      "page": "/connectors/for/snowflake",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
-      "source": "gsc"
-    },
-    {
       "query": "claude connect to quickbooks",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
@@ -2751,6 +2788,33 @@
       "source": "gsc"
     },
     {
+      "query": "claude connector not found",
+      "page": "/connectors/claude-custom-connector-not-working",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 32,
+      "source": "gsc"
+    },
+    {
+      "query": "claude create connector",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "source": "gsc"
+    },
+    {
+      "query": "claude customer connector",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 42,
+      "source": "gsc"
+    },
+    {
       "query": "claude duet custom connector",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
@@ -2760,12 +2824,21 @@
       "source": "gsc"
     },
     {
-      "query": "claude dynamics 365",
+      "query": "claude dynamics gp",
       "page": "/connectors/for/dynamics-365",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 38,
+      "position": 34,
+      "source": "gsc"
+    },
+    {
+      "query": "claude github connector not working",
+      "page": "/connectors/claude-custom-connector-not-working",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
       "source": "gsc"
     },
     {
@@ -2814,12 +2887,12 @@
       "source": "gsc"
     },
     {
-      "query": "claude snowflake integration",
+      "query": "claude snowflake mcp",
       "page": "/connectors/for/snowflake",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 21,
+      "position": 28,
       "source": "gsc"
     },
     {
@@ -2868,24 +2941,6 @@
       "source": "gsc"
     },
     {
-      "query": "composio custom mcp",
-      "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11,
-      "source": "gsc"
-    },
-    {
-      "query": "composio vs zapier mcp",
-      "page": "/connectors/zapier-mcp-vs-composio-vs-custom-mcp",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9,
-      "source": "gsc"
-    },
-    {
       "query": "connect claude to business",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
@@ -2901,6 +2956,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 76,
+      "source": "gsc"
+    },
+    {
+      "query": "connect claude to snowflake",
+      "page": "/connectors/for/snowflake",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 22,
       "source": "gsc"
     },
     {
@@ -2922,30 +2986,12 @@
       "source": "gsc"
     },
     {
-      "query": "create claude connector",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4,
-      "source": "gsc"
-    },
-    {
       "query": "custom connector authentication claude",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 31,
-      "source": "gsc"
-    },
-    {
-      "query": "custom connector claude",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9,
       "source": "gsc"
     },
     {
@@ -2985,24 +3031,6 @@
       "source": "gsc"
     },
     {
-      "query": "fund operations automation",
-      "page": "/capabilities/fund-operations",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 83,
-      "source": "gsc"
-    },
-    {
-      "query": "home builder lead reactivation",
-      "page": "/capabilities/origination",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 83,
-      "source": "gsc"
-    },
-    {
       "query": "how do i connect quickbooks to claude?",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
@@ -3021,30 +3049,12 @@
       "source": "gsc"
     },
     {
-      "query": "how do i get started with quickbooks online mcp?",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
-      "source": "gsc"
-    },
-    {
       "query": "how to add a connector to claude",
       "page": "/connectors/add-custom-connector-claude-team-enterprise",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 5,
-      "source": "gsc"
-    },
-    {
-      "query": "how to add connector in claude",
-      "page": "/connectors/add-custom-connector-claude-team-enterprise",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
       "source": "gsc"
     },
     {
@@ -3063,15 +3073,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 3,
-      "source": "gsc"
-    },
-    {
-      "query": "how to connect claude to quickbooks online",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 65,
       "source": "gsc"
     },
     {
@@ -3120,24 +3121,6 @@
       "source": "gsc"
     },
     {
-      "query": "intuit mcp",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 41,
-      "source": "gsc"
-    },
-    {
-      "query": "intuit quickbooks claude connector",
-      "page": "/connectors/for/quickbooks-online",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 21,
-      "source": "gsc"
-    },
-    {
       "query": "intuit quickbooks mcp server",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
@@ -3156,30 +3139,21 @@
       "source": "gsc"
     },
     {
+      "query": "it's not working",
+      "page": "/connectors/claude-custom-connector-not-working",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11,
+      "source": "gsc"
+    },
+    {
       "query": "lead reactivation software",
       "page": "/capabilities/origination",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 87,
-      "source": "gsc"
-    },
-    {
-      "query": "local mcp server",
-      "page": "/connectors/remote-vs-local-mcp-servers",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 12,
-      "source": "gsc"
-    },
-    {
-      "query": "local vs remote mcp",
-      "page": "/connectors/remote-vs-local-mcp-servers",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 34,
       "source": "gsc"
     },
     {
@@ -3201,21 +3175,30 @@
       "source": "gsc"
     },
     {
-      "query": "notion claude connector not working",
-      "page": "/connectors/claude-custom-connector-not-working",
+      "query": "managed mcp vs self-hosted mcp tradeoffs",
+      "page": "/connectors/remote-vs-local-mcp-servers",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 61,
+      "position": 10,
       "source": "gsc"
     },
     {
-      "query": "old lead reactivation agencies list",
-      "page": "/capabilities/origination",
+      "query": "managed vs self-hosted mcp infrastructure",
+      "page": "/connectors/remote-vs-local-mcp-servers",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 81,
+      "position": 7,
+      "source": "gsc"
+    },
+    {
+      "query": "mcp for quickbooks",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 30,
       "source": "gsc"
     },
     {
@@ -3237,6 +3220,15 @@
       "source": "gsc"
     },
     {
+      "query": "placement agents crm",
+      "page": "/capabilities/origination",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 67,
+      "source": "gsc"
+    },
+    {
       "query": "premji invest contact details",
       "page": "/contact",
       "clicks": 0,
@@ -3246,26 +3238,17 @@
       "source": "gsc"
     },
     {
-      "query": "prestyj",
-      "page": "/capabilities/origination",
+      "query": "prestei",
+      "page": "/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 1,
+      "position": 40,
       "source": "gsc"
     },
     {
       "query": "prestyj",
-      "page": "/contact",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
-      "source": "gsc"
-    },
-    {
-      "query": "prestyj",
-      "page": "/terms",
+      "page": "/capabilities/portfolio-intelligence",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -3282,21 +3265,39 @@
       "source": "gsc"
     },
     {
-      "query": "quickbook mcp",
-      "page": "/connectors/for/quickbooks-online",
+      "query": "property intelligence platform for cre investors",
+      "page": "/research",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 17,
+      "position": 36,
       "source": "gsc"
     },
     {
-      "query": "quickbooks mcp server read only",
+      "query": "property intelligence platform for multifamily investors",
+      "page": "/capabilities/portfolio-intelligence",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 63,
+      "source": "gsc"
+    },
+    {
+      "query": "quickbooks claude",
       "page": "/connectors/for/quickbooks-online",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 3,
+      "position": 10,
+      "source": "gsc"
+    },
+    {
+      "query": "quickbooks claude plugin",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13,
       "source": "gsc"
     },
     {
@@ -3318,39 +3319,21 @@
       "source": "gsc"
     },
     {
+      "query": "quickbooks to claude",
+      "page": "/connectors/for/quickbooks-online",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12,
+      "source": "gsc"
+    },
+    {
       "query": "real estate investment memo with ai",
       "page": "/capabilities/investor-reporting",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 76,
-      "source": "gsc"
-    },
-    {
-      "query": "real estate lead reactivation",
-      "page": "/capabilities/origination",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 70,
-      "source": "gsc"
-    },
-    {
-      "query": "real estate portfolio ai",
-      "page": "/capabilities/portfolio-intelligence",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 30,
-      "source": "gsc"
-    },
-    {
-      "query": "real estate portfolio intelligence",
-      "page": "/capabilities/portfolio-intelligence",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 36,
       "source": "gsc"
     },
     {
@@ -3426,6 +3409,15 @@
       "source": "gsc"
     },
     {
+      "query": "snowflake mcp connector",
+      "page": "/connectors/for/snowflake",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 34,
+      "source": "gsc"
+    },
+    {
       "query": "snowflake mcp for claude",
       "page": "/connectors/for/snowflake",
       "clicks": 0,
@@ -3453,12 +3445,21 @@
       "source": "gsc"
     },
     {
-      "query": "what is a local mcp server",
+      "query": "what is a custom connector in claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "source": "gsc"
+    },
+    {
+      "query": "what is a remote mcp server",
       "page": "/connectors/remote-vs-local-mcp-servers",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 5,
+      "position": 32,
       "source": "gsc"
     },
     {
@@ -3468,6 +3469,24 @@
       "impressions": 1,
       "ctr": 0,
       "position": 4,
+      "source": "gsc"
+    },
+    {
+      "query": "why can't i add custom connectors in claude",
+      "page": "/connectors/add-custom-connector-claude-team-enterprise",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 14,
+      "source": "gsc"
+    },
+    {
+      "query": "why isn't my client's company showing up when i connect gusto to claude?",
+      "page": "/connectors/claude-custom-connector-not-working",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
       "source": "gsc"
     },
     {

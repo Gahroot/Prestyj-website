@@ -889,5 +889,20 @@
     ],
     "sourcesChecked": 3,
     "costUsd": 0
+  },
+  {
+    "at": "2027-01-02T12:03:57.107Z",
+    "action": "publish",
+    "slug": "property-intelligence-platform-cre-investors",
+    "path": "/blog/property-intelligence-platform-cre-investors",
+    "title": "Property Intelligence Platform for CRE Investors: What to Test",
+    "opportunityId": "new-topic:property-intelligence-platform-for-cre-investors",
+    "reasons": [
+      "Created a mandate-led evaluation framework focused on coverage, geographic comparability, and decision eligibility rather than a general platform buyer’s guide.",
+      "fact-check: 8 claims, 0 fixed/removed",
+      "files: content/blog/property-intelligence-platform-cre-investors.mdx, src/lib/institutional/research.ts"
+    ],
+    "sourcesChecked": 4,
+    "costUsd": 0
   }
 ]
